@@ -2,65 +2,65 @@
 **Format**: pdf | **Pages**: ~377 | **Sections**: 16 chapters | **Depth**: study
 
 ## Mental Model (read first)
-This book's distinctive value in the library is **methodological**: it is the source that asks, for every technique, *what question does this actually answer, at what spatial and temporal resolution, and at what cost.* Its governing discipline is the **resolution/control/generalizability trade-off** — every step you take toward better experimental control moves you further from the intact behaving organism and weakens your ability to generalize. It is also the library's only source that systematically **names the myths and states the evidence refuting them**.
+Which two events, locations or explanations must the observation distinguish? A method can separate two brief events yet combine activity from several sources. A preparation can isolate a source yet omit the behavior that motivated the question. Start with the contrast and name what the measurement leaves unresolved.
 
-**Reach for this book when you need**: the right method for a research question; the resolution limits of a technique; the difference between an experiment, a quasi-experiment, and a case study and what each licenses; sampling and population validity concerns; or a clean refutation of a popular neuro-myth.
+**Use for** choosing a measurement for a research question, judging spatial and temporal resolution, comparing study designs and asking whether a finding travels to another sample or preparation.
 
-**Coverage note**: this distillation front-loads Ch. 6 (Methods) and Ch. 1 (epistemics and research design) — the chapters that give this source a role no other book in the library fills. Compressed to essentials: Ch. 13 (Learning and Memory), Ch. 14 (Lateralization and Language), Ch. 15 (Emotion), Ch. 11 (Neuropharmacology), Ch. 12 (Sleep) — covered at greater mechanistic depth by [[reference-byrne-neuroscience-online]] and [[reference-oreilly-comp-cog-neuro]]. Dropped with reason: Ch. 2–5 (gross and cellular anatomy, electrical properties, synaptic signaling) — standard foundations covered more deeply elsewhere in this library; Ch. 7–10 (sensory systems, motor system) — undergraduate-level survey of material treated at mechanism depth by Byrne et al.; Ch. 16 (Diseases of the Brain) — clinical survey outside the higher-cognition brief.
+**Coverage note.** Chapters 6 and 1 supply the method and design comparisons. Chapters 11–15 contribute selected applications. For mechanisms of learning and memory see [[reference-byrne-neuroscience-online]] and [[reference-oreilly-comp-cog-neuro]]. The anatomy and sensory surveys in Chapters 2–5 and 7–10 are compressed. Chapter 16’s clinical survey lies outside this module’s scope.
 
 ---
 
 ## Frameworks & Structure
 
-### Ch 6: Methods of Neuroscience — the core contribution
+### Ch 6: Methods of Neuroscience
 
-#### The two resolutions (the frame everything else hangs on)
-- **Spatial resolution** — the ability to differentiate two points *in space*. Measured in distance or volume. Highest: **electron microscopy** (nanometers).
-- **Temporal resolution** — the ability to distinguish two events *in time*. Measured in time. Highest: **electrophysiology** (hundreds of microseconds).
-- **The critical failure mode of low temporal resolution**: two discrete events separated in time **appear as one event**. When you read a slow-method result, ask what has been smeared together.
-- **Anti-pattern** — reporting a result at a resolution the method cannot support. Every technique below is characterized by *what question it answers* first, resolution second.
+#### What has to be resolved?
+- **Spatial resolution** concerns the separation of locations. Electron microscopy can distinguish structures on the nanometer scale.
+- **Temporal resolution** concerns the separation of events. Electrophysiological measurements can distinguish changes separated by fractions of a millisecond under suitable recording conditions.
+- **A merged response** is compatible with one event and with several closely spaced events. Determine whether the signal, sampling and analysis can distinguish them.
+- **Match resolution to the proposed contrast.** A finer image cannot by itself tell which event came first.
 
 #### Experimental preparations — the control/generalizability axis
-Stated as a single ordered trade-off, and worth internalizing as a gradient rather than three boxes:
+A simplified preparation can isolate a variable while removing interactions that matter in a functioning organism. Identify which link in the proposed explanation remains untested.
 
 | | **in vivo** ("within life") | **ex vivo** | **in vitro** ("within glass") |
 |---|---|---|---|
 | What | intact living organism | a section of a living organism (brain slice, biopsy, detached frog leg) | cultured cells or isolated DNA/RNA/protein |
-| Control over variables | lowest — "thousands of variables… uncontrolled or still unknown" | intermediate | highest |
-| Predicts human therapeutic outcome | best | intermediate | worst |
-| Ethical regulation | strictest | intermediate | most lax — and the guidelines mostly **protect the experimenter, not the subject** |
+| Information retained | interacting systems and, when awake, potentially behavior | a subset of local relationships | selected cellular or molecular features |
+| Main source of control | comparison across conditions | reduced influence of the rest of the organism | isolation of a narrower process |
+| What remains open | whether the effect is specific to the proposed process | what intact inputs and behavior would change | whether the isolated effect persists in a circuit |
 
-- **The governing sentence, to apply to any result**: *"each step you move away from the awake and behaving animal, the more difficult it becomes to draw inferences… What we gain in control over the experimental preparation, we lose in ability to generalize about data."*
-- **in silico** — computational modeling, named as a fourth preparation.
+- **Name the missing context** (Ch 6, pp. 6-5–6-6 and §6.4.1). An intact but anesthetized preparation and an awake animal are both in vivo. They preserve different evidence about behavior. The preparation label alone cannot rank studies by relevance to a particular claim.
+- **In silico** modeling makes assumptions explicit. Assess its relationship to the observed system through predictions, without placing it on a single scale of biological completeness.
 
 #### Human vs. non-human subjects — the case on both sides
-- **For humans**: the end goal of biomedical research is curing humans, and "a cure developed for rodents might give us a clue… but without seeing how well it works in humans, the therapy won't save human lives." Humans **follow directions without training** ("lie still"), can perform **complex higher-order cognitive tasks** impossible to instruct in animals ("imagine we give you 20 dollars and take away a dollar per wrong answer" — rats and chimpanzees have no concept of currency), and can **self-report** feelings and symptoms. Counterintuitively, **human subjects are often cheaper** — undergraduate participation may be free or ~$10/hour, whereas housing mouse, rat, or monkey colonies "gets very expensive, very quickly."
-- **For non-humans**: ethical constraints forbid harmful manipulations; **invertebrates (worms, flies) face much lighter oversight**, permitting a wider experimental range; some behaviors exist only in non-humans (flying, slithering); and lab animals have **food, housing, and day-night cycles controlled**, eliminating variance sources humans bring.
-- **Genetic similarity ladder** (as given): humans are 99.9% identical to each other; **macaque ~93%** and the closest common model; then rat, mouse, zebrafish, *Drosophila*, *C. elegans*. **But**: even macaques "have different metabolic and physiological processes, and our behaviors are much different from theirs" — genetic similarity is not behavioral similarity.
-- **WEIRD sampling — the population-validity problem, with numbers.** Most psychology subjects are **W**estern, **E**ducated, **I**ndustrialized, **R**ich, **D**emocratic. **~96% of psychology studies use WEIRD subjects, who are ~12% of the global population.** WEIRD people perform differently on behavioral tasks — **even susceptibility to the Müller-Lyer illusion varies with WEIRD-ness.** *That last fact is the strongest form of the argument: if a low-level perceptual illusion is culturally contingent, "basic" cognitive findings cannot be assumed universal.*
-- Human variability generally: different backgrounds, experiences, flaws, biases; mood and mind-state alter behavior profoundly.
+- **Human tasks** can exploit instructions about hypothetical outcomes and first-person reports. Ask whether either operation is essential to the proposed comparison.
+- **Nonhuman tasks** can offer control over experience and context or access to a behavior specific to another species. Check whether the operation performed corresponds to the human task.
+- **Genetic similarity** (Figure 6.4) does not establish that two species solve a problem in the same way. Specify the physiological or behavioral correspondence needed for the inference.
+- **Sampling** (Figure 6.5). The first edition contrasts a study estimate of about 96% of psychology studies using Western, educated, industrialized, rich and democratic samples with about 12% of the world population. These have different denominators and describe the chapter’s historical comparison. The Müller-Lyer example asks whether even a seemingly basic perceptual result transfers across populations.
+- **Individual context.** Prior experience and momentary state can also vary within a population. Distinguish these from a claim about a population as a whole.
 
 #### 6.1 Imaging brain *activity* (structure/anatomy)
 - **Historical framing with a methodological moral**: Broca's autopsy of **"Patient Tan"** (severe language deficit, could say only "tan") revealed highly localized left-hemisphere damage. Contemporaneously, **Gall's phrenology** claimed personality from skull bumps. **Both support localization of function** — the difference is that phrenology "is a fad unsupported by the rigorous methodology of science." *The shared conclusion does not validate the method; the method has to stand on its own.* Modern addition: connections *between* areas matter as much as areas.
 - **CT / CAT scan** — *"Does the patient have a brain tumor, and where?"* A 3D X-ray: an X-ray gun revolves around the body, a computer detector opposite compiles 2D slices into a 3D reconstruction. Dense material (bone) → white; less dense (air, CSF) → dark. **Spatial resolution ~0.5 mm**; temporal resolution not a consideration (used to track change over days). Strengths: **noninvasive**, usable on the living, **minutes** for a full head scan. Cost: **X-rays are highly mutagenic** (they interfere with DNA replication); a single head CT ≈ a few months of background exposure — prescribed when diagnostic value outweighs the risk.
 - **DTI (Diffusion Tensor Imaging, 1994)** — *"Is this white matter tract's volume important for normal language processing?"* Uses MRI to detect water movement. **Isotropic diffusion**: a molecule in a cup moves any direction with equal probability. **Anisotropic diffusion**: in biological tissue movement is constrained — water diffuses easily *along* a white matter tract, poorly *across* it. DTI reads out that anisotropy. **Spatial resolution ~millimeters. Key limitation: DTI cannot give the *directionality* of axonal projections** (soma-to-terminal orientation is invisible). *Cite this whenever a tractography result is read as a directed connection.*
-- **CLARITY (Deisseroth lab, 2013)** — *"Do layer-5 motor cortex neurons project into the spinal cord?"* The problem: membrane lipids and cytosolic particles refract light unpredictably, so tissue is opaque. The solution: flush the brain with chemicals forming a **gel matrix** around every structural component (dendritic spines to axon terminals), then use detergent to **solubilize and wash away the lipids**, leaving the matrix. **Spatial resolution on the order of microns.** Cost: **extremely destructive; cannot be done in a living organism.** The author's analogy is exact — the gel is like a **mold of a hand**: you see fingers, wrinkles, nails, but the mold cannot grip or feel. **All function is destroyed.**
+- **CLARITY (Deisseroth lab, 2013).** A transparent structural preparation can reveal fine features of a projection that are obscured in intact, opaque tissue. The 2021 example compares this with a mold of a hand. The mold preserves the fingers’ shape but cannot demonstrate grip. Tracing a projection leaves open what it transmits in a behaving animal.
 
 #### 6.2 Imaging brain *function*
-- **The premise stated plainly**: "the brain of a recently deceased person might look identical anatomically to that of a living person, but they would exhibit significantly less function." *Anatomy and function require different methods; do not substitute one for the other.*
+- **Anatomy and function.** Similar structure at one scale can accompany radically different activity. Measuring a projection and observing its activity answer different questions.
 - **EEG (Hans Berger, 1920s)** — *"At what times of night does the sleeping brain show synchronized activity?"* Ion movement during action potentials changes the charge of adjacent regions; when millions of cortical neurons fire together the currents are detectable **outside the skull**. Conductive **NaCl gel** plus 20–128 adhesive electrodes, each sensitive to ~10 μV. Decomposes waveforms into frequency components — **beta (13–30 Hz)** to **delta (0–4 Hz)** and everything between.
-  - **Resolution profile — the textbook example of a trade-off**: **excellent temporal resolution** (sampling up to 10,000 Hz, i.e. 10,000 points/second/electrode, matching the millisecond scale of action potentials) but **poor spatial resolution** — signals only from the outermost layer, and even at 128 electrodes only ~**7 cm³**.
+  - **Resolution trade-off.** In the example, 10,000 samples per second per electrode give 0.1 ms between samples. That spacing alone cannot identify the sources of the voltage. The roughly 7 cm³ figure for a 128-electrode arrangement is the first edition’s illustration of spatial uncertainty, not a universal localization limit.
   - Other strengths: noninvasive, harmless, **cheap and mobile** — "all the machinery needed to run an EEG can be contained within a backpack." Uses: **polysomnography** (our best characterization of sleep phases rests on EEG), depth of anesthesia, **epilepsy** (large synchronous cortical discharge), migraine (waves of unusual cortical activity), and candidate roles in Alzheimer's, depression, possibly ADHD.
 - **PET scan** — *"Which areas decrease in activity in mild cognitive impairment?" "Do drug-dependent people have high opioid receptor density?"* A **tracer** with a radioactive isotope (³H, ¹⁸F) is injected; it emits **positrons**; each positron annihilating with a nearby electron emits **two gamma particles at perpendicular angles**, detected by the scanner. **FDG (fluorodeoxyglucose-F18)** is a radioactive glucose analog taken up by metabolically active tissue; energetically demanding regions get more glucose via vasodilation.
   - **Second, distinct use worth separating: receptor density in vivo** — radiolabeled ligands binding specific receptors (**[¹¹C]raclopride** for dopamine receptors, **[¹⁸F]ASEM** for acetylcholine receptors). *This is a molecular measurement, not an activity measurement — do not conflate the two PET literatures.*
   - **Resolution: poor on both axes** — differences visible only at **5–10 cm³** (nothing below ~1 cm³ detectable), and **tens of seconds to minutes** for a signal change. Costs: **mutagenic** radiation exposure; **tissue boundaries are hard to identify**, so PET is frequently run **simultaneously with CT** for anatomical reference. Largely superseded by fMRI for task-related activity.
 - **fMRI** — *"Which areas change activity when planning a motor action?"* Mechanism, in order: protons spin and align **with or against** a strong magnetic field (hospital magnets ~1 Tesla / 10,000 gauss, "strong enough to lift a car"; research up to 10 T); a **radio wave** knocks them into a high-energy state; as they relax back they **release detectable energy**. **Oxygenated hemoglobin is diamagnetic; deoxygenated hemoglobin is paramagnetic** — so magnetic sensitivity indexes oxygenation. Active regions demand more oxygen, adjacent vessels dilate, and the resulting change is the **BOLD (blood oxygenation level-dependent) signal**.
   - **Resolution**: spatial ~millimeters (better with stronger magnets); **temporal limited by the speed of vessel dilation — seconds to tens of seconds.** *The hemodynamic response, not the scanner, is the temporal bottleneck.*
-  - **Limitations, and this is the most important paragraph in the chapter**:
-    1. **The effect is tiny** — "one study estimates that perfusion increases by only **0.4%** even under the greatest activation."
-    2. **Data are hard to analyze and frequently subject to false positives** — "an infamous study demonstrated that even a **dead salmon** in an fMRI exhibits brain activity that is similar to those reported in other fMRI studies," using standard analysis methods. *This is a multiple-comparisons demonstration; treat it as the standing argument for correction, not as a joke.*
-    3. **The core inferential assumption**: "fMRI also assumes that increased blood flow is directly correlated with the amount of neural activity, **which may not always be the case**."
-    4. **Physical/population constraints that bias what can be studied**: the tunnel is small and claustrophobic — "difficult to safely study anxiety or panic disorder without endangering the patient"; the machine is loud (a real problem for younger subjects); and **magnetosensitive implants** (aneurysm clips, IUDs, shrapnel, even older-generation tattoos with trace metal) risk severe injury or death. *These are not footnotes — they systematically exclude subject populations and topics.*
+  - **Four questions for interpreting an image**
+    1. **How large is the change, and in what quantity?** The first edition cites a 0.4% perfusion estimate from one study. A perfusion percentage cannot stand in for a general BOLD effect size.
+    2. **How many tests were made?** The dead-salmon example illustrates how a map can contain apparent activation in the absence of the proposed neural response. Check the family of tests and the error control.
+    3. **Does vascular coupling hold in this comparison?** A change in blood flow need not track the magnitude of a neural change proportionally.
+    4. **Who could complete the task?** Noise, confinement and study eligibility can affect who contributes data. That selection limits generalization. Equipment-specific eligibility rules belong to the current study protocol.
 
 #### 6.3 Imaging the *cells*
 - **Microscopy** — from van Leeuwenhoek (~40×) to standard lab scopes (400–1,000×) to **electron microscopes (1930s)** resolving nanometers, up to ~1,000,000×. **Fluorescence microscopy** uses filtered light or lasers at specific wavelengths to excite proteins such as **GFP**, which emit at a different wavelength.
@@ -72,17 +72,17 @@ Stated as a single ordered trade-off, and worth internalizing as a gradient rath
 
 #### 6.4 Changing nervous system activity (causal intervention)
 - **Precedents**: **Galvani** (electrically activating a nerve contracts the frog leg — hence "galvanized to action"). **Wilder Penfield (1950s)**: developing an epilepsy treatment, he resected scalp over the skull under **local anesthetic** and stimulated the exposed cortex **in a fully awake patient** — possible because **the brain surface has no pain receptors**. Moving incrementally across motor cortex, he mapped which region controls which muscles.
-- **Electrophysiology ("ephys")** — the **rig**; measures *and* manipulates electrical properties. Origin: the **Loligo squid giant axon** (~1 mm diameter, easily impaled) → **Hodgkin and Huxley, Nobel 1963**. Cellular ephys pairs a microscope with glass **micropipettes** filled with electrolyte, inserted into neurons (or rupturing the membrane) to record and control.
-  - **Its distinctive strength is range**: the same family of techniques addresses behavior, circuits, single neurons, and **individual ion channels** — you can record while a rat performs a task *and* stimulate to see whether behavior changes.
-  - **Its weakness is the preparation ladder**: intact anesthetized → living brain slice → neuronal culture → **frog oocytes expressing neuronal receptors**. Each rung trades inference for control (see the preparations table).
-- **TMS (Transcranial Magnetic Stimulation)** — physics: current through a coil produces a magnetic field, which by **induction** generates an electrical current at a distance. A handheld coil at the scalp electrically activates small brain areas: over motor cortex → muscle contraction; over occipital lobe → **perceived flashes of light**. **Completely noninvasive.** Reported moderate benefits across conditions (motor cortex: chronic pain, Parkinsonian symptoms, post-stroke contralateral motor function; prefrontal: anxiety, depression, cigarette craving, schizophrenia; elsewhere: antiepileptic, auditory hallucinations, tinnitus). **Risks stated, not buried**: temporary headache, localized pain, hearing changes, "bizarre changes in somatosensation," and most severely **seizures**. **"Use of TMS is still highly experimental."** Same magnetosensitive-implant contraindications as fMRI (deep brain stimulators, cochlear implants, aneurysm clips).
-- **Genetic modification** — genomes mapped: *C. elegans* (1998), *Drosophila* (2000), mouse (2002), human (2003), rat (2004), macaque (2007). The manipulation spectrum, worth using precisely: **knock-out** (gene excision, removes function), **knock-in** (gene insertion — e.g. **humanized mice** expressing a human gene), **knock-down** (moderate decrease), **upregulation** (increase), **conditional knock-out** (normal until chemically induced). **CRISPR-Cas9 (2012)** — targeted editing; advantages are simplicity, efficiency, precision.
-  - **Two limitations to carry**: (1) findings are **hard to generalize beyond the specific genetic strain** — a therapy that helps a knock-in mouse model "is certainly a starting place," with "no certainty that the therapy will also be effective in humans"; (2) **unexpected side effects** are hard to predict, since a single manipulation interacts with the rest of physiology.
-- **Optogenetics / Chemogenetics — and the problem they were built to solve.** Early electrical stimulation had two specificity failures: (a) brain regions contain "a hodgepodge of cell populations" releasing different transmitters, so you cannot know which population produced the effect; and (b) the **fibers of passage problem** — the effect may come from axons merely *passing through* the stimulated area rather than from cells in it. **Name this problem explicitly whenever a stimulation or lesion result is interpreted regionally.**
-  - **Optogenetics (Stanford, 2006)**: **channelrhodopsin (ChR2)**, a light-sensitive cation channel built from a rhodopsin-derived light sensor plus a Na⁺-permeable pore. **Blue light (~470 nm)** changes its shape, opening the channel and depolarizing the cell. **A 0.5 ms blue flash suffices to trigger a single action potential; the channel closes in under a millisecond → temporal resolution on the order of milliseconds.** Inhibitory variants: **halorhodopsin** (yellow-green light, pumps Cl⁻ *in*), **archaerhodopsin** (proton pump, extrudes H⁺). **Specificity comes from combining ChR2 with knock-in or viral gene delivery targeted to a defined cell population** — this is what solves the hodgepodge problem.
-  - **Chemogenetics**: **DREADD** — *designer receptor exclusively activated by designer drugs* — a GPCR activated **only by an exogenous drug, never by endogenous neurotransmitters**, so it is silent at rest. Can excite or inhibit depending on the DREADD.
-  - **The trade-off between them, stated as numbers**: DREADD requires drug entry plus GPCR signaling, so it has **far worse temporal resolution than optogenetics — seconds to tens of seconds ex vivo, minutes in a behaving animal.** Choose optogenetics for millisecond-timed causal claims; DREADDs for sustained state manipulation.
-  - **Both are currently used exclusively in non-humans.** Both combine well with other methods — optogenetics + ephys for inter-area connectivity; optogenetics/chemogenetics + behavior for circuit-level causal roles.
+- **Electrophysiology** can record electrical activity and, in some designs, alter it. Distinguish a measurement of what happened from evidence about what would change under a perturbation.
+  - **Range.** A signal from one channel, the firing of a neuron and performance during a task require distinct interpretations even if the recordings belong to the same method family.
+  - **Preparation.** The narrower preparation can answer a question about a local process precisely while leaving the influence of intact inputs unresolved.
+- **Transcranial magnetic stimulation** (Figure 6.28). Different cortical sites can yield different observed responses under electromagnetic induction. The comparison concerns the contribution of the targeted system to the measured response. Historical therapeutic discussion is outside this method-selection example.
+- **Genetic models** vary the presence, expression or context of a gene. Distinguish the intended change from its downstream consequences and specify what is actually observed.
+  - **Generalization.** An effect can depend on the strain and on interactions with other features of the organism. Its relevance to a different species requires separate evidence.
+- **Intervention specificity** (§6.4.4). A region contains several cell populations and axons that pass through it. A regional effect can therefore leave both the responding population and the route of influence ambiguous.
+  - **Optogenetic examples** relate a light-sensitive change in cellular activity to a response on a short timescale. Check which cells actually changed and when.
+  - **Chemogenetic examples** use a receptor-mediated change. Its duration can make a sustained state easier to investigate while leaving the order of brief events unresolved.
+  - **Interpretation.** A method name does not establish temporal precision or selectivity in the data. Evaluate those claims separately.
+  - **Historical scope.** The 2021 chapter frames both as nonhuman research techniques. That is the context of the examples, not a current survey of applications.
 
 #### Sidebar: Introduction to Computational Neuroscience — three model types
 A taxonomy worth using when someone says "we built a model":
@@ -94,18 +94,18 @@ A taxonomy worth using when someone says "we built a model":
 
 ### Ch 1: Introduction — research design and epistemics
 
-#### The three research designs, and exactly what each licenses
-- **Experimental design — "the gold standard."** Goal: establish a **causal** relationship between the **independent variable** (manipulated) and the **dependent variable** (measured), by controlling **confounding variables**. Control achieved by comparing an experimental group with a **control group** as similar as possible in every way except the manipulation, with **random assignment**.
-  - **Worked example given**: *Does studying more increase exam performance?* IV = hours studied; DV = exam grade; **confound = hours slept** (poor sleep impairs recall, and students trade sleep for study). Control it by comparing only students with similar sleep. Control group = students tested without opportunity to study, matched on age, gender distribution, educational history.
-  - **What it licenses**: causality, and — *if the sample is representative* — extrapolation to a larger population.
-  - **Its own artifact**: participants are placed in artificial circumstances. Knowing you are in a study could **worsen** performance through pressure, or **improve** it if you know you are in the experimental group and focus harder. Remedy: experimental and control groups must experience **exactly the same circumstances**.
+#### Where each design gets its comparison
+- **Experiment.** Identify the assigned condition, the measured outcome and the source of variation that makes the groups comparable. Random assignment supports an interpretation of the assigned contrast.
+  - **Study time and examination scores** (Ch 1, pp. 1-4–1-5). The teaching example compares students with similar amounts of sleep. First ask when sleep was measured. Prior sleep could affect both the choice to study and recall. Sleep lost because an extra study session displaced it could mediate the effect of the session.
+  - **Editorial implication.** The effect of assigning an extra session and the effect of studying more with sleep held constant are different questions. Conditioning on a consequence of assignment can change the comparison. For identification assumptions see [Hernán & Robins](reference-hernan-robins-causal-inference.md).
+  - **Participation effects.** Being observed may add pressure or prompt greater effort. Check whether those influences differ across groups and whether they would occur in the setting of interest.
 - **Observational study / quasi-experimental design** — used when a true experiment is impractical or unethical. **No random assignment**, so uncontrolled variables persist.
   - **Worked example**: *Do people with traumatic brain injury have worse hand-eye coordination?* You cannot ethically inflict head injuries, so you compare an already-diagnosed group against a demographically similar undiagnosed group.
-  - **What it licenses: correlation, not causation** — and the specific failure is a **"chicken or the egg" problem**: perhaps poor hand-eye coordination *caused* the accident that produced the head injury. **Always articulate the reverse-causal story explicitly before interpreting a quasi-experimental result.**
+  - **Direction remains open in this comparison.** Coordination difficulties could precede an injury. A difference measured after the event is consistent with more than one temporal sequence.
   - Real instance cited: the **CDC Adverse Childhood Experiences (ACEs)** study, ~17,000 people, linking childhood trauma to premature death.
-- **Case study** — a highly detailed description of a single patient. **Its unique value, stated as a principle: "Examining millions of healthy people may not give us the same insight as studying just one person with a specific injury or disorder."** Instances: **HM** (memory), **Patient Tan** (language), **Patient SM** (fear processing), **Phineas Gage** (1848, frontal lobe and inhibition).
-  - **What it licenses: correlation, not causation, and poor generalizability** — case studies are "descriptions of nearly-one-of-a-kind individuals."
-  - **Its proper role in the inferential chain**: **generating hypotheses that are then tested experimentally.** The model sequence given: HM's bilateral hippocampal removal → research question ("Is the hippocampus needed for the creation of navigational memory?") → rodent experiment with hippocampal lesion (experimental) vs. a different lesion (control) on a memory task. **Use this three-step chain — case → hypothesis → controlled experiment — as the template for how single-case findings should be handled.**
+- **Case evidence.** H.M., Tan, S.M. and Phineas Gage illustrate how an unusual pattern can separate functions that normally change together. State the preserved capacities as well as the impaired ones.
+  - **Scope.** A detailed record of one person leaves the frequency of that pattern in a wider population open. Injury extent and prior performance matter to a proposed mechanism.
+  - **A changed question.** The memory impairment in H.M. motivates a more specific question about forming navigational memories. A comparison in another species also changes the task and the population. State what would connect the new result to the original observation.
 
 #### What neuroscience is NOT — myths and their refutations
 - **"We only use 10% of our brain."** False. We use every part, and most of the brain is active most of the time — **just not all at the same time**. **Ramachandran's traffic-light analogy**: does a traffic light only use 33% of its lights? A properly functioning one uses all three at **precisely controlled times**. And the consequence of failure is real: if too many cells were active at the wrong times — green and red simultaneously — **chaos ensues; one cause of seizures is excessive neural activity.**
@@ -135,44 +135,44 @@ A taxonomy worth using when someone says "we built a model":
 
 ---
 
-## Worked Example — choosing a method from a question (the chapter's own procedure)
-The book pairs every technique with *"Example questions answered."* Reconstructed as a decision procedure:
+## Worked Example — what changed in the firing-rate question?
+Compare the two questions in §§6.4.1 and 6.4.4. The following analysis separates the observations they require.
 
-**Question: "Does activating cortical glutamatergic input change firing rate in the striatum?"**
-1. **What kind of claim?** Causal, not correlational → you need an **intervention**, not an imaging method. This eliminates CT, DTI, PET, fMRI, EEG at a stroke.
-2. **What specificity is required?** A *specific transmitter-defined population* in a region containing many cell types → electrical stimulation fails twice over: the hodgepodge problem and the **fibers of passage** problem. → **optogenetics or chemogenetics.**
-3. **What temporal precision?** "Change in firing rate" driven by a defined input implies millisecond-scale causal timing → **optogenetics (ChR2, ~1 ms)**, not DREADDs (seconds to minutes).
-4. **What readout?** Firing rate of individual striatal neurons → **electrophysiology**, combined with the optogenetic stimulation.
-5. **Which preparation?** If the claim is about circuit connectivity, **ex vivo slice** buys control. If the claim is about behavior, you must pay the in vivo cost — more uncontrolled variables, stricter ethics, but the only route to a behaviorally meaningful inference.
-6. **What does the result NOT license?** Non-human only; strain-specific; and generalization to humans requires its own evidence.
+**How often do striatal neurons fire, and does a particular cortical input change that rate?**
+1. **Name the outcome.** A rate estimate needs a defined set of neurons and a time window. It can answer the first question without identifying the input responsible.
+2. **Identify the extra claim.** The second question concerns a change attributable to cortical glutamatergic input. Co-occurring signals alone cannot distinguish that route from shared drive.
+3. **Check specificity.** A regional disturbance could involve several cell types or fibers of passage. Ask which evidence distinguishes the named input from these alternatives.
+4. **Choose the timescale from the hypothesis.** A change in average rate across a prolonged state and the response immediately following a brief event impose different temporal requirements. The words “firing rate” do not choose between them.
+5. **Check what the preparation retains.** Evidence about an isolated connection leaves open whether an intact circuit recruits it during a behavior.
+6. **Limit the conclusion.** Even a measured rate change attributable to the input would leave the contribution of that change to behavior unresolved.
 
-**The reusable move**: work from *claim type* (causal vs. correlational) → *required specificity* → *required temporal and spatial resolution* → *readout* → *preparation*, and finish by stating what the design cannot support. Running this in reverse — picking a method first and fitting a question to it — is the failure mode the chapter is organized against.
+The key distinction is between resolving the response and isolating its cause. Greater temporal precision addresses the first question only when the hypothesis depends on event timing.
 
 ---
 
 ## Decision Rules & Judgment
 
 - **Assess spatial and temporal resolution when they constrain the claim.** Use the acquisition, preprocessing, and analysis actually employed; source teaching estimates are not universal instrument limits. Explain the limitation that changes the inference rather than reciting numbers for every result.
-- **When temporal resolution is poor, ask what got smeared together.** Two events separated in time appear as one.
-- **Every step away from the awake behaving animal buys control and costs generalizability.** Name where on the in vivo / ex vivo / in vitro / in silico ladder a finding sits before extending it.
+- **Ask what could have merged.** A slow response may conceal several events. Compare their expected separation with the resolution of the measured signal.
+- **Identify what the preparation omits.** An inference about an isolated mechanism needs additional evidence before it can explain behavior in context.
 - **For BOLD, identify the limitations that bear on the inference.** Examine indirect neurovascular measurement, error control, and sampling or scanner constraints. A source example's signal-change estimate is not a universal maximum, and an uncorrected false-positive demonstration is not a verdict on every pipeline.
 - **Before any regional stimulation or lesion interpretation, rule out fibers of passage** — the effect may belong to axons transiting the region, not cells within it. This is the specific problem optogenetics with cell-type-targeted expression was built to solve.
 - **Match the intervention and protocol to the required timescale.** Optogenetic and chemogenetic methods offer different temporal control. Check onset, duration, targeting, readout, and adaptation in the actual protocol; a technique's name alone does not decide whether a chronic or rapid manipulation is valid.
 - **Ask what the preparation preserves or destroys.** The clearing, staining, and IHC protocols described here examine preserved structure. They cannot directly record ongoing activity in the processed specimen; distinguish this from using structural evidence to constrain a functional model.
 - **DTI gives tract volume and orientation, never directionality.** Directionality requires anterograde/retrograde tract tracing.
 - **Assess causal identification rather than relying on the design label.** Examine assignment, confounding, temporal order, intervention specificity, and alternative explanations. The source's simple experiment/quasi-experiment/case-study contrast is a teaching guide, not a rule that settles every causal claim.
-- **A case study's job is to generate a hypothesis for controlled test.** HM → "is the hippocampus needed for navigational memory?" → rodent lesion experiment. A case study cited as if it settled a mechanism is being misused.
-- **Check the sample against the population.** ~96% of psychology studies use WEIRD subjects who are ~12% of humanity, and WEIRD-ness modulates even the Müller-Lyer illusion. Perceptual "basics" are not automatically universal.
+- **Use an informative case to discriminate hypotheses.** A pattern of spared and impaired capacities can challenge a proposed explanation without establishing its frequency or full mechanism.
+- **Check the sample against the population.** The chapter’s WEIRD example concerns sampling and external validity, including perceptual judgments.
 - **Genetic similarity is not behavioral similarity.** Macaques share ~93% of our genome and still differ metabolically, physiologically, and behaviorally.
-- **Findings from genetically modified animals are strain-bound** and carry unpredictable interaction effects; a therapy that works in a knock-in model is "a starting place," not a result about humans.
+- **Report the studied strain and context** when a claim depends on a genetic model. Establish relevance beyond that context separately.
 - **A shared conclusion does not validate a method.** Phrenology and Broca both supported localization of function; only one was science.
 - **When correcting a neuro-myth, give the real phenomenon it distorts.** Neurogenesis is real in hippocampus and olfactory epithelium; plasticity is real but does not extend to neurodegeneration; contralateral organization is real while left/right personality types are not. A correction without the nuance produces a new myth.
 - **Default to "some functions are more localized than others."** Absolutes are rare in neuroscience.
 
 ## Key Takeaways
 1. **Method selection runs from the claim, not from the tool**: causal vs. correlational → specificity needed → spatial and temporal resolution → readout → preparation → an explicit statement of what the design cannot support.
-2. **Spatial and temporal resolution trade off, and the trade is the story** — EEG and fMRI are near-mirror images, which is why they answer different questions and why combining them is the standard move.
-3. **Control and generalizability trade off along the in vivo → in vitro ladder.** Know which rung a finding is on.
+2. **Match spatial and temporal resolution to the question.** A difference in timing and a difference in location need different evidence.
+3. **Control and transfer are separate judgments.** Identify both the comparison made possible and the part of the target system left out.
 4. **BOLD is an indirect signal.** Check the measurement and inferential limitations relevant to the question; do not turn a source-era signal estimate into a fixed ceiling or a mandatory disclaimer.
 5. **Specificity problems — cell-type heterogeneity and fibers of passage — are what modern causal tools exist to solve.** Invoke them whenever a regional intervention is read as a claim about a population.
 6. **Design and identification assumptions constrain causal conclusions.** A design label alone neither proves causation nor exhausts what a study can establish.

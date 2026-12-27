@@ -62,3 +62,7 @@ The following source-local spans were checked for exceptions, peripheral methods
 - Luck's p-value statement is corrected openly rather than silently attributed to the author. Prospective/independent window selection and broader inferential guardrails are editorial integration with the existing skill, not claims that this edition presents every modern practice.
 - The Luck edition mismatch is unresolved at the source-availability level and is explicit in the reference, core, README, and provenance. No material from the unsupplied second edition was invented.
 - Existing reference files and local demonstration/maintenance files were preserved byte-for-byte. Behavioral gains and controlled pre/post non-regression are not claimed; fresh-context runs are unrun.
+
+## Subsequent maintenance
+
+The [27 December 2026 source review](source-review-2026-12-27.md) records later checks and revisions across the 23 works and the demonstration guide. Statements above about unchanged files and assessment status refer to the earlier build.

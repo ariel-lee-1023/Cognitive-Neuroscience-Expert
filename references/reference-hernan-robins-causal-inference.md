@@ -92,6 +92,8 @@ For a time-fixed exposure, **stabilized weights** have numerator `P(A)` and deno
 
 Inspect weight distributions, outliers, overlap, and the covariate balance relevant to the target. A stabilized mean near one is an expected diagnostic under the model, not sufficient evidence of validity. **Truncating weights** trades instability for bias and may change the effective population; disclose it and assess sensitivity instead of presenting truncation as a cure for structural nonpositivity.
 
+What would produce the empty cell again in a fresh sample? In the workplace example (Fine Point 12.2), someone off work cannot receive an exposure available only on site. That stratum lacks a possible comparison even with unlimited observations. Restricting to supported strata changes the target. In the cessation study no one in a small age stratum happened to quit. A model can borrow from nearby ages only if quitting was possible there and the interpolation is defensible. A finite fitted weight cannot tell those cases apart.
+
 ### Chapter 13 — Standardization and the parametric g-formula
 **Locator:** §§13.1–13.5.
 

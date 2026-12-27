@@ -2,9 +2,9 @@
 **Format**: rst (andysbrainbook.readthedocs.io) | **Pages**: ~986 | **Sections**: 265 pages across ~20 courses | **Depth**: study
 
 ## Mental Model (read first)
-This is the library's **inferential-hygiene** source. Its center of gravity is not "how to click through FSL" but *what a neuroimaging result is allowed to mean*: the mass-univariate multiple-comparisons problem, circular/biased analysis, reverse inference, and the criteria for a genuine double dissociation. Its governing discipline is stated as a mantra and then made concrete: **"Look at your data"** — and, crucially, the book's complaint is that the mantra is useless unless you are told *what to look for and what to do about it*, which it then does step by step.
+Start with the claim attached to the map. Does it concern detection, the size of a response, the information in a pattern, or the necessity of a region? The same image can be persuasive for one and inconclusive for another. Trace the contrast through preprocessing, selection of voxels and the statistical comparison.
 
-Second governing idea: **every preprocessing step is a modeling assumption**, so each one must be justified, and the justification cuts both ways (slice-timing correction can be inappropriate in several cases, and leaving too much skull can be preferable to removing too much).
+For each processing step, describe the artifact it should remove and the signal it might destroy. Inspect a case in which those outcomes look different. For example, removing too much tissue at the brain boundary can erase observations needed for a cortical contrast.
 
 **Reach for this book when you need**: whether a claim survives multiple comparisons; whether an ROI was independently defined; whether a reverse inference is warranted; what a real double dissociation requires; the rationale (not just the command) behind a preprocessing step; or the GLM/HRF machinery underlying "activation."
 
@@ -32,56 +32,56 @@ Second governing idea: **every preprocessing step is a modeling assumption**, so
 - Note flagged in the text: some researchers trust AFNI's cluster correction over SPM's (citing the PNAS cluster-failure literature), and the workflow for running `3dClustSim` on SPM residuals is given.
 
 ### Appendix B: Biased Analysis — circularity / double dipping
-- **Core idea, defined precisely**: **circular analysis (non-independence)** occurs "when data are selected based on some criteria, and then tested for significance on that same criteria."
-- **The non-imaging intuition that makes it obvious**: to test whether Four Loko improves exam scores, observe which students improved, then run the group analysis *only on those students*. **No longer a random sample.**
-- **The imaging case, with its full arc** — this is the best-documented methodological correction in the book:
+- **Circular analysis.** If a positive effect earns a voxel admission to a region, testing the same effect in the selected voxels reuses the noise that helped select them.
+- **Simple check.** Select only students whose scores improved, then ask whether this sample improved on average. The rule has already selected the direction of the answer.
+- **How to expose selection bias with a negative control.**
   1. **Grill-Spector et al. (2006)** extracted data from each condition's *significant* voxels in the fusiform face area and found selective activity for faces, animals, cars, and sculptures.
   2. **Baker et al. (2007)** showed that an ROI **outside the brain**, containing significant voxels by chance, reproduces **the same pattern** — which clearly should not happen.
   3. Rerunning with **independent ROIs** on non-brain tissue gave noise, as it should.
   4. A **cross-validated, unbiased** reanalysis of the original data showed FFA responsive to faces **but not selectively responsive to the other categories** — the original pattern disappeared.
 - **Why bias inflates effect size — the mechanism, not just the label.** Suppose the true effect in a set of voxels is 0.3. Threshold at z=1.65 (uncorrected p<0.05). The surviving region overlaps the true-effect voxels **but also includes noise voxels — and by construction only noise voxels that happen to be above threshold.** That one-sided selection biases the effect upward. An independent ROI (e.g. via cross-validation) also contains true-effect and noise voxels, **but its noise voxels are not biased high or low** — the estimate may come out slightly above or below the truth, but it is not systematically inflated.
-- **The 2009 "Voodoo Correlations" paper** ("Puzzlingly High Correlations in fMRI Studies") made this charge broadly. **The two counter-arguments, and the two rebuttals — worth memorizing because the counter-arguments sound reasonable**:
-  - *Counter*: correct for multiple comparisons and the effect is really there. *Counter*: in an exploratory analysis, what's the harm in looking inside significant voxels to see what drives the effect?
-  - **Rebuttal 1**: "the magnitude of the effect is just as important as detecting whether the effect is there, and biased analyses will systematically overestimate it. **Why? Because small studies by definition can only detect large effects.**"
-  - **Rebuttal 2**: a published biased analysis will be read as inferential regardless of caveats. Practical consequence given: **"If you insist on presenting them in a figure, at least don't include error bars."**
-- **Four ways to build an unbiased ROI**: (1) an **atlas**; (2) a **sphere at coordinates reported by another study** — ideally an identical or very similar design, at minimum one tapping the same cognitive process; (3) a **meta-analysis map** (Neurosynth); (4) a **localizer** scan — a separate run generating the contrast (not to be confused with an anatomical localizer).
-- **The subtle form of bias that catches careful people**: you preselect an ACC ROI for a confirmatory analysis; it fails to pass correction; you look at the whole-brain map, see the effect is more pre-SMA, and switch ROIs. **"This is also a biased analysis, because now you know where your effect is before you decide where to extract from."** *Preselection is only protective if it is actually binding.*
+- **Two objections are worth separating.**
+  - If a cluster survived correction, why question the effect? The test for detection and the estimate of magnitude use different evidence.
+  - If a selected plot is exploratory, what can it show? It can describe the selected observations. Its error bars do not automatically describe uncertainty after selection.
+- **For an estimate of magnitude**, define the region on separate data and evaluate it on held-out observations. In cross-validation keep the selection step inside each training fold.
+- **Four possible sources for a region** include a prespecified atlas mask, coordinates from a comparable independent study, an independent meta-analysis or a separate functional localizer. Check what entered the selection, including the choice among candidate masks.
+- **A region can be selected twice.** If the prespecified anterior cingulate contrast fails and the whole-brain result prompts a move to pre-SMA, keep the original result visible. The new region generates a hypothesis for independent testing.
 
 ### Appendix G: Reverse Inference — what a blob does and does not license
-- **Definition**: presented with a result or end state, inferring the cause. Everyday analogues given: coughing → cold (or allergies); wet ground → rain (or sprinklers).
-- **The graded worked example that makes the point**: a single right-motor-cortex cluster → most neuroimagers would infer a left-hand movement, and would probably be right; the alternatives (imagined movement, tactile stimulation blurred across motor and somatosensory cortex by imperfect normalization and a large smoothing kernel) are few. **But** dorsal anterior cingulate + bilateral anterior insula coactivation is consistent with **cognitive control, pain, salience, surprise**, and more. **The inference degrades with the number of processes that activate the region.**
-- **Poldrack (2006, TiCS) — the base-rate criterion.** "You always need to be aware of the **base rate** of activation for a given region." Worked figure: **the anterior cingulate has a base activation rate of ~20%** — 20% of studies find activity there, across a wide range of designs. Used as a prior, that means "there is a high chance that the activity in that region may represent something other than what you think it does."
-- **Selectivity, defined**: a region is selective if it activates for one condition and nothing else. **The more conditions or processes that activate a region, the less selective it is for any one of them.**
-- **How to strengthen a reverse inference — the two legitimate routes**:
-  1. **Converging non-imaging evidence.** Galvanic skin response is much higher for painful/stressful stimuli than for merely novel ones; consistently high GSR alongside elevated ACC BOLD makes the pain/stress claim stronger. *The general move: add a measure that discriminates among the candidate causes.*
-  2. **Necessity evidence.** "Usually the only sure-fire way to determine whether a brain region is **necessary** for a given process is through **lesion studies**, or through a process that temporarily disrupts neural activity in a localized region, for example using **transcranial magnetic stimulation**."
-- **The concrete procedure recommended before writing a discussion section**: type your region into **Neurosynth**, open the meta-analysis map, click the center of mass, click `Studies`. For "amygdala," within the first ten of **over 1,500** studies you find positive and negative valence, emotional faces, fear, face trustworthiness — plus disgust, salience, novelty. **"Clearly, if you are making a strong claim about what effect your study represents, you will need a strong enough study design that has ruled out all the alternatives."**
-- **Also flagged**: Poldrack's argument for a **cognitive ontology** — a controlled vocabulary distinguishing cognitive processes — which "seems to not yet have gained a wide following." And the caveat that meta-analytic base rates are themselves biased, since "certain terms may be overrepresented due to trends in the field or used indiscriminately."
-- **The stakes are named**: scanner billing of $500–$1000/hour; growing interest in fMRI "mind-reading," including **lie detection and courtroom admissibility**.
-- **The reader's checklist, verbatim in force**: "Is this conclusion supported by the evidence? What other possible explanations are there? Was the study designed to rule out these alternatives? Is it true that this blob I'm seeing in this figure supports the author's hypothesis, and nothing else?" Plus the general warning: **"be on guard against explanations that seem too neat, too easy, and too obviously in line with the researcher's hypothesis."**
-- **Author-side obligations**: if the design cannot distinguish two causes, "be upfront about that, and report as much of the data that is relevant" (see Taylor et al. 2023 on highlighting all effects while outlining the significant ones). And **if you will claim selectivity, design for a double dissociation.**
+- **Reverse inference** asks which process produced an observed pattern. Compare plausible processes that would produce the same observation in this task.
+- **Contrast the alternatives.** A right motor effect could follow left-hand movement, imagery or nearby tactile processing. Dorsal anterior cingulate and anterior insula activity could accompany pain, control, salience or surprise. The relevant comparison is how well each alternative predicts the observation.
+- **Base rates** (Poldrack, 2006, as discussed in Appendix G). The example’s roughly 20% anterior cingulate frequency describes how often studies in a reference set reported activation. It does not give the probability that this participant experienced pain.
+- **Editorial distinction.** An activation frequency, the prevalence of a process in a task and the probability of the process given activation are three different quantities. A frequently observed pattern can still distinguish two alternatives if they predict it at different rates.
+- **Separate evidence about the process from evidence about necessity.**
+  1. **Process.** A behavioral or autonomic measure can help if the candidate explanations predict different values. Skin conductance could help distinguish high arousal from a neutral event while leaving pain and stress unresolved.
+  2. **Necessity.** A lesion or a localized perturbation asks about performance when a contribution is disrupted. Account for other impaired operations, spread and compensation before assigning a specific role.
+- **Inspect the tasks behind a map.** The amygdala example spans faces, valence and social judgments. Read the designs that generated the label before treating an apparent association as a selective marker.
+- **Check the vocabulary and sampling.** Terms used inconsistently across studies or concentrated in one research tradition can distort a meta-analytic association. A shared vocabulary of cognitive operations can make comparisons more precise.
+- **Define the reference population.** A result across published group contrasts cannot supply an individual prediction without evidence about that prediction task.
+- **Ask which rival was actually tested.** For each plausible alternative, find the condition in the design that would have produced a different outcome.
+- **Show informative alternatives.** If several conditions move in the same direction, report them alongside the one that reached threshold. A claim about opposite preferences needs a direct comparison.
 - **Afterword — the methodological pivot**: multivariate approaches (**MVPA**) may support stronger decoding inferences, per **Haxby et al. (2001)**, extended now to naturalistic stimuli.
 
 ### Appendix H: Double Dissociations — the criteria
 - **Association vs. dissociation.** An **association** is "Given condition X, we see activation in brain region Y" — the ubiquitous "The neural correlates of…" paper. Associations are limited: they constrain the functional architecture weakly and **obscure differences in activity within a region across conditions**. Exploratory association studies with no hypothesis are the ones most vulnerable to faulty reverse inference — and an outside reader, not knowing how the experiment was built, is **more** likely to be persuaded by them.
 - **Forward inference** (Henson 2006): design from a specific cause to a specific effect, ruling out alternatives.
 - **The assumption forward inference rests on — name it**: **pure insertion**, that adding one condition does not affect the others. "In reality, it is probably more complicated than that": adding a working-memory task to a Flanker task might produce nonlinear increases in overall cognitive effort or spillover between tasks (cf. the **Gratton effect**).
-- **The classical dissociations**: **H.M.** — long-term memories retained, new episodic memories impossible → hippocampus is necessary for *forming* new memories but not for *retaining* already-formed ones (a single dissociation). **Broca's vs. Wernicke's** — damage to left inferior frontal gyrus → **non-fluent aphasia**; damage to left posterior superior temporal gyrus → **fluent aphasia** (speech and writing preserved but disordered) → producing vs. understanding language (a double dissociation).
-- **The five criteria for claiming a double dissociation** — the most operationally useful list in the book:
+- **Distinguish relative impairments.** The historical H.M. example contrasts acquisition of new episodic memories with some retained capacities. Language examples contrast production and comprehension profiles. Each case needs a specified task, a preserved comparison and an account of lesion extent.
+- **The five checks in Appendix H** describe a particular qualitative pattern for two conditions and two regions. Use them when evaluating that pattern.
   1. Within **R1**, a significant positive effect of **Condition A**, but not of Condition B;
   2. Within **R2**, a significant positive effect of **Condition B**, but not of Condition A;
   3. Within **R1**, **A significantly greater than B**;
   4. Within **R2**, **B significantly greater than A**;
   5. A significant **Region × Condition interaction**.
-- **The red herring, explicitly**: a significant Region × Condition interaction with **no significant activity for any condition in R2** is "a genuine but **trivial** interaction, which could be obtained by using a region that doesn't contain any grey matter, such as the **ventricles**." *An interaction alone is not a dissociation.*
-- **Additional assumption**: the conditions should be **orthogonal**, achievable with a complete factorial design.
+- **Interpret the five jointly.** A nonsignificant response alone cannot establish a zero response. An interaction can arise if R1 favors A and R2 has no meaningful signal at all, as in the ventricular example. The opposing within-region comparisons identify the stronger pattern.
+- **Check the design.** The example assumes orthogonal conditions. For the actual analysis, verify the modeled contrasts and their dependence.
 - **Worked examples**: Henson et al. (1999) — **Remember vs. Know**; greater posterior cingulate activity for Remembered but not Known words, greater lateral PFC for Known vs. Remembered, significant Region × Condition interaction, with New words as a control showing no significant activity in either region. Jahn et al. (2016) — independent ROIs built from Neurosynth peak z-scores for "Pain," "Conflict," and "Prediction Error"; the ventral ROI showed a Pain effect but not cognitive effects, the dorsal ROIs the reverse; ROI × Condition interaction F(4,100)=11.33, p<0.001 → double dissociation between dorsal cingulate (below the cingulate sulcus, pain) and pre-SMA (above it, cognition).
 - **Alternative approaches**: **TMS as a "virtual, temporary, reversible lesion"**, penetrating ~1–2 cm into cortex — with the honest limit that depth reach is uncertain, so **fMRI remains better for subcortical structures and cortex buried deep in gyri**. And **de la Vega et al. (2016)** — k-means clustering of Neurosynth data yielding a **tripartite parcellation** of medial frontal cortex with **functional preference profiles** (log odds-ratio): posterior → motor and gaze; middle → conflict and pain; anterior → decision-making, reward, social.
 - **Why functional preference profiles beat a p-value**: they display **statistical significance and effect magnitude across multiple conditions simultaneously**, letting the reader see that several conditions produce similar effects in a region with only one or two reaching significance.
 
 ### Appendix D: Unpacking a Contrast
 - **Core idea**: a significant contrast does not tell you what produced it. For a significant Left−Right difference in right motor cortex, the possibilities are: (a) Left > 0 and greater than Right; (b) Left ≈ 0 and **Right negative**; (c) a combination; (d) **both negative, with Left simply less negative.**
-- **"The only way to determine which of these scenarios is the true one is to extract beta weights for each condition separately."** *A contrast estimate is a difference; interpreting it as a level is the single most common error in reading activation figures.*
+- Estimate each condition against the same baseline in a model that can identify both effects. For example, coefficients of $(2,1)$, $(0,-1)$ and $(-1,-2)$ all yield a difference of 1. Only the first pair puts both conditions above baseline.
 - Extending the same logic across regions gives the double dissociation above.
 
 ### fMRI Short Course: experimental design and the analysis chain
@@ -94,7 +94,7 @@ Second governing idea: **every preprocessing step is a modeling assumption**, so
 
 #### Quality checking ("look at your data" made concrete)
 - **On the anatomical**: watch for (1) **ripples like ripples in a pond** — a motion signature that, if large enough, makes brain extraction or normalization fail; (2) **abnormal intensity differences within grey or white matter** — possible aneurysms or cavernomas, "report to your radiologist right away."
-- **On the functional**: same intensity checks plus **distortions (stretching, warping)** — commonly in **orbitofrontal cortex just above the eyeballs**. Flip through volumes like pages of a book, looking for sudden jerky movements.
+- **Functional images.** Check intensity and distortion, particularly near orbitofrontal cortex, and step through successive volumes to detect sudden movements.
 - **Deidentification** explained: OpenNeuro data have headers stripped *and faces erased* — hence the missing face.
 - **Motion thresholds, with the reasoning**: flag **relative motion greater than half a voxel** volume-to-volume, and **absolute motion greater than one voxel** across a run. For 3×3×3 mm voxels that is 1.5 mm relative, 3 mm absolute. Options beyond that: **scrubbing** or dropping the run. **"These are only guidelines, and you may decide to change these depending on the population you're studying."**
 
@@ -125,15 +125,17 @@ Second governing idea: **every preprocessing step is a modeling assumption**, so
 - **Ideal vs. fitted time-series**: the **ideal time-series** is what you expect given the timing of each stimulus (the HRF convolved with your onsets). Estimating beta weights to fit it to the data yields the **fitted time-series**.
 - **Mass univariate, named and flagged at the point where it matters**: "Since every voxel has its own time-series, we do the procedure above for every voxel in the brain… **As there are tens or hundreds of thousands of voxels in a typical fMRI dataset, later we will need to correct for all of the tests we have done.**"
 - **Timing/onset files** carry three columns: **onset time in seconds relative to scan start**, **duration in seconds**, and **parametric modulation** (set to 1 when unused).
-- **The multi-level structure**: 1st level = model fit within a run; 2nd level = averaging contrast estimates **within** each subject; 3rd level = group analysis across subjects. **Which level to extract from for ROI analysis is a common error — use the 2nd level**, because the 3rd level is a single image with one number per voxel, whereas ROI analysis needs **one contrast estimate per subject**.
+- **Match the estimate to the unit of analysis.** In the three-level example, a run yields a fitted contrast, the within-subject step combines runs and the group step combines subjects. For a between-subject ROI comparison, extract one estimate per subject at the second step. An image of a group mean has already discarded the individual estimates. Follow that distinction even when the software numbers its levels differently.
 
 #### ROI analysis: exploratory vs. confirmatory
 - **Whole-brain / exploratory** — appropriate "when the experimenter doesn't have a hypothesis about where the difference may be located; the result will be used as the basis for future research."
-- **ROI / confirmatory** — "an analysis in which you choose to analyze a region selected **before** you look at whole-brain results."
-- **The independent argument for doing ROI analysis even when the whole-brain result is significant**: "Whole-brain maps can hide important details… The only way to determine what is driving the effect is with ROI analysis, and this is especially important when dealing with **interactions and more sophisticated designs**." (See Appendix D.)
-- **Anatomical vs. spherical ROIs**: **atlas-based masks** (e.g. Harvard-Oxford, **probabilistic** — each voxel carries a probability of belonging to a structure) vs. **spherical ROIs** centered on peak coordinates from another study, which are **independent** by construction.
-- **A practical failure mode worth carrying**: the anatomical paracingulate-gyrus mask gave a non-significant result, and the diagnosis offered is that "the PCG mask covers a very large region; although the PCG is labeled as a single anatomical region, **we may be extracting data from several distinct functional regions.**" *Anatomical labels are not functional units; averaging across a large anatomical ROI can wash out a real effect.*
-- **Binarized vs. probability-weighted extraction** are different analyses (`fslmeants -w` weights by probability) and will give different numbers.
+- **Prespecify a confirmatory ROI** before inspecting the relevant effects. Record the mask and the statistic to be extracted.
+
+- **A contrast estimate and its z statistic answer different questions.** Tutorial 9 describes plotting subject z maps. If the question concerns the size of the estimated response difference, use the contrast estimates in their own units. The same estimate with different uncertainty can give different z values. Label the plotted quantity and its baseline.
+- **Use the condition estimates to unpack interactions.** An independently specified region can reveal which response increased or decreased even when the whole-brain map shows only a difference of differences.
+- **Atlas or sphere?** A probabilistic atlas describes uncertainty in anatomical assignment. A sphere around a published peak narrows the sampled territory. Independence depends on how the coordinates and radius were chosen.
+- **In the paracingulate example** (fMRI Tutorial 9), a large atlas mask may average across several functional regions. A weak estimate is compatible with dilution and with a small effect throughout. A smaller mask chosen after inspecting the same map cannot settle the question independently.
+- **Binarized vs. probability-weighted extraction** use different weights (`fslmeants -w` weights by probability). They can yield different means, even for the same subject and anatomical region.
 - Both analysis types can appear in one study — whole-brain for extent, ROI for targeted confirmation.
 
 ### Machine learning / MVPA
@@ -159,17 +161,17 @@ Second governing idea: **every preprocessing step is a modeling assumption**, so
 ---
 
 ## Worked Example — auditing an activation claim end to end
-The reasoning chain this book equips you to run on any paper or your own analysis:
+Start with the behavioral comparison and work forward to the estimate that would decide it.
 
 1. **Was there a behavioral effect?** If the task produced no reliable behavioral difference, an imaging difference is suspect at the outset — "if you don't see a behavioral effect in your study, you most likely will not find an effect in your imaging data either."
 2. **Is the intended contrast estimable with adequate precision?** Inspect the sampled, convolved design under the assumed HRF, nuisance regressors, and noise model. Close or overlapping responses do not by themselves imply confounding. Fixed timing may be sufficient; evaluate jitter against the actual detection or response-estimation objective.
 3. **Could motion explain the effect?** Task-correlated motion can bias or inflate uncertainty in the contrast. Exact dependence between modeled task and motion effects prevents separating them; imperfect correlation need not. Realignment alone does not remove all motion-induced signal or establish causal attribution.
 4. **Was multiple-comparisons correction applied, and which kind?** Was the reported number a **cluster-defining threshold** (not a correction) or a corrected alpha? Was the cluster extent derived from simulation or permutation, and how many permutations? Which contiguity rule (NN1/2/3) and sidedness?
 5. **Was the ROI independent of the contrast?** Was it defined from an atlas, prior coordinates, a meta-analysis, or a localizer — or was it drawn from the very map being tested? **Including the ROI-switching case**: was a preselected region abandoned after seeing the whole-brain result?
-6. **Are effect sizes reported from a biased ROI?** If so, the magnitude is systematically inflated, and error bars on that figure are misleading.
+6. **What selected the effect-size estimate?** A threshold on a positive contrast can select upward noise. Check for an independent estimate and an uncertainty calculation that matches the selection procedure.
 7. **What is the contrast actually showing?** Was the difference unpacked into per-condition betas, or is a difference being read as a level?
-8. **What is the base rate of the region?** Run the term through Neurosynth. If the region activates for a dozen processes, the reverse inference is weak regardless of the p-value.
-9. **Is selectivity claimed?** If so, do the data meet all five double-dissociation criteria, including a non-trivial R2 with real signal — or is it a single dissociation, or a trivial interaction against a dead region?
+8. **What else predicts this activation?** Check the tasks underlying any reference frequency and identify a measurement that would separate the leading alternatives.
+9. **Is an opposite preference claimed?** Examine the two within-region differences and their interaction. Check that both regions supplied useful signal.
 10. **What would make the claim stronger?** A converging non-imaging measure that discriminates among candidate causes; a lesion or TMS study for necessity; a multivariate analysis for decoding.
 
 ---
@@ -179,12 +181,12 @@ The reasoning chain this book equips you to run on any paper or your own analysi
 - **A cluster-defining threshold is not an alpha level.** Always ask what the corrected cluster extent was and how it was derived (simulation with an estimated ACF, or permutation with ≥5,000 permutations).
 - **Choose multiple-comparison control for the intended inference.** Bonferroni remains valid for valid voxelwise tests without independence, although it can be conservative. Cluster and permutation methods are alternatives with their own assumptions and inferential targets; document the selected method. See the [Nipraxis derivation](https://textbook.nipraxis.org/bonferroni_correction.html).
 - **Estimate smoothness from the residuals**, not from your smoothing kernel — the estimate will exceed the kernel because smoothness is already present in the data. Round required cluster sizes up.
-- **Define ROIs independently of the contrast being tested**: atlas, prior-study coordinates, meta-analysis map, or localizer. Anything drawn from the map under test is circular.
+- **Define a confirmatory ROI independently of the tested effect.** Check the data that selected the mask, coordinates and comparison.
 - **Preselection only counts if it binds.** Abandoning a preselected ROI because the whole-brain map points elsewhere is a biased analysis, however reasonable it feels.
-- **Never report effect sizes or error bars from a biased ROI.** Detection and magnitude are different claims, and bias inflates magnitude systematically because small studies can only detect large effects.
+- **Separate detection from magnitude.** An exploratory plot after selection needs a clear label. Estimate the effect using data independent of the selection.
 - **Unpack every contrast into per-condition betas before interpreting it.** A significant A−B can mean A is high, B is negative, both negative with A less so, or a mix. A difference is not a level.
-- **Before writing a discussion, check the region's base rate** (Neurosynth). The ACC's ~20% base activation rate means a dACC blob constrains interpretation very little on its own.
-- **Selectivity requires all five double-dissociation criteria**, plus a control region with real signal. An interaction against a region with no activity (the ventricles) is trivially significant and evidentially empty.
+- **Treat meta-analytic activation rates as properties of the reference set.** Compare predicted patterns under the actual alternatives.
+- **For the Appendix H dissociation**, inspect both directions and the interaction against a meaningful comparison region. Use the model estimates to see what each condition contributes.
 - **Necessity requires a lesion or a disruption method** (TMS as a virtual, temporary, reversible lesion). Activation, however strong, is not necessity.
 - **State that BOLD is several inference steps from neural firing** — stimulus → transduction → firing → oxygen demand → blood delivery → hydrogen signal — whenever the strength of the claim depends on it.
 - **Check whether timing supports the intended contrast.** Under the chosen HRF, sampling, nuisance model, and noise covariance, examine contrast estimability and precision. Correlated regressors may yield an estimable but imprecise contrast; exact dependence may leave some contrasts unidentifiable. Jitter can help particular designs and objectives, but is not a universal requirement.
@@ -201,9 +203,9 @@ The reasoning chain this book equips you to run on any paper or your own analysi
 
 ## Key Takeaways
 1. **Mass univariate testing makes multiple-comparisons correction mandatory, and the cluster-defining threshold is not the correction.** Know which number is which.
-2. **Circularity is the field's most common serious error**, it inflates effect sizes systematically, and it has subtle forms — including switching ROIs after seeing the map.
-3. **Reverse inference strength is set by the region's base rate.** A blob in a promiscuous region licenses almost nothing without converging evidence or a design that ruled out alternatives.
-4. **Selectivity claims require the five double-dissociation criteria**, a control region with genuine signal, and preferably an interaction — and necessity requires lesion or TMS evidence.
+2. **Reusing selection data can inflate the reported effect.** Switching masks after seeing the result is one route.
+3. **Compare the proposed explanation with realistic alternatives.** The frequency of a regional signal alone cannot identify its cause.
+4. **A double dissociation concerns opposing preferences.** Perturbation evidence addresses the separate question of necessity.
 5. **A contrast is a difference, not a level.** Always unpack it.
 6. **Every preprocessing step encodes an assumption** and several are genuinely contested (slice timing, smoothing). Justify each one in both directions.
 7. **BOLD is an indirect hemodynamic measure.** Assess the intended contrast using the response model, sampling, task manipulation, nuisance regressors, and noise assumptions. Jitter is one timing option; HRF overlap alone does not establish non-estimability, and mathematical estimability does not guarantee useful precision.

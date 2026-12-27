@@ -24,7 +24,7 @@ Thinking can depend on how a person acts, what sensory and motor experience make
 This table is an **editorial mechanism map**, not the author's named taxonomy. A body-based intervention can recruit several pathways. Compare its informational content, novelty, social interaction, time, and difficulty rather than assigning any benefit to “embodiment.”
 
 ### Chapter 3 — Enactment links words with events
-**Locator:** Glenberg's “Breakfast on the Farm” study and mathematical story problems.
+**Locator:** Glenberg’s “Breakfast on the Farm” study, mathematical story problems and Fischer’s ruler and binder-clip demonstration.
 
 The reported comparison contrasts children acting out sentences with objects and rereading them. Enactment can make agents, actions, objects, and causal sequences explicit, supplying a richer event representation for comprehension. The mechanism is more specific than “children learn by moving”: moving a figurine to implement a relation differs from exercising while hearing an unrelated sentence.
 
@@ -32,14 +32,14 @@ The reported comparison contrasts children acting out sentences with objects and
 
 **Inference boundary:** a comparison with rereading does not eliminate all attention, engagement, or feedback explanations. Motor activation during word processing does not establish that acting is necessary for comprehension, or that phonological instruction should be replaced. Pair with [Reading in the Brain](reference-dehaene-reading-brain.md) when the difficulty concerns decoding rather than understanding an event.
 
-**Concrete-to-abstract transition:** objects can expose a relation but also bind an answer to a familiar layout. Change surface features while preserving the relation, then move between objects, diagrams, speech, and notation. The book's Montessori and Math Dance examples motivate designs; their appeal does not establish comparative efficacy of a whole educational system.
+**Concrete-to-abstract transition.** Keep the same binder clip on the same ruler. Hold the ruler at one end and move the clip progressively closer to the fingers. Bouncing it becomes easier as the mass moves nearer the axis. In Fischer’s classroom example, this gave students a way to reason about a ring and a disc. To test the abstraction, ask what stayed fixed and what changed, then try a new arrangement without the ruler. The classroom response alone cannot isolate the contribution of handling the object from the accompanying explanation.
 
 ### Chapter 5 — Gesture can reveal and alter a representation
 **Locator:** mathematical equivalence, two-finger grouping gesture, gesture–speech mismatch, spatial rotation, and molecule representations.
 
 **Gesture–speech mismatch:** a learner's hands may express information not conveyed in speech. In the book's equivalence example, a grouping gesture can coexist with a spoken add-everything strategy. Treat this as a clue to partially available knowledge or competing representations; it is not proof of full understanding. Ask the learner to explain and test the relation on a changed problem.
 
-**Gesture for the learner:** simulate a rotation, mark a grouping, or maintain spatial relations while reasoning. **Gesture for the observer:** make the teacher's intended relation visible alongside an explanation. Separate these interventions: watching informative gesture and producing one's own gesture need not work identically.
+**A visible relation can play two roles.** Moving two hands as if fitting blocks together can help a learner explore a rotation. An observer may instead use the movement to see which faces matter. A correlation between spontaneous movement and accuracy leaves open whether the stronger learners were better able to represent the rotation in either form. Compare producing, observing and explaining the same relation when testing the benefit of the action.
 
 **Later evidence:** Congdon and colleagues (2017) compared simultaneous speech/gesture with sequential presentation in third-grade mathematics instruction. Simultaneous presentation better supported retention and generalization in that design. The informative relation and its temporal alignment matter; this does not establish that every lesson or learner benefits from more hand movement. [Primary study](https://pubmed.ncbi.nlm.nih.gov/29051690/).
 
@@ -75,9 +75,9 @@ The book links action experience to motor-system recruitment during action obser
 ### Chapters 1 and 8 — Evaluate incidental body-to-mind claims separately
 **Locators:** “The Laughter Club,” “The New Science of Embodied Cognition”; “The Roots of Social Warmth,” “Warm Feelings or a Cold Shoulder?”
 
-**Facial feedback** proposes that facial configuration contributes to felt emotion. The book presents a pencil-induced smile and mood as an example. The later Many Smiles collaboration (2022) supported effects on reported happiness for facial mimicry and voluntary expression, with less conclusive evidence for the unobtrusive pen-in-mouth manipulation. Procedure matters; this result establishes neither a cure for depression nor improved exam performance. [Primary report](https://pubmed.ncbi.nlm.nih.gov/36266452/).
+**Facial feedback** proposes that facial configuration contributes to felt emotion. Changing how a person holds a pencil can be used to test this proposal. Rating a cartoon as funny and reporting a change in one’s own mood are different outcomes. The later Many Smiles collaboration (2022) supported effects on reported happiness for facial mimicry and voluntary expression, with less conclusive evidence for the unobtrusive pen-in-mouth manipulation. Procedure matters; this result establishes neither a cure for depression nor improved exam performance. [Primary report](https://pubmed.ncbi.nlm.nih.gov/36266452/).
 
-**Physical-to-social warmth:** the book discusses warm objects influencing social judgment. Chabris and colleagues (2019) found near-zero effects in two larger, double-blind field replications of the warm-cup and heat-pad experiments. Do not recommend warm drinks as a reliable persuasion or hiring aid. This narrow result does not imply that temperature, discomfort, or social contact never affects cognition. [Primary report](https://doi.org/10.1027/1864-9335/a000361).
+**Physical and social warmth.** In the reported investment game, participants who had handled a cold pack invested less with an anonymous partner than those who had handled a hot one. Invested money is an indirect measure of trust. The following replications concern related tasks. Chabris and colleagues (2019) found near-zero effects in two larger, double-blind field replications of the warm-cup and heat-pad experiments. Do not recommend warm drinks as a reliable persuasion or hiring aid. This narrow result does not imply that temperature, discomfort, or social contact never affects cognition. [Primary report](https://doi.org/10.1027/1864-9335/a000361).
 
 **Posture claims:** distinguish comfort, self-reported feeling, physiological endpoints, and consequential behavior. Ranehill and colleagues (2015) did not replicate the claimed hormonal and risk-tolerance effects of power posing. That finding bounds those endpoints; it does not establish that all posture effects are absent. [Primary report](https://pubmed.ncbi.nlm.nih.gov/25810452/).
 

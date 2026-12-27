@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-27",
+  "starting_commit": "f4052cba674a4655cdb386078a533850f0c2ab8f",
+  "scope": "Local structural, numerical and snapshot checks only. No behavioral execution.",
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "matplotlib": "3.9.2"
+  },
+  "unit_tests_passed": 19,
+  "algebra_checks_passed": 7,
+  "stored_algebra_results_reproduced": true,
+  "demos": [
+    "reward",
+    "accumulation",
+    "timing"
+  ],
+  "artifacts": {
+    "plots": 5,
+    "matrices": 3,
+    "settings": 3
+  },
+  "discovery_link": "../..",
+  "references": {
+    "starting": {
+      "errors": 0,
+      "audited_corrections": 34,
+      "prose_flags": 439
+    },
+    "reviewed": {
+      "errors": 0,
+      "audited_corrections": 34,
+      "prose_flags": 390
+    }
+  },
+  "historical_evidence": {
+    "starting": {
+      "exit": 1,
+      "recorded_runs": 12,
+      "aggregate_runtime": 1,
+      "core_occurrences": 12,
+      "reference_occurrences": 7,
+      "distinct_reference_files": 3,
+      "other_errors": 0,
+      "total": 20
+    },
+    "reviewed": {
+      "exit": 1,
+      "recorded_runs": 12,
+      "aggregate_runtime": 1,
+      "core_occurrences": 12,
+      "reference_occurrences": 16,
+      "distinct_reference_files": 6,
+      "other_errors": 0,
+      "total": 29
+    },
+    "saved_inputs_and_results_unchanged": true
+  },
+  "runtime_sha256": {
+    "SKILL.md": "8125d12eb2ad696438507294619d9798cd9b03ad03ded3c9a7baaabfb24743d3",
+    "references/computational-demonstrations.md": "772f3ce35385e7f411f81f08d1812a25dc5e252461e85994466b3de9c2631d6f",
+    "references/reference-beilock-body-knows-mind.md": "d3b41d56c63bec3fdedce9c777affd87090f56662317b55aea670fcf3f70355a",
+    "references/reference-beilock-choke.md": "110a15401a9c7bc9f6545ea390c2db680b81f7f310aade08d7cb2383ef4d1831",
+    "references/reference-brett-nipraxis.md": "76a4961cdf5ecade459570b3712d9fb1d240cb5fc3415faf2521a33a5667a9b1",
+    "references/reference-byrne-neuroscience-online.md": "b84f20a4d304c195304181e15dfbab145d2c24000f6419fa01e3d00cca2c8beb",
+    "references/reference-craver-explaining-brain.md": "e5e4318413fdf3fc822dfc8217098fa3648f7cfbcb5a45d5b95896a1f278b36f",
+    "references/reference-dayan-abbott-theoretical-neuroscience.md": "f6bb7be7a03370f1bec0ba1b17d58e37bb6ff4233f83cc8e0efd0e3ca4bf25ba",
+    "references/reference-dehaene-consciousness-brain.md": "b817652a797891d5743e9e03e114c693cd3816aee99ca5de8846f7fe55e4f0e2",
+    "references/reference-dehaene-how-we-learn.md": "234ea4ac113a03784104095de9630958df4be5639617e047f4e850dd63304a63",
+    "references/reference-dehaene-number-sense.md": "629d541ec18d84f3d7614ebf1dd15911f41edce7cd70a8e96048ee2f9cd5217d",
+    "references/reference-dehaene-reading-brain.md": "44be50ddf7bbb7ca67380f9fe220dc2ae11cb125b7013486a527ab49c8627ff0",
+    "references/reference-fornito-brain-network-analysis.md": "e2d05bb2947f6e38f3fbb4dfc2991450a3668e8d3bb62775f08bf0b868dcb688",
+    "references/reference-forstmann-model-based-cogneuro.md": "791fc95272032e9f1c1f3618132330886c088c4c066079beba10ff80d5607079",
+    "references/reference-hernan-robins-causal-inference.md": "93322cdaa7b8ef155c7eed547633c747e98015036a2c68e08ad9fb72425f7c3b",
+    "references/reference-jahn-brain-book.md": "7a9a22964b9445d387e7851df7e5770e667e7be8a5430731f815157bb8dd5915",
+    "references/reference-kappenman-luck-erp-components.md": "022057e6daac6295279aec4c0978b2002db77120749a4020863cae51adfefa7a",
+    "references/reference-klingberg-overflowing-brain.md": "ff90f0ba19d64aedecfc859592c83c5568181c81705f7fdcee688a55d82f8b2e",
+    "references/reference-lim-open-neuroscience.md": "6173cea077eb913a62b3de9e3955a8cea916951837174dccac5156e036d1f38c",
+    "references/reference-luck-erp-technique.md": "cc9bf80a01530ca6c1f16500ba5103e5c17d74e22635b0241a89d17463a26d06",
+    "references/reference-oreilly-comp-cog-neuro.md": "46a01fc50b246036391adc4524afbdc095ca73d7734bd9e30f4a225dc5a02b7e",
+    "references/reference-series-computational-psychiatry.md": "6ca3ac8e3c5cd7efca4f9f3d77fc93fde6014e729dc757f00b43954b0e9652de",
+    "references/reference-sterling-health-allostasis.md": "730695d6b1034413da807693fa05537d7bae01c5b024be2a30e07e1eff294081",
+    "references/reference-sterling-laughlin-neural-design.md": "6180fcbbeb190a16b5081042dd3867d83752fe90236bad0879c7fac010d61f38",
+    "references/reference-stocco-explanatory-models.md": "1f65963b8acadcf4a0eb98eba799d58cb36c4a937629a55ca7815307843c37dd"
+  },
+  "optional_http_probe": {
+    "checked": 47,
+    "unverified_urls": [
+      "https://academic.oup.com/scan/article/2/1/31/2362786",
+      "https://doi.org/10.1027/1864-9335/a000361",
+      "https://doi.org/10.1126/science.aah7011",
+      "https://doi.org/10.1177/1745691616635612",
+      "https://doi.org/10.1186/s41235-021-00309-x",
+      "https://www.nature.com/articles/nn1226",
+      "https://www.nature.com/articles/s41586-025-08888-1",
+      "https://www.nature.com/articles/s41588-022-01192-y",
+      "https://www.nejm.org/doi/full/10.1056/NEJMoa1511939"
+    ],
+    "successful_responses": 38,
+    "status_counts": {
+      "403": 5,
+      "200": 24,
+      "503": 4,
+      "203": 14
+    },
+    "all_unverified_links_predate_revision": true
+  }
+}

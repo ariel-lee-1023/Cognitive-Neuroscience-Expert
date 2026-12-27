@@ -2,9 +2,9 @@
 **Format**: md (from pdf, Academic Press 2016) | **Pages**: ~1043 | **Sections**: 11 chapters | **Depth**: study
 
 ## Mental Model (read first)
-This is the library's **network / connectomics** source. Its governing discipline: a brain graph is a **model**, and every graph-theoretic result is conditional on three modelling choices made before any analysis — **how you define nodes, how you define edges, and how you threshold**. Most contested findings in the field trace back to one of those three rather than to biology.
+Two connectomes can differ before a graph statistic is computed. Define the nodes, the observation that counts as an edge and the threshold that decides which edges survive. The resulting graph is a model of those observations.
 
-Its second discipline is the **null model**: a topological measure has no interpretation in isolation. "Small-world," "rich club," "modular," and "hub" are all *comparative* claims, and the comparison is to an explicitly specified ensemble of random networks. **Choosing the null model is choosing the hypothesis.**
+Count triangles to describe a graph. To ask whether clustering is surprising, specify which features a comparison network must preserve. A null that fixes density and a null that also fixes each node’s degree answer different questions.
 
 **Reach for this book when you need**: what a graph measure actually means; whether a network difference between groups is topology or an artifact of thresholding; how to define hubs, modules, or rich clubs defensibly; the multiple-comparisons problem at the scale of edges; or generative models of why the connectome is wired as it is.
 
@@ -50,18 +50,18 @@ Its second discipline is the **null model**: a topological measure has no interp
 - **Small-worldness is a ratio against a null**, so everything in Ch 10 applies. It is also strongly affected by density, so everything in Ch 11 applies too.
 
 ### Ch 9: Modularity — communities and node roles
-- **Defining modules** (9.1) — partitioning nodes into communities with dense within-group and sparse between-group connectivity. **The complications the chapter takes seriously**: module detection is typically an optimization over a quality function with **no unique solution**, results vary across runs and across resolution parameters, and the number of modules is not given by the data.
+- **Defining modules** (9.1). Look for denser connections within than between groups. Competing partitions can score almost equally well. Even a repeatable optimum may merge small groups because the expected number of links between them depends on the wider network. Inspect the resolution parameter separately from variation between optimization runs. Raw modularity scores can be misleading across graphs with different numbers of nodes and modules.
 - **Node roles** (9.2) — once a partition exists, nodes can be classified by whether their connections stay within their module or span modules (provincial vs. connector hubs). **This is the construct that carries most cognitive weight**: "integration" claims usually reduce to connector-hub or between-module connectivity claims.
 - **Comparing and aggregating partitions** (9.3) — because a single partition is unstable, defensible practice compares partitions across subjects, runs, or parameter settings and aggregates them.
 - **Dynamic modularity** (9.4) — module structure changing over time, the formal apparatus behind "network reconfiguration" accounts of task performance and learning.
 
 ### Ch 10: Null models — the inferential core of the whole field
-- **Generative models defined**: rules for growing a network in silico. "These rules represent a **generative model** of the network—a model of the processes thought to be important in shaping the topology." Successful replication of observed properties "suggests that the rules defining the model may play an important role in brain network development… **putative mechanisms involved in generating the observed data**."
-- **The reframing that makes this a statistical tool**: "generative models… **define expectations for network organization under a specific hypothesis. The hypothesis is determined by the rules of the generative model.**" Hence two distinct applications:
+- **Generative models** specify rules for building networks. Reproducing a measured property shows that those rules can generate it, leaving competing rules to test.
+- **Two uses of a generative model** depend on which parts of the network are allowed to vary.
   1. **Uncover constraints on wiring** — specify a model that reproduces observed topology; competing models are competing hypotheses about developmental, aging, or disease constraints. "If we find that the **Erdős–Rényi** model provides a poor fit… we should think about other possible models with additional rules."
   2. **Set expectations under the null** — generate an ensemble of random networks, sample the null distribution of the property, and ask whether the observed value is unlikely under it. Null networks also **normalize** measures so they can be compared across datasets.
-- **The load-bearing caveat**: "**Critically, the validity of this approach depends on the appropriateness of the null model.**" A rich club, a small world, and a modular structure are all statements of the form *more than expected under model M* — and changing M changes the answer.
-- **Rewiring null models** (10.2) — randomize an observed network by swapping edges while preserving chosen properties (degree sequence being the standard). **The choice of what to preserve is the choice of what counts as "chance."**
+- **Ask what the comparison rules out.** A rich club could exceed a prediction based on edge count alone yet be unremarkable given the observed degrees.
+- **Maslov–Sneppen rewiring** (§10.2.1, Figure 10.4). On four distinct nodes in a simple undirected graph, replace edges A–B and C–D with A–D and B–C. Reject a proposal if either new edge already exists. Each node loses and gains one neighbor. Repeating valid swaps preserves every degree as well as graph size and density. Degree itself cannot be tested against this ensemble.
 - **Functional connectivity networks need their own nulls** (10.3), because correlation matrices have structural constraints (e.g. transitivity of correlation) that edge-swapping ignores — randomizing a correlation matrix as if it were a free graph can produce matrices no correlation structure could generate.
 - **Generative models of the connectome — the substantive findings**:
   - **Exponential distance rule (EDR)**: $p_{ij} \propto e^{-\eta D_{ij}}$, where $D_{ij}$ is physical distance and $\eta$ tunes the distance penalty. **At $\eta = 0$ this reduces to Erdős–Rényi** — so the distance penalty is the single added ingredient. Motivated by empirical negative-exponential decay of connection probability with distance. Ercsey-Ravasz et al. (2013) found EDR reproduced, in a dense 29-region macaque tract-tracing connectome, the asymmetries in unidirectional connections, the three-node motif frequency spectrum, the eigenvalue spectrum, and the core structure.
@@ -72,11 +72,11 @@ Its second discipline is the **null model**: a topological measure has no interp
 
 ### Ch 11: Statistical connectomics — thresholding and inference
 #### Thresholding: the choice that generates most artifacts
-- **Why it is unavoidable and dangerous**: thresholding removes noisy or spurious links, "**but this step can complicate statistical analysis.**" The framing question: with a patient and a control group, "which single threshold should we choose to make a fair comparison?" — critical **"because many graph theoretical measures are dependent on the number of edges in the graph."**
-- **Weight-based thresholding** — fix $\tau$ (arbitrarily, or by a significance criterion). **Consequence: connection density then varies between networks.** Worked example: applying $\tau = 0.20$ to a schizophrenia patient and a control yields **53% density in the patient and 75% in the control**, purely because mean connectivity differs.
+- **Before thresholding**, decide whether density differences are a nuisance or part of the phenomenon. Many topological measures vary with edge count.
+- **Weight-based thresholding** fixes a cutoff. In Figure 11.1, $\tau = 0.20$ retains 53% of possible links in the patient example and 75% in the control. Different portions of their weight distributions exceed the same cutoff.
 - **Density-based thresholding** — let $\tau$ vary per person to fix density $\kappa$. In the same example, matching $\kappa = 0.20$ requires $\tau \approx 0.30$ for the patient and $\approx 0.41$ for the control.
-- **THE artifact to know — and it is a live one in the clinical literature.** Density-matching forces the patient's network to retain **more low-value correlations, which may be spurious**, and "one consequence of retaining a higher proportion of potentially spurious connectivity estimates is that **the network topology will appear more random**." Several disorders, schizophrenia among them, are reported to show more random topology alongside mean connectivity reductions (Rubinov et al. 2009; Lynall et al. 2010; Stam 2014). **"The increased randomness in network topology seen in schizophrenia may therefore be a consequence of the density-based thresholding procedure itself."** Affects weighted and binary analyses alike.
-- **The conundrum stated honestly, with no clean resolution offered**: topological measures vary with edge count → use density thresholding. But "individual or group variations in connection density may themselves **convey meaningful information**, suggesting that any effect of these variations on network topology is real and should not be removed" → use weight thresholding. **"The choice between the two methods depends on whether or not a difference in connection density is viewed as a confound."** Recommended practice: examine how results vary across thresholds under both approaches.
+- **Examine the added edges.** The lower cutoff in the patient example admits more weak correlations. If these are spurious and located nearly at random, the resulting graph can look more random under either binary or weighted analysis. This is a possible explanation for a group contrast. The threshold alone cannot establish which weak links are false.
+- **Vary both cutoffs.** Matching density can discard a meaningful group difference. Matching weights can leave different edge counts. Show which features persist across the two comparisons and what changes when density itself is the outcome.
 - **Group-level thresholds** — retain connections statistically robust across the sample (e.g. one-sample *t*-test against zero). Shown to reduce false positives and negatives in diffusion MRI (de Reus & van den Heuvel 2013). **Two costs**: they reduce inter-individual variability in binary structure, so remaining variation is carried almost entirely by weights; and **"any reconstruction bias that consistently generates a false positive connection across the sample will also be declared significant"** — a one-sample *t*-test cannot suppress consistent false positives.
 - **Signed weights** need an explicit decision. A positive edge implies "functional cooperation or integration," a negative one "segregation or antagonism." To keep both, threshold on the **absolute** value and carry polarity into later analyses; to keep only positive connections, threshold the signed matrix directly.
 - **Network fragmentation**: stringent thresholds split the network into disconnected components, violating the expected node-connectedness and breaking path-based measures. Fixes: restrict the range of $\tau$/$\kappa$ to values preserving connectedness, or **build up from the minimum spanning tree (MST)**, adding edges in decreasing weight order until the target density is reached — which guarantees node-connectedness by construction.
@@ -100,9 +100,9 @@ The chapter 11 reasoning, as a procedure. Run it on any group-difference network
 
 1. **What are the nodes?** Which parcellation, how many, and were boundaries biologically motivated or arbitrary? Node count changes nearly every measure, and at macroscale "the number of nodes that are delineated can be arbitrary."
 2. **What are the edges?** Structural or functional; weighted or binary; directed (and if human diffusion MRI, direction is *not* recoverable); how were negative weights handled?
-3. **Was mean connectivity different between groups?** If yes, this is where the artifact enters. Lower mean connectivity in patients is extremely common.
+3. **Which edge weights differ between groups?** Compare distributions and the reliability of edges near the proposed cutoffs. A difference of means alone does not determine which links survive.
 4. **Which thresholding was used?**
-   - *Density-matched* → the patient networks necessarily retained more low-weight, likely-spurious edges, which sit approximately at random → **the "more random topology" may be manufactured by the method**. This is the Rubinov/Lynall/Stam pattern the book explicitly flags.
+   - *Density-matched* — does one group need a lower cutoff? If the additional links are unreliable and dispersed, they could create the apparent randomization.
    - *Weight-matched* → densities differ between groups, and most topological measures are density-dependent → **the difference may be a density effect rather than a topology effect**.
    - Either way the finding is confounded; the question is which way.
 5. **Did they show results across a range of thresholds and both methods?** This is the recommended defence, and its absence is a real limitation.
@@ -125,7 +125,7 @@ The chapter 11 reasoning, as a procedure. Run it on any group-difference network
 - **Check node-connectedness before computing path-based measures.** Build from the minimum spanning tree if you need a guarantee.
 - **Group-level thresholds cannot suppress consistent false positives** — a reconstruction bias present in every subject will be declared significant by a one-sample *t*-test.
 - **Consider local thresholding (disparity filter) when heterogeneous weight distributions motivate it.** It tests local heterogeneity rather than absolute magnitude; compare that target with the scientific question before choosing it.
-- **Every topological claim is a claim against a null model. Name the null and what it preserves.** Small-world, rich club, modularity, motif frequency — none has meaning as a raw number.
+- **Name the null for an excess or deficit.** A count describes the observed graph. The claim that the count is unusual depends on the comparison and the properties it preserves.
 - **Use a correlation-appropriate null for functional networks**; edge-swapping randomization ignores the constraints on correlation matrices.
 - **Treat a generative model as a hypothesis about wiring constraints, and report the models that failed.** Vértes et al.'s finding that distance and preferential attachment were *insufficient* is what makes the clustering term informative.
 - **Module partitions are unstable**: report the resolution parameter, run the detection many times, and aggregate or compare partitions rather than reporting one.
@@ -137,9 +137,9 @@ The chapter 11 reasoning, as a procedure. Run it on any group-difference network
 ## Key Takeaways
 1. **Node definition, edge definition, and threshold are modelling choices** made before analysis, and they determine the result more often than biology does.
 2. **The six-property audit** (spatial embedding, node heterogeneity, weights, directionality, edge types, dynamics) tells you what your graph does *not* represent — and current methods deliver few of them at once.
-3. **Density-based thresholding can manufacture "random topology" in a lower-connectivity group.** This is the most consequential artifact in the clinical network literature.
-4. **Every topological measure is comparative.** Small-worldness, rich clubs, modularity and motifs are meaningful only against an explicitly specified null, and the null encodes the hypothesis.
-5. **Generative models turn "why is it wired this way?" into a testable comparison.** Spatial/wiring constraints dominate, but distance alone is insufficient — clustering bias is required for human functional networks.
+3. **Density matching can mimic a more random topology** if it retains many weak, spurious links in one group.
+4. **A null model encodes the hypothesis.** Name the property that is free to vary and the constraints held fixed.
+5. **Compare wiring rules on the same targets.** For the human functional networks in the economical clustering example, adding a preference for shared neighbors helped reproduce properties that the tested distance-only model missed.
 6. **Global tests lack localizing power; edge-level tests face $J \approx N^2$.** Choose deliberately, and use topology-exploiting correction.
 7. **Module partitions are non-unique.** Report resolution and aggregate across runs.
 8. **Interpret difference maps against candidate disease mechanisms**, and expect structural and functional changes to dissociate.

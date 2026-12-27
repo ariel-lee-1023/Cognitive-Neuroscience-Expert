@@ -1,0 +1,3229 @@
+{
+  "date": "2026-12-27",
+  "scope": "Incremental review. The companion source review explains normalization, document offsets and coverage limits.",
+  "sources": {
+    "craver": {
+      "title": "Carl F. Craver — Explaining the Brain: Mechanisms and the Mosaic Unity of Neuroscience (OUP, 2007)",
+      "reference": "references/reference-craver-explaining-brain.md",
+      "lines": 3861,
+      "output_budget": 5350,
+      "documents": [
+        {
+          "key": "craver",
+          "first_line": 1,
+          "last_line": 3861,
+          "sha256": "67422f13c054e3c003042161e833e9d89a99425f084dd256f9633dc987799dc6",
+          "file": "Explaining-the-Brain-Mechanisms-and-the-Mosaic-Unity-of-Neuroscience-Carl-F-Crav.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "dayan": {
+      "title": "Peter Dayan & L. F. Abbott — Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems (December 2000 drafts)",
+      "reference": "references/reference-dayan-abbott-theoretical-neuroscience.md",
+      "lines": 11577,
+      "output_budget": 7300,
+      "documents": [
+        {
+          "key": "dayan",
+          "first_line": 1,
+          "last_line": 11577,
+          "sha256": "1ae54da30b7ecdf41a759d9e7db6ad22b146019f2047ada4ea3161a4a5ec2200",
+          "file": "Theoretical-Neuroscience-Peter-Dayan-Laurence-F-Abbott.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "hernan": {
+      "title": "Miguel A. Hernán & James M. Robins — Causal Inference: What If (February 21, 2020)",
+      "reference": "references/reference-hernan-robins-causal-inference.md",
+      "lines": 6504,
+      "output_budget": 7900,
+      "documents": [
+        {
+          "key": "hernan",
+          "first_line": 1,
+          "last_line": 6504,
+          "sha256": "273b8dfa7938ebaae3fbdfbf20f0fa3bb29f4265fa9fc5cf8754adb268f8d43b",
+          "file": "Causal-Inference-What-If-Miguel-A-Hernan-James-M-Robins.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "luck": {
+      "title": "Steven J. Luck — An Introduction to the Event-Related Potential Technique (first edition, 2005)",
+      "reference": "references/reference-luck-erp-technique.md",
+      "lines": 16792,
+      "output_budget": 6950,
+      "documents": [
+        {
+          "key": "luck",
+          "first_line": 1,
+          "last_line": 16792,
+          "sha256": "ed62353729dcb03547b9f064adc8161ef9cab86cee33b561e49da60c96ae28b8",
+          "file": "An-introduction-to-the-event-related-potential-technique-Luck-Steven-J-Steven-Jo.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "stocco": {
+      "title": "Andrea Stocco — Explanatory Computational Models in Cognitive Neuroscience (January 24, 2023 draft)",
+      "reference": "references/reference-stocco-explanatory-models.md",
+      "lines": 1712,
+      "output_budget": 7650,
+      "documents": [
+        {
+          "key": "stocco",
+          "first_line": 1,
+          "last_line": 1712,
+          "sha256": "d8b2e0e0798f7afc0fbc9764bc04d359a7905b498731a491240236c371d5a648",
+          "file": "Explanatory-Models-in-Cognitive-Neuroscience.md",
+          "matches_prior_provenance": false
+        }
+      ]
+    },
+    "fornito": {
+      "title": "Alex Fornito, Andrew Zalesky & Edward T. Bullmore — Fundamentals of Brain Network Analysis (2016)",
+      "reference": "references/reference-fornito-brain-network-analysis.md",
+      "lines": 26507,
+      "output_budget": 7750,
+      "documents": [
+        {
+          "key": "fornito",
+          "first_line": 1,
+          "last_line": 26507,
+          "sha256": "c95930a6b76b93e50427bad987df25810f40afe2e5e6b653834edcc0928c9b59",
+          "file": "Fundamentals-of-brain-network-analysis-Bullmore-Edward-TFornito-AlexZalesky-etc.md",
+          "matches_prior_provenance": false
+        }
+      ]
+    },
+    "forstmann": {
+      "title": "Birte U. Forstmann & Brandon M. Turner, eds. — An Introduction to Model-Based Cognitive Neuroscience (2nd ed., 2024)",
+      "reference": "references/reference-forstmann-model-based-cogneuro.md",
+      "lines": 21839,
+      "output_budget": 9450,
+      "documents": [
+        {
+          "key": "forstmann",
+          "first_line": 1,
+          "last_line": 21839,
+          "sha256": "3c14e161cfe4ea64d2b07d4375365c3993eeecf36740e91b67dd1eb8ffdcd600",
+          "file": "An-Introduction-to-Model-Based-Cognitive-Neuroscience-Birte-U-Forstmann-Brandon-.md",
+          "matches_prior_provenance": false
+        }
+      ]
+    },
+    "series": {
+      "title": "Peggy Seriès, ed. — Computational Psychiatry: A Primer (MIT Press, 2020)",
+      "reference": "references/reference-series-computational-psychiatry.md",
+      "lines": 4643,
+      "output_budget": 8150,
+      "documents": [
+        {
+          "key": "series",
+          "first_line": 1,
+          "last_line": 4643,
+          "sha256": "4135d44d9162e6b9c6b9eaf2c1331b078d2ad3b17477821fd2743546be83b46c",
+          "file": "Computational-Psychiatry-A-Primer-Series-Peggy-Editor.md",
+          "matches_prior_provenance": false
+        }
+      ]
+    },
+    "kappenman": {
+      "title": "Steven J. Luck & Emily S. Kappenman, eds. — The Oxford Handbook of Event-Related Potential Components (OUP, copyright 2012)",
+      "reference": "references/reference-kappenman-luck-erp-components.md",
+      "lines": 12050,
+      "output_budget": 7450,
+      "documents": [
+        {
+          "key": "kappenman",
+          "first_line": 1,
+          "last_line": 12050,
+          "sha256": "b40c030bd191af650c291af7a62cc660216079fb6c8ee341b14524d3b3cfee25",
+          "file": "The-Oxford-Handbook-of-Event-Related-Potential-Components-Emily-S-Kappenman-and-.md",
+          "matches_prior_provenance": false
+        }
+      ]
+    },
+    "conscious": {
+      "title": "Stanislas Dehaene — Consciousness and the Brain: Deciphering How the Brain Codes Our Thoughts (Viking, 2014)",
+      "reference": "references/reference-dehaene-consciousness-brain.md",
+      "lines": 2827,
+      "output_budget": 5800,
+      "documents": [
+        {
+          "key": "conscious",
+          "first_line": 1,
+          "last_line": 2827,
+          "sha256": "5f47274a9c75a5487d67f70b0d1c6dc4b48cbd6f63d484c73d22ec73b117d5e8",
+          "file": "Consciousness-and-the-Brain-Stanislas-Dehaene.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "learn": {
+      "title": "Stanislas Dehaene — How We Learn: Why Brains Learn Better Than Any Machine … for Now (Viking, 2020)",
+      "reference": "references/reference-dehaene-how-we-learn.md",
+      "lines": 2516,
+      "output_budget": 5850,
+      "documents": [
+        {
+          "key": "learn",
+          "first_line": 1,
+          "last_line": 2516,
+          "sha256": "0f681153768ea875c548ad5ed83477dfb55062bb5b3bd95fbe3ac233c4a10284",
+          "file": "How-We-Learn-Why-Brains-Learn-Better-than-Any-Machine-For-Now-Stanislas-Dehaene.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "reading": {
+      "title": "Stanislas Dehaene — Reading in the Brain: The Science and Evolution of a Human Invention (Viking, 2009)",
+      "reference": "references/reference-dehaene-reading-brain.md",
+      "lines": 3171,
+      "output_budget": 5950,
+      "documents": [
+        {
+          "key": "reading",
+          "first_line": 1,
+          "last_line": 3171,
+          "sha256": "dd13ba37d798ed5d144f8ae43ec9c18ba0632d60a1ac268375fc3e9427a6050b",
+          "file": "Reading-in-the-Brain-Stanislas-Dehaene.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "number": {
+      "title": "Stanislas Dehaene — The Number Sense: How the Mind Creates Mathematics (OUP, 1997, supplied 1999 paperback)",
+      "reference": "references/reference-dehaene-number-sense.md",
+      "lines": 11291,
+      "output_budget": 6050,
+      "documents": [
+        {
+          "key": "number",
+          "first_line": 1,
+          "last_line": 11291,
+          "sha256": "63d9690987aae2650bfb2ae50c5ba2d702462c8d5818665982c12f0ebc6cf156",
+          "file": "Number-Sense-How-the-Mind-Creates-Mathematics-Stanislas-Dehaene.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "design": {
+      "title": "Peter Sterling & Simon Laughlin — Principles of Neural Design (MIT Press, 2015)",
+      "reference": "references/reference-sterling-laughlin-neural-design.md",
+      "lines": 13002,
+      "output_budget": 8650,
+      "documents": [
+        {
+          "key": "design",
+          "first_line": 1,
+          "last_line": 13002,
+          "sha256": "748c7cbfa0481d91012d5c5e337e05152a654fb18e852ed696eb68e105b22b31",
+          "file": "Principles-of-Neural-Design-Peter-Sterling-Simon-Laughlin.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "health": {
+      "title": "Peter Sterling — What Is Health? Allostasis and the Evolution of Human Design (MIT Press, copyright 2020)",
+      "reference": "references/reference-sterling-health-allostasis.md",
+      "lines": 5628,
+      "output_budget": 7800,
+      "documents": [
+        {
+          "key": "health",
+          "first_line": 1,
+          "last_line": 5628,
+          "sha256": "057fcb2bce03d59c31d40316def82fb41dccdda8a6bf778df377d6858ca034a0",
+          "file": "What-Is-Health-Allostasis-and-the-Evolution-of-Human-Design-Peter-Sterling.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "choke": {
+      "title": "Sian Beilock — Choke: What the Secrets of the Brain Reveal About Getting It Right When You Have To (Free Press, 2010 jacket notice, exact edition unverified)",
+      "reference": "references/reference-beilock-choke.md",
+      "lines": 3023,
+      "output_budget": 4600,
+      "documents": [
+        {
+          "key": "choke",
+          "first_line": 1,
+          "last_line": 3023,
+          "sha256": "89f52194791c62bb9310c1430706e5b7eebca4b705eda7df8960833197d1ed08",
+          "file": "Choke-what-the-secrets-of-the-brain-reveal-about-getting-it-right-when-you-have-.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "body": {
+      "title": "Sian Beilock — How the Body Knows Its Mind: The Surprising Power of the Physical Environment to Influence How You Think and Feel (2017 Atria paperback, copyright 2015)",
+      "reference": "references/reference-beilock-body-knows-mind.md",
+      "lines": 2742,
+      "output_budget": 5100,
+      "documents": [
+        {
+          "key": "body",
+          "first_line": 1,
+          "last_line": 2742,
+          "sha256": "6c517d4119f4d7c0563d4799e5dd392eaca2af8e7a9b76fcac3a064022e3b900",
+          "file": "How-the-body-knows-its-mind-the-surprising-power-of-the-physical-environment-to-.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "overflow": {
+      "title": "Torkel Klingberg — The Overflowing Brain: Information Overload and the Limits of Working Memory (OUP, 2009, English translation by Neil Betteridge)",
+      "reference": "references/reference-klingberg-overflowing-brain.md",
+      "lines": 1224,
+      "output_budget": 5150,
+      "documents": [
+        {
+          "key": "overflow",
+          "first_line": 1,
+          "last_line": 1224,
+          "sha256": "145c29b561ac4bd190f4331f2ac24b542cea1063b1571c6cb2ecee4963999ab4",
+          "file": "The-Overflowing-Brain-Torkel-Klingberg.md",
+          "matches_prior_provenance": true
+        }
+      ]
+    },
+    "brett": {
+      "title": "Matthew Brett et al. — Nipraxis: Introduction to Practical Neuroimaging in Python (online teaching text)",
+      "reference": "references/reference-brett-nipraxis.md",
+      "lines": 586,
+      "output_budget": 6150,
+      "documents": [
+        {
+          "key": "brettprob",
+          "first_line": 1,
+          "last_line": 93,
+          "sha256": "4cffb7479a8b0c0964b77c0d272441b0efbbc2abc0f191770b90fc528798b81b",
+          "url": "https://textbook.nipraxis.org/the_problem.html",
+          "original_sha256": "776c430f28f5e5b0e4d2c520424807cad7e5e42d82f9177fe1b717d987049a55"
+        },
+        {
+          "key": "brettassert",
+          "first_line": 94,
+          "last_line": 118,
+          "sha256": "0cfd3fe3bb5f33ffd8a635eeb2461f16db4de1c9b3dc06fc6e6014ec94fa94ea",
+          "url": "https://textbook.nipraxis.org/assert.html",
+          "original_sha256": "232d71676ad1a156b2feaf1f101c119ffed8a5809c932bf8beb000dd8425d72d"
+        },
+        {
+          "key": "brettwhat",
+          "first_line": 119,
+          "last_line": 209,
+          "sha256": "13f84ebb8e003ac8ae34056469a36e6018674bda25e1fac66cd9e2371e5a4465",
+          "url": "https://textbook.nipraxis.org/what_is_an_image.html",
+          "original_sha256": "866c3ace4ef5baaf6d82f9fe3451856db3ec9a95808e360df9f6c6bd3cec341c"
+        },
+        {
+          "key": "brett3d",
+          "first_line": 210,
+          "last_line": 274,
+          "sha256": "f020879cc042d61b1d7d48e5e0b97fe315ac2e6ba7e2c2f674e26ed8e79ce2a8",
+          "url": "https://textbook.nipraxis.org/images_3d.html",
+          "original_sha256": "624fe37103ebcec850ca029175e404aacf97374dd661fcef31d0180dbae81cef"
+        },
+        {
+          "key": "bretthdr",
+          "first_line": 275,
+          "last_line": 308,
+          "sha256": "b2ada10d7095733ac7a871412ca5c2031f40965aeaa38cfe2c5b4d203e4ee151",
+          "url": "https://textbook.nipraxis.org/image_header_and_affine.html",
+          "original_sha256": "e7ea6b424e35cac97ff71e83ebbc0fd04578c82c69494c384e77ce050125766e"
+        },
+        {
+          "key": "brettaff",
+          "first_line": 309,
+          "last_line": 360,
+          "sha256": "792e2c8537defc072e8cefaad8684056bc7a0abb676e3bcb2fab85bee827f42a",
+          "url": "https://textbook.nipraxis.org/images_and_affines.html",
+          "original_sha256": "116f3f3f1273186c9e18934f16ee9aecd7c8cb7481131332838dd50ecde8c437"
+        },
+        {
+          "key": "brettres",
+          "first_line": 361,
+          "last_line": 424,
+          "sha256": "bf444acf5bf6cd3b5b189f9ca9bac2c1d2cd1fbb376532a168c55fe0623c379d",
+          "url": "https://textbook.nipraxis.org/resampling_with_ndimage.html",
+          "original_sha256": "b9e69cd3ed361885176d0e455ed97adbdaeba0c1c1709f218ea5d52c75125dea"
+        },
+        {
+          "key": "brettcing",
+          "first_line": 425,
+          "last_line": 473,
+          "sha256": "6356650c08e0db89908234f4efd023ad968ad90a198bc48ef16873ecb6c5dcd9",
+          "url": "https://textbook.nipraxis.org/anterior_cingulate.html",
+          "original_sha256": "4672626fb9f1912c088b2b2bf4678f9c6e051d559df368c71bae85ccdb8bdbfe"
+        },
+        {
+          "key": "brettconv",
+          "first_line": 474,
+          "last_line": 543,
+          "sha256": "6767c8f2311340e280bcbf05c1f6c2b9c7a6615c4049f78b3ebf1e9f08c2d895",
+          "url": "https://textbook.nipraxis.org/on_convolution.html",
+          "original_sha256": "c246a0e99333ea54dc24c793eba2112e064ad29235f855f59ebea7d1fc97d0b7"
+        },
+        {
+          "key": "bretttest",
+          "first_line": 544,
+          "last_line": 586,
+          "sha256": "a92c3b69fa764f3d0995adfd2c03a2755895f54f33f96368ece60765cd4edeb8",
+          "url": "https://textbook.nipraxis.org/test_one_voxel.html",
+          "original_sha256": "6a1af7c82cb0a3a037e879baf187435191ee9731be1653d808122232427f0dc0"
+        }
+      ]
+    },
+    "jahn": {
+      "title": "Andrew Jahn — Andy’s Brain Book (online tutorials, 1.0 documentation)",
+      "reference": "references/reference-jahn-brain-book.md",
+      "lines": 239,
+      "output_budget": 11450,
+      "documents": [
+        {
+          "key": "jahn9",
+          "first_line": 1,
+          "last_line": 56,
+          "sha256": "f4d3afd1226dcc72b4f299b347d9ce3c158c266e9a6b62215375b2e6e40fe0c1",
+          "url": "https://andysbrainbook.readthedocs.io/en/latest/fMRI_Short_Course/fMRI_09_ROIAnalysis.html",
+          "original_sha256": "20ea7a3a6e5676ee6a89f938808ee3688645473f3b3fc121a6b257f17776df35"
+        },
+        {
+          "key": "jahnB",
+          "first_line": 57,
+          "last_line": 92,
+          "sha256": "a44c41519b665835e51d475594487ebb13fed04e922c99495ed1159a693a0a2d",
+          "url": "https://andysbrainbook.readthedocs.io/en/latest/fMRI_Short_Course/fMRI_Appendices/Appendix_B_BiasedAnalysis.html",
+          "original_sha256": "57a56de51b3b28dde754d96a2f546eb9161edc810d8d3541ad9fc42f0641972a"
+        },
+        {
+          "key": "jahnOtherD",
+          "first_line": 93,
+          "last_line": 115,
+          "sha256": "81b40c5d7877e8171a345252bff83d95d8030212127f9be69eecc21460119428",
+          "url": "https://andysbrainbook.readthedocs.io/en/latest/fMRI_Short_Course/fMRI_Appendices/Appendix_D_OtherStats.html",
+          "original_sha256": "6e68274428e7f46ed17596ec94edbce5973f8b6cab65d688ded162cc8643923d"
+        },
+        {
+          "key": "jahnG",
+          "first_line": 116,
+          "last_line": 136,
+          "sha256": "bfa24dda7fa896b3b5a97fae03ea7440ad7976d66262cca1f3fa5430c46a3ac6",
+          "url": "https://andysbrainbook.readthedocs.io/en/latest/fMRI_Short_Course/fMRI_Appendices/Appendix_G_ReverseInference.html",
+          "original_sha256": "9ec443125e62cf56abec845009a8ae7a8ff5f86816d95cf48ca8c813abba481a"
+        },
+        {
+          "key": "jahnH",
+          "first_line": 137,
+          "last_line": 162,
+          "sha256": "5e6ebb61cda3ac92fc3ca59210f4677233a21fb0dd06ac7d52c1ec18c4d92ee9",
+          "url": "https://andysbrainbook.readthedocs.io/en/latest/fMRI_Short_Course/fMRI_Appendices/Appendix_H_DoubleDissociations.html",
+          "original_sha256": "82a58823b9f130a96746e269021783a6933ba3fc6b8a4dd061943f01a825be52"
+        },
+        {
+          "key": "jahnD",
+          "first_line": 163,
+          "last_line": 239,
+          "sha256": "a9a17fd41e05f984e2049fd33ae40dd57c3ef0c186c6b557c85c622841cb3849",
+          "url": "https://andysbrainbook.readthedocs.io/en/latest/SPM/SPM_Short_Course/AppendixD_DesignOptimization.html",
+          "original_sha256": "1b929a2ec583e6b3ca4b733a52e420122497ef83b067a7c4ea9b35be52e648f7"
+        }
+      ]
+    },
+    "byrne": {
+      "title": "John H. Byrne, Anthony Wright et al. — Neuroscience Online: An Electronic Textbook for the Neurosciences (online edition)",
+      "reference": "references/reference-byrne-neuroscience-online.md",
+      "lines": 1172,
+      "output_budget": 13100,
+      "documents": [
+        {
+          "key": "byrneplastic",
+          "first_line": 1,
+          "last_line": 38,
+          "sha256": "12c9484ed8717e4dae533db7a1ba67d6659983afaad2cd017299f9c29a3c96b4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s1/chapter07.html",
+          "original_sha256": "ed0e8a53cb82bd93d0cf8b6db5b4bb82ff16629c40dd4f118574c0e94a76c11e"
+        },
+        {
+          "key": "byrnehippo",
+          "first_line": 39,
+          "last_line": 198,
+          "sha256": "47299f8f4552a47faf5eb261f0f791dc61b15ddb2b0c2efd2a9e98dd74a13486",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter05.html",
+          "original_sha256": "531bf0551e32a8a667fa5c0ebc9ac6e9be93245336b5f746b8024017cd702286"
+        },
+        {
+          "key": "byrne6",
+          "first_line": 199,
+          "last_line": 255,
+          "sha256": "1555e1730478a60e9a6b189e8d6c82efac2c983aac9b45d3f19a9ecb3a64a66c",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter06.html",
+          "original_sha256": "6f7f6ed64ac206cd0c25a5eb9f779ccb383626036227a1d07bd059a1bc4b3972"
+        },
+        {
+          "key": "byrne7",
+          "first_line": 256,
+          "last_line": 455,
+          "sha256": "79d9df7a7cdeef00cb4eed00bc883d527e52975f17288b9bd9f59c3489c6df4b",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter07.html",
+          "original_sha256": "3fe18916117ef0a4b397956702c31398ea0a28c0305e03b435f6fce9be1022e1"
+        },
+        {
+          "key": "byrnelang",
+          "first_line": 456,
+          "last_line": 659,
+          "sha256": "4484a2263c8081235c6b9a21a9a0c054e2e4b96f1a5b971ddc0b3ddb24251ad6",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter08.html",
+          "original_sha256": "e95ecdbd00bd2c8ed728d8aed97f4963ed440b93930cf0ef93e869c3905ab8fd"
+        },
+        {
+          "key": "byrne9",
+          "first_line": 660,
+          "last_line": 779,
+          "sha256": "b875ca8a05a7450484ac3ef3a04dd2c5da4b00cef976ec2c7074903e42019147",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter09.html",
+          "original_sha256": "74bb7e7e8da0fe10d088ffecf7bad369705a0e449d8364d75f3fe9454a13bf2b"
+        },
+        {
+          "key": "byrne10",
+          "first_line": 780,
+          "last_line": 1098,
+          "sha256": "fa9f45e20b42ab0ed910d1a57172ac15476e1bf5381d12aa2b4d0b13ff9c66c4",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter10.html",
+          "original_sha256": "f047ac478ca32f333864e3358741cd7139d3a53d2a9a2fdaca3b4c2de64d988b"
+        },
+        {
+          "key": "byrne11",
+          "first_line": 1099,
+          "last_line": 1172,
+          "sha256": "1eab41f2f6d3b541c7205b9072b6ee5f1e603ac92e47ad5b480b8533aab6ca74",
+          "url": "https://nba.uth.tmc.edu/neuroscience/m/s4/chapter11.html",
+          "original_sha256": "5f9bdd57b9ab6ed59e17fc091c33a0502a1c9df99c74a12d06d57ba733afa8a3"
+        }
+      ]
+    },
+    "lim": {
+      "title": "Austin Lim — Open Neuroscience Initiative (first edition, 2021)",
+      "reference": "references/reference-lim-open-neuroscience.md",
+      "lines": 21984,
+      "output_budget": 9180,
+      "documents": [
+        {
+          "key": "lim",
+          "first_line": 1,
+          "last_line": 21984,
+          "sha256": "2450497ccb593ed82c982aacd41c670c7343d41dcedb565b5bbc995b17198cdd",
+          "url": "https://drive.google.com/file/d/1n08qgzhG5-RgkoqL_Aa4y1UBSycUcy5g/view",
+          "original_sha256": "77c0662db86c11f960ba7ddbd6f56aa7b93c0e628f73bd2dbdebfbdedefde0b6",
+          "landing_page": "https://www.austinlim.com/download"
+        }
+      ]
+    },
+    "oreilly": {
+      "title": "Randall C. O’Reilly, Yuko Munakata, Michael J. Frank, Thomas E. Hazy and contributors — Computational Cognitive Neuroscience (fourth edition, v1.0.0, 2020)",
+      "reference": "references/reference-oreilly-comp-cog-neuro.md",
+      "lines": 2854,
+      "output_budget": 13150,
+      "documents": [
+        {
+          "key": "oreilly1",
+          "first_line": 1,
+          "last_line": 109,
+          "sha256": "74363f3595ce27ca4212036849eb942021707d7ddd278322ab179e44f897194c",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-01.md",
+          "original_sha256": "74363f3595ce27ca4212036849eb942021707d7ddd278322ab179e44f897194c"
+        },
+        {
+          "key": "oreilly2",
+          "first_line": 110,
+          "last_line": 775,
+          "sha256": "7838b1c722124e6bf32a9f13057688439b22e14138f60c9f04294118a8638855",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-02.md",
+          "original_sha256": "7838b1c722124e6bf32a9f13057688439b22e14138f60c9f04294118a8638855"
+        },
+        {
+          "key": "oreilly3",
+          "first_line": 776,
+          "last_line": 1021,
+          "sha256": "6bff05307b1f9b71ff9c422277580297174bce06f7acf55d26ac40b1b471c11e",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-03.md",
+          "original_sha256": "6bff05307b1f9b71ff9c422277580297174bce06f7acf55d26ac40b1b471c11e"
+        },
+        {
+          "key": "oreilly4",
+          "first_line": 1022,
+          "last_line": 1584,
+          "sha256": "5732b253e9f31667f526640c070bae69aa50ab13c4edc8fce60d4e66be0e20b0",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-04.md",
+          "original_sha256": "5732b253e9f31667f526640c070bae69aa50ab13c4edc8fce60d4e66be0e20b0"
+        },
+        {
+          "key": "oreilly5",
+          "first_line": 1585,
+          "last_line": 1718,
+          "sha256": "629f622607781612e6229662d8a60cfd9df6573f0634a265163ef43ecd7bc646",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-05.md",
+          "original_sha256": "629f622607781612e6229662d8a60cfd9df6573f0634a265163ef43ecd7bc646"
+        },
+        {
+          "key": "oreilly6",
+          "first_line": 1719,
+          "last_line": 1875,
+          "sha256": "fc8ce1a03d018582e0d9039c89a0154c5220ac254fa3e862edba8e61b5afbf93",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-06.md",
+          "original_sha256": "fc8ce1a03d018582e0d9039c89a0154c5220ac254fa3e862edba8e61b5afbf93"
+        },
+        {
+          "key": "oreilly7",
+          "first_line": 1876,
+          "last_line": 2056,
+          "sha256": "b67893ba2cdfc439cf3d4222bf1e3a1ed5bc93e2f2d803a66b7256b60ebb3f69",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-07.md",
+          "original_sha256": "b67893ba2cdfc439cf3d4222bf1e3a1ed5bc93e2f2d803a66b7256b60ebb3f69"
+        },
+        {
+          "key": "oreilly8",
+          "first_line": 2057,
+          "last_line": 2232,
+          "sha256": "a6d3c07874c5294e3d87c00018eb066b2c4129f2a5797341bba7161cd90b5127",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-08.md",
+          "original_sha256": "a6d3c07874c5294e3d87c00018eb066b2c4129f2a5797341bba7161cd90b5127"
+        },
+        {
+          "key": "oreilly9",
+          "first_line": 2233,
+          "last_line": 2482,
+          "sha256": "9c544414152334f5a668564365404c63429998dcada32d320b56ade30d4fff53",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-09.md",
+          "original_sha256": "9c544414152334f5a668564365404c63429998dcada32d320b56ade30d4fff53"
+        },
+        {
+          "key": "oreilly10",
+          "first_line": 2483,
+          "last_line": 2693,
+          "sha256": "f2d825a724d86d213927e0cae22dfcc9e0cb19d38b7c01717758e6574462896e",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/v1.0.0/book/chapter-10.md",
+          "original_sha256": "f2d825a724d86d213927e0cae22dfcc9e0cb19d38b7c01717758e6574462896e"
+        },
+        {
+          "key": "oreilly6updates",
+          "first_line": 2694,
+          "last_line": 2854,
+          "sha256": "1940f970bb89f8d680139a49daf23ae46a15dabdd4a891a8b71bae43b163dd80",
+          "url": "https://raw.githubusercontent.com/compcogneuro/book/055938ce20742cc30344855d28a556416f97d374/book/chapter-06.md",
+          "original_sha256": "1940f970bb89f8d680139a49daf23ae46a15dabdd4a891a8b71bae43b163dd80"
+        }
+      ]
+    },
+    "math": {
+      "title": "Teaching implementation in demos/models.py",
+      "reference": "references/computational-demonstrations.md",
+      "lines": 178,
+      "output_budget": 2300,
+      "documents": [
+        {
+          "key": "math",
+          "first_line": 1,
+          "last_line": 178,
+          "sha256": "df86cf756958b26788c2397f49f3d39eeb2a578a3d3d68df5cbc1bb03fd59472",
+          "file": "demos/models.py"
+        }
+      ]
+    }
+  },
+  "reads": [
+    {
+      "source": "craver",
+      "start": 780,
+      "end": 799,
+      "tokens": 616,
+      "reason": "Trace predictive equations to proposed gates, and restrict interlevel inference with a concrete exception.",
+      "document": "craver",
+      "document_start": 780,
+      "document_end": 799
+    },
+    {
+      "source": "craver",
+      "start": 3046,
+      "end": 3054,
+      "tokens": 803,
+      "reason": "Trace predictive equations to proposed gates, and restrict interlevel inference with a concrete exception.",
+      "document": "craver",
+      "document_start": 3046,
+      "document_end": 3054
+    },
+    {
+      "source": "craver",
+      "start": 3208,
+      "end": 3216,
+      "tokens": 1233,
+      "reason": "Trace predictive equations to proposed gates, and restrict interlevel inference with a concrete exception.",
+      "document": "craver",
+      "document_start": 3208,
+      "document_end": 3216
+    },
+    {
+      "source": "craver",
+      "start": 1728,
+      "end": 1728,
+      "tokens": 460,
+      "reason": "Resolve what specifically discriminates gating and whether a learning category can be revised.",
+      "document": "craver",
+      "document_start": 1728,
+      "document_end": 1728
+    },
+    {
+      "source": "craver",
+      "start": 3094,
+      "end": 3094,
+      "tokens": 513,
+      "reason": "Resolve what specifically discriminates gating and whether a learning category can be revised.",
+      "document": "craver",
+      "document_start": 3094,
+      "document_end": 3094
+    },
+    {
+      "source": "dayan",
+      "start": 8617,
+      "end": 8621,
+      "tokens": 700,
+      "reason": "Check blocking boundary, spike variability and why anatomical length differs from electrical distance.",
+      "document": "dayan",
+      "document_start": 8617,
+      "document_end": 8621
+    },
+    {
+      "source": "dayan",
+      "start": 1090,
+      "end": 1090,
+      "tokens": 226,
+      "reason": "Check blocking boundary, spike variability and why anatomical length differs from electrical distance.",
+      "document": "dayan",
+      "document_start": 1090,
+      "document_end": 1090
+    },
+    {
+      "source": "dayan",
+      "start": 5493,
+      "end": 5497,
+      "tokens": 578,
+      "reason": "Check blocking boundary, spike variability and why anatomical length differs from electrical distance.",
+      "document": "dayan",
+      "document_start": 5493,
+      "document_end": 5497
+    },
+    {
+      "source": "hernan",
+      "start": 3075,
+      "end": 3079,
+      "tokens": 567,
+      "reason": "Separate structural and random positivity failures, misspecification under the sharp null and timing bias.",
+      "document": "hernan",
+      "document_start": 3075,
+      "document_end": 3079
+    },
+    {
+      "source": "hernan",
+      "start": 5329,
+      "end": 5329,
+      "tokens": 406,
+      "reason": "Separate structural and random positivity failures, misspecification under the sharp null and timing bias.",
+      "document": "hernan",
+      "document_start": 5329,
+      "document_end": 5329
+    },
+    {
+      "source": "hernan",
+      "start": 6163,
+      "end": 6167,
+      "tokens": 117,
+      "reason": "Separate structural and random positivity failures, misspecification under the sharp null and timing bias.",
+      "document": "hernan",
+      "document_start": 6163,
+      "document_end": 6167
+    },
+    {
+      "source": "hernan",
+      "start": 3072,
+      "end": 3074,
+      "tokens": 81,
+      "reason": "Locate positivity note number.",
+      "document": "hernan",
+      "document_start": 3072,
+      "document_end": 3074
+    },
+    {
+      "source": "luck",
+      "start": 6277,
+      "end": 6296,
+      "tokens": 330,
+      "reason": "Separate timing variability from filter artifacts and determine when the frequency-domain comparison can mislead.",
+      "document": "luck",
+      "document_start": 6277,
+      "document_end": 6296
+    },
+    {
+      "source": "luck",
+      "start": 6348,
+      "end": 6366,
+      "tokens": 249,
+      "reason": "Separate timing variability from filter artifacts and determine when the frequency-domain comparison can mislead.",
+      "document": "luck",
+      "document_start": 6348,
+      "document_end": 6366
+    },
+    {
+      "source": "luck",
+      "start": 12945,
+      "end": 12979,
+      "tokens": 435,
+      "reason": "Separate timing variability from filter artifacts and determine when the frequency-domain comparison can mislead.",
+      "document": "luck",
+      "document_start": 12945,
+      "document_end": 12979
+    },
+    {
+      "source": "luck",
+      "start": 6367,
+      "end": 6383,
+      "tokens": 251,
+      "reason": "Test the omitted-event subtraction assumption and retrieve the serial search example.",
+      "document": "luck",
+      "document_start": 6367,
+      "document_end": 6383
+    },
+    {
+      "source": "luck",
+      "start": 5829,
+      "end": 5858,
+      "tokens": 415,
+      "reason": "Test the omitted-event subtraction assumption and retrieve the serial search example.",
+      "document": "luck",
+      "document_start": 5829,
+      "document_end": 5858
+    },
+    {
+      "source": "stocco",
+      "start": 107,
+      "end": 107,
+      "tokens": 431,
+      "reason": "Compare explanatory criteria in the knight and fitting passages with the scope of eligibility traces.",
+      "document": "stocco",
+      "document_start": 107,
+      "document_end": 107
+    },
+    {
+      "source": "stocco",
+      "start": 184,
+      "end": 184,
+      "tokens": 440,
+      "reason": "Compare explanatory criteria in the knight and fitting passages with the scope of eligibility traces.",
+      "document": "stocco",
+      "document_start": 184,
+      "document_end": 184
+    },
+    {
+      "source": "stocco",
+      "start": 508,
+      "end": 508,
+      "tokens": 314,
+      "reason": "Compare explanatory criteria in the knight and fitting passages with the scope of eligibility traces.",
+      "document": "stocco",
+      "document_start": 508,
+      "document_end": 508
+    },
+    {
+      "source": "stocco",
+      "start": 472,
+      "end": 476,
+      "tokens": 134,
+      "reason": "Assess presuppositions of using parameters as measurements, and episode ordering of trace reset.",
+      "document": "stocco",
+      "document_start": 472,
+      "document_end": 476
+    },
+    {
+      "source": "stocco",
+      "start": 510,
+      "end": 512,
+      "tokens": 8,
+      "reason": "Assess presuppositions of using parameters as measurements, and episode ordering of trace reset.",
+      "document": "stocco",
+      "document_start": 510,
+      "document_end": 512
+    },
+    {
+      "source": "stocco",
+      "start": 186,
+      "end": 186,
+      "tokens": 0,
+      "reason": "Assess presuppositions of using parameters as measurements, and episode ordering of trace reset.",
+      "document": "stocco",
+      "document_start": 186,
+      "document_end": 186,
+      "result": "Empty after cleaning. No substantive evidence."
+    },
+    {
+      "source": "stocco",
+      "start": 188,
+      "end": 189,
+      "tokens": 159,
+      "reason": "Recover the device example ending and the policy qualification after a figure.",
+      "document": "stocco",
+      "document_start": 188,
+      "document_end": 189
+    },
+    {
+      "source": "stocco",
+      "start": 516,
+      "end": 520,
+      "tokens": 106,
+      "reason": "Recover the device example ending and the policy qualification after a figure.",
+      "document": "stocco",
+      "document_start": 516,
+      "document_end": 520
+    },
+    {
+      "source": "fornito",
+      "start": 14754,
+      "end": 14780,
+      "tokens": 170,
+      "reason": "How modularity hides small communities, what edge swaps really conserve and when equal-density thresholding changes the question.",
+      "document": "fornito",
+      "document_start": 14754,
+      "document_end": 14780
+    },
+    {
+      "source": "fornito",
+      "start": 17020,
+      "end": 17047,
+      "tokens": 489,
+      "reason": "How modularity hides small communities, what edge swaps really conserve and when equal-density thresholding changes the question.",
+      "document": "fornito",
+      "document_start": 17020,
+      "document_end": 17047
+    },
+    {
+      "source": "fornito",
+      "start": 18039,
+      "end": 18064,
+      "tokens": 358,
+      "reason": "How modularity hides small communities, what edge swaps really conserve and when equal-density thresholding changes the question.",
+      "document": "fornito",
+      "document_start": 18039,
+      "document_end": 18064
+    },
+    {
+      "source": "fornito",
+      "start": 17048,
+      "end": 17063,
+      "tokens": 193,
+      "reason": "Check rejected swaps and recover the resolution-limit demonstration despite the damaged two-column extraction.",
+      "document": "fornito",
+      "document_start": 17048,
+      "document_end": 17063
+    },
+    {
+      "source": "fornito",
+      "start": 14806,
+      "end": 14825,
+      "tokens": 256,
+      "reason": "Check rejected swaps and recover the resolution-limit demonstration despite the damaged two-column extraction.",
+      "document": "fornito",
+      "document_start": 14806,
+      "document_end": 14825
+    },
+    {
+      "source": "fornito",
+      "start": 17985,
+      "end": 18014,
+      "tokens": 105,
+      "reason": "Verify the numerical threshold example and separate a shift in mean from an edge-count mechanism.",
+      "document": "fornito",
+      "document_start": 17985,
+      "document_end": 18014
+    },
+    {
+      "source": "stocco",
+      "start": 180,
+      "end": 180,
+      "tokens": 356,
+      "reason": "Check the target law and contrast testing with use as a measuring device.",
+      "document": "stocco",
+      "document_start": 180,
+      "document_end": 180
+    },
+    {
+      "source": "forstmann",
+      "start": 2971,
+      "end": 2990,
+      "tokens": 405,
+      "reason": "Recover parameter settings in simulated data, ask which evidence can change the interpretation of a joint model.",
+      "document": "forstmann",
+      "document_start": 2971,
+      "document_end": 2990
+    },
+    {
+      "source": "forstmann",
+      "start": 21247,
+      "end": 21269,
+      "tokens": 442,
+      "reason": "Recover parameter settings in simulated data, ask which evidence can change the interpretation of a joint model.",
+      "document": "forstmann",
+      "document_start": 21247,
+      "document_end": 21269
+    },
+    {
+      "source": "fornito",
+      "start": 17915,
+      "end": 17945,
+      "tokens": 47,
+      "reason": "Check where the equal-density comparison could introduce weak edges.",
+      "document": "fornito",
+      "document_start": 17915,
+      "document_end": 17945
+    },
+    {
+      "source": "fornito",
+      "start": 17873,
+      "end": 17905,
+      "tokens": 634,
+      "reason": "Verify threshold values from surrounding prose rather than the extracted plot.",
+      "document": "fornito",
+      "document_start": 17873,
+      "document_end": 17905
+    },
+    {
+      "source": "forstmann",
+      "start": 2926,
+      "end": 2948,
+      "tokens": 437,
+      "reason": "Identify the concrete identifiability failure that propagates into the neural analysis.",
+      "document": "forstmann",
+      "document_start": 2926,
+      "document_end": 2948
+    },
+    {
+      "source": "forstmann",
+      "start": 2949,
+      "end": 2970,
+      "tokens": 238,
+      "reason": "What factor in a choice model matters beyond total fit, and what task-specific simulation can distinguish it?",
+      "document": "forstmann",
+      "document_start": 2949,
+      "document_end": 2970
+    },
+    {
+      "source": "series",
+      "start": 1002,
+      "end": 1002,
+      "tokens": 305,
+      "reason": "Distinguish predictive validation and parameter recovery across methods and a disorder chapter, without clinical extrapolation.",
+      "document": "series",
+      "document_start": 1002,
+      "document_end": 1002
+    },
+    {
+      "source": "series",
+      "start": 3157,
+      "end": 3157,
+      "tokens": 451,
+      "reason": "Distinguish predictive validation and parameter recovery across methods and a disorder chapter, without clinical extrapolation.",
+      "document": "series",
+      "document_start": 3157,
+      "document_end": 3157
+    },
+    {
+      "source": "series",
+      "start": 3645,
+      "end": 3645,
+      "tokens": 706,
+      "reason": "Distinguish predictive validation and parameter recovery across methods and a disorder chapter, without clinical extrapolation.",
+      "document": "series",
+      "document_start": 3645,
+      "document_end": 3645
+    },
+    {
+      "source": "kappenman",
+      "start": 410,
+      "end": 410,
+      "tokens": 152,
+      "reason": "Check separability of overlapping language components, lateralized subtraction and the limits of semantic contrasts.",
+      "document": "kappenman",
+      "document_start": 410,
+      "document_end": 410
+    },
+    {
+      "source": "kappenman",
+      "start": 587,
+      "end": 587,
+      "tokens": 145,
+      "reason": "Check separability of overlapping language components, lateralized subtraction and the limits of semantic contrasts.",
+      "document": "kappenman",
+      "document_start": 587,
+      "document_end": 587
+    },
+    {
+      "source": "kappenman",
+      "start": 591,
+      "end": 591,
+      "tokens": 477,
+      "reason": "Check separability of overlapping language components, lateralized subtraction and the limits of semantic contrasts.",
+      "document": "kappenman",
+      "document_start": 591,
+      "document_end": 591
+    },
+    {
+      "source": "kappenman",
+      "start": 7512,
+      "end": 7512,
+      "tokens": 662,
+      "reason": "Check separability of overlapping language components, lateralized subtraction and the limits of semantic contrasts.",
+      "document": "kappenman",
+      "document_start": 7512,
+      "document_end": 7512
+    },
+    {
+      "source": "kappenman",
+      "start": 57,
+      "end": 57,
+      "tokens": 12,
+      "reason": "Identify the edition and check the imbalance caveat immediately following the lateralized example.",
+      "document": "kappenman",
+      "document_start": 57,
+      "document_end": 57
+    },
+    {
+      "source": "kappenman",
+      "start": 593,
+      "end": 594,
+      "tokens": 3,
+      "reason": "Identify the edition and check the imbalance caveat immediately following the lateralized example.",
+      "document": "kappenman",
+      "document_start": 593,
+      "document_end": 594
+    },
+    {
+      "source": "forstmann",
+      "start": 77,
+      "end": 85,
+      "tokens": 165,
+      "reason": "Check chapter attribution of the model-based fMRI discussion.",
+      "document": "forstmann",
+      "document_start": 77,
+      "document_end": 85
+    },
+    {
+      "source": "kappenman",
+      "start": 597,
+      "end": 597,
+      "tokens": 424,
+      "reason": "Check what the difference removes and what survives a lateralized comparison.",
+      "document": "kappenman",
+      "document_start": 597,
+      "document_end": 597
+    },
+    {
+      "source": "series",
+      "start": 3515,
+      "end": 3517,
+      "tokens": 596,
+      "reason": "Check how a circuit model proposes a mechanism and where that explanation remains conditional.",
+      "document": "series",
+      "document_start": 3515,
+      "document_end": 3517
+    },
+    {
+      "source": "forstmann",
+      "start": 20559,
+      "end": 20569,
+      "tokens": 227,
+      "reason": "Determine which uncertainty and fitting claims were conditional in the chapters on control and diffusion.",
+      "document": "forstmann",
+      "document_start": 20559,
+      "document_end": 20569
+    },
+    {
+      "source": "forstmann",
+      "start": 4511,
+      "end": 4531,
+      "tokens": 410,
+      "reason": "Determine which uncertainty and fitting claims were conditional in the chapters on control and diffusion.",
+      "document": "forstmann",
+      "document_start": 4511,
+      "document_end": 4531
+    },
+    {
+      "source": "conscious",
+      "start": 913,
+      "end": 913,
+      "tokens": 331,
+      "reason": "Examine simultaneous target presentation and the proposed bottleneck, looking for limits to a simple refractory interval.",
+      "document": "conscious",
+      "document_start": 913,
+      "document_end": 913
+    },
+    {
+      "source": "conscious",
+      "start": 312,
+      "end": 312,
+      "tokens": 615,
+      "reason": "Examine simultaneous target presentation and the proposed bottleneck, looking for limits to a simple refractory interval.",
+      "document": "conscious",
+      "document_start": 312,
+      "document_end": 312
+    },
+    {
+      "source": "learn",
+      "start": 985,
+      "end": 985,
+      "tokens": 600,
+      "reason": "Contrast passive exposure with a task that demands attention, and test retention through retrieval.",
+      "document": "learn",
+      "document_start": 985,
+      "document_end": 985
+    },
+    {
+      "source": "learn",
+      "start": 1477,
+      "end": 1477,
+      "tokens": 234,
+      "reason": "Contrast passive exposure with a task that demands attention, and test retention through retrieval.",
+      "document": "learn",
+      "document_start": 1477,
+      "document_end": 1477
+    },
+    {
+      "source": "reading",
+      "start": 411,
+      "end": 411,
+      "tokens": 396,
+      "reason": "Compare the visual presentation problem with the asymmetry of mirror recognition in writing.",
+      "document": "reading",
+      "document_start": 411,
+      "document_end": 411
+    },
+    {
+      "source": "reading",
+      "start": 2023,
+      "end": 2023,
+      "tokens": 492,
+      "reason": "Compare the visual presentation problem with the asymmetry of mirror recognition in writing.",
+      "document": "reading",
+      "document_start": 2023,
+      "document_end": 2023
+    },
+    {
+      "source": "number",
+      "start": 2945,
+      "end": 2964,
+      "tokens": 310,
+      "reason": "Check limits of parallel enumeration and the split-brain response modality account.",
+      "document": "number",
+      "document_start": 2945,
+      "document_end": 2964
+    },
+    {
+      "source": "number",
+      "start": 7407,
+      "end": 7433,
+      "tokens": 401,
+      "reason": "Check limits of parallel enumeration and the split-brain response modality account.",
+      "document": "number",
+      "document_start": 7407,
+      "document_end": 7433
+    },
+    {
+      "source": "conscious",
+      "start": 1478,
+      "end": 1478,
+      "tokens": 644,
+      "reason": "Check the two levels of regularity underlying the worked auditory contrast.",
+      "document": "conscious",
+      "document_start": 1478,
+      "document_end": 1478
+    },
+    {
+      "source": "learn",
+      "start": 1481,
+      "end": 1481,
+      "tokens": 577,
+      "reason": "Verify when restudy and retrieval diverge and which comparison controls total encounters.",
+      "document": "learn",
+      "document_start": 1481,
+      "document_end": 1481
+    },
+    {
+      "source": "number",
+      "start": 7434,
+      "end": 7452,
+      "tokens": 335,
+      "reason": "Assess same-hemifield identification and nonverbal responding.",
+      "document": "number",
+      "document_start": 7434,
+      "document_end": 7452
+    },
+    {
+      "source": "conscious",
+      "start": 1480,
+      "end": 1480,
+      "tokens": 0,
+      "reason": "Check the reverse local/global case.",
+      "document": "conscious",
+      "document_start": 1480,
+      "document_end": 1480,
+      "result": "Empty after cleaning. No substantive evidence."
+    },
+    {
+      "source": "conscious",
+      "start": 1481,
+      "end": 1482,
+      "tokens": 333,
+      "reason": "Confirm the second local/global sequence where the preceding blank is an extraction gap.",
+      "document": "conscious",
+      "document_start": 1481,
+      "document_end": 1482
+    },
+    {
+      "source": "learn",
+      "start": 1483,
+      "end": 1485,
+      "tokens": 573,
+      "reason": "See what the foreign-word case separates that an equal-time contrast leaves confounded.",
+      "document": "learn",
+      "document_start": 1483,
+      "document_end": 1485
+    },
+    {
+      "source": "reading",
+      "start": 2025,
+      "end": 2025,
+      "tokens": 0,
+      "reason": "Verify what visual conditions account for the rotation response, and avoid overclaiming the route of development.",
+      "document": "reading",
+      "document_start": 2025,
+      "document_end": 2025,
+      "result": "Empty after cleaning. No substantive evidence."
+    },
+    {
+      "source": "reading",
+      "start": 2029,
+      "end": 2029,
+      "tokens": 317,
+      "reason": "Check how monkey-to-human extrapolation is delimited.",
+      "document": "reading",
+      "document_start": 2029,
+      "document_end": 2029
+    },
+    {
+      "source": "design",
+      "start": 7529,
+      "end": 7529,
+      "tokens": 316,
+      "reason": "Compare code efficiency at the spike, axon and photoreceptor levels.",
+      "document": "design",
+      "document_start": 7529,
+      "document_end": 7529
+    },
+    {
+      "source": "design",
+      "start": 7539,
+      "end": 7539,
+      "tokens": 154,
+      "reason": "Compare code efficiency at the spike, axon and photoreceptor levels.",
+      "document": "design",
+      "document_start": 7539,
+      "document_end": 7539
+    },
+    {
+      "source": "design",
+      "start": 5316,
+      "end": 5316,
+      "tokens": 217,
+      "reason": "Compare code efficiency at the spike, axon and photoreceptor levels.",
+      "document": "design",
+      "document_start": 5316,
+      "document_end": 5316
+    },
+    {
+      "source": "health",
+      "start": 1219,
+      "end": 1221,
+      "tokens": 444,
+      "reason": "Distinguish coordinated anticipation from single-level regulation, and identify the timescale of a change in demand.",
+      "document": "health",
+      "document_start": 1219,
+      "document_end": 1221
+    },
+    {
+      "source": "health",
+      "start": 1731,
+      "end": 1736,
+      "tokens": 265,
+      "reason": "Distinguish coordinated anticipation from single-level regulation, and identify the timescale of a change in demand.",
+      "document": "health",
+      "document_start": 1731,
+      "document_end": 1736
+    },
+    {
+      "source": "choke",
+      "start": 243,
+      "end": 243,
+      "tokens": 329,
+      "reason": "Find an informative within-task contrast between deliberate control and practiced execution.",
+      "document": "choke",
+      "document_start": 243,
+      "document_end": 243
+    },
+    {
+      "source": "choke",
+      "start": 1709,
+      "end": 1709,
+      "tokens": 559,
+      "reason": "Find an informative within-task contrast between deliberate control and practiced execution.",
+      "document": "choke",
+      "document_start": 1709,
+      "document_end": 1709
+    },
+    {
+      "source": "choke",
+      "start": 1844,
+      "end": 1844,
+      "tokens": 629,
+      "reason": "Find an informative within-task contrast between deliberate control and practiced execution.",
+      "document": "choke",
+      "document_start": 1844,
+      "document_end": 1844
+    },
+    {
+      "source": "body",
+      "start": 587,
+      "end": 587,
+      "tokens": 470,
+      "reason": "Identify how the movement changes the representation and whether gesture mismatches help independently of speech.",
+      "document": "body",
+      "document_start": 587,
+      "document_end": 587
+    },
+    {
+      "source": "body",
+      "start": 759,
+      "end": 759,
+      "tokens": 372,
+      "reason": "Identify how the movement changes the representation and whether gesture mismatches help independently of speech.",
+      "document": "body",
+      "document_start": 759,
+      "document_end": 759
+    },
+    {
+      "source": "body",
+      "start": 763,
+      "end": 763,
+      "tokens": 463,
+      "reason": "Identify how the movement changes the representation and whether gesture mismatches help independently of speech.",
+      "document": "body",
+      "document_start": 763,
+      "document_end": 763
+    },
+    {
+      "source": "overflow",
+      "start": 496,
+      "end": 496,
+      "tokens": 244,
+      "reason": "Separate the ability to divide attention from shared processing constraints and assess the comparator for training results.",
+      "document": "overflow",
+      "document_start": 496,
+      "document_end": 496
+    },
+    {
+      "source": "overflow",
+      "start": 815,
+      "end": 815,
+      "tokens": 783,
+      "reason": "Separate the ability to divide attention from shared processing constraints and assess the comparator for training results.",
+      "document": "overflow",
+      "document_start": 815,
+      "document_end": 815
+    },
+    {
+      "source": "body",
+      "start": 772,
+      "end": 772,
+      "tokens": 305,
+      "reason": "Check whether the geometry gesture comparison isolates production and observer conditions.",
+      "document": "body",
+      "document_start": 772,
+      "document_end": 772
+    },
+    {
+      "source": "overflow",
+      "start": 644,
+      "end": 644,
+      "tokens": 378,
+      "reason": "Distinguish improvement from comparison with similarly engaged participants.",
+      "document": "overflow",
+      "document_start": 644,
+      "document_end": 644
+    },
+    {
+      "source": "overflow",
+      "start": 648,
+      "end": 648,
+      "tokens": 370,
+      "reason": "Distinguish improvement from comparison with similarly engaged participants.",
+      "document": "overflow",
+      "document_start": 648,
+      "document_end": 648
+    },
+    {
+      "source": "overflow",
+      "start": 693,
+      "end": 693,
+      "tokens": 773,
+      "reason": "Locate the actual training and transfer tests following the preceding chapter on correlates.",
+      "document": "overflow",
+      "document_start": 693,
+      "document_end": 693
+    },
+    {
+      "source": "overflow",
+      "start": 697,
+      "end": 697,
+      "tokens": 348,
+      "reason": "Locate the actual training and transfer tests following the preceding chapter on correlates.",
+      "document": "overflow",
+      "document_start": 697,
+      "document_end": 697
+    },
+    {
+      "source": "choke",
+      "start": 1978,
+      "end": 1978,
+      "tokens": 557,
+      "reason": "Seek a task-dependent expertise reversal in the putting demonstrations.",
+      "document": "choke",
+      "document_start": 1978,
+      "document_end": 1978
+    },
+    {
+      "source": "choke",
+      "start": 1940,
+      "end": 1940,
+      "tokens": 579,
+      "reason": "Seek a task-dependent expertise reversal in the putting demonstrations.",
+      "document": "choke",
+      "document_start": 1940,
+      "document_end": 1940
+    },
+    {
+      "source": "body",
+      "start": 583,
+      "end": 583,
+      "tokens": 470,
+      "reason": "Locate the material comparison and its physical controls.",
+      "document": "body",
+      "document_start": 583,
+      "document_end": 583
+    },
+    {
+      "source": "choke",
+      "start": 249,
+      "end": 249,
+      "tokens": 562,
+      "reason": "Check whether each numerical contrast in the worked case occurs in the supplied text or was reconstructed.",
+      "document": "choke",
+      "document_start": 249,
+      "document_end": 249
+    },
+    {
+      "source": "choke",
+      "start": 307,
+      "end": 309,
+      "tokens": 519,
+      "reason": "Check whether each numerical contrast in the worked case occurs in the supplied text or was reconstructed.",
+      "document": "choke",
+      "document_start": 307,
+      "document_end": 309
+    },
+    {
+      "source": "design",
+      "start": 7541,
+      "end": 7545,
+      "tokens": 237,
+      "reason": "Check a second advantage or trade-off of an intervening relay.",
+      "document": "design",
+      "document_start": 7541,
+      "document_end": 7545
+    },
+    {
+      "source": "brett",
+      "start": 23,
+      "end": 27,
+      "tokens": 498,
+      "reason": "Find the concrete link between computational practice and the ability to challenge an analysis.",
+      "document": "brettprob",
+      "document_start": 23,
+      "document_end": 27
+    },
+    {
+      "source": "brett",
+      "start": 312,
+      "end": 318,
+      "tokens": 240,
+      "reason": "Check affine composition order and the coordinate systems in which the inverse acts.",
+      "document": "brettaff",
+      "document_start": 4,
+      "document_end": 10
+    },
+    {
+      "source": "brett",
+      "start": 345,
+      "end": 350,
+      "tokens": 117,
+      "reason": "Check affine composition order and the coordinate systems in which the inverse acts.",
+      "document": "brettaff",
+      "document_start": 37,
+      "document_end": 42
+    },
+    {
+      "source": "brett",
+      "start": 363,
+      "end": 378,
+      "tokens": 407,
+      "reason": "Determine which direction the resampler requires and how that differs from a forward registration.",
+      "document": "brettres",
+      "document_start": 3,
+      "document_end": 18
+    },
+    {
+      "source": "brett",
+      "start": 396,
+      "end": 404,
+      "tokens": 201,
+      "reason": "Determine which direction the resampler requires and how that differs from a forward registration.",
+      "document": "brettres",
+      "document_start": 36,
+      "document_end": 44
+    },
+    {
+      "source": "brett",
+      "start": 427,
+      "end": 429,
+      "tokens": 70,
+      "reason": "Determine whether the drawing exercise supplies direct evidence of cytoarchitecture.",
+      "document": "brettcing",
+      "document_start": 3,
+      "document_end": 5
+    },
+    {
+      "source": "brett",
+      "start": 454,
+      "end": 473,
+      "tokens": 618,
+      "reason": "Determine whether the drawing exercise supplies direct evidence of cytoarchitecture.",
+      "document": "brettcing",
+      "document_start": 30,
+      "document_end": 49
+    },
+    {
+      "source": "brett",
+      "start": 476,
+      "end": 483,
+      "tokens": 250,
+      "reason": "Check what a brain imaging temporal forward model assumes before the teaching implementation.",
+      "document": "brettconv",
+      "document_start": 3,
+      "document_end": 10
+    },
+    {
+      "source": "brett",
+      "start": 502,
+      "end": 507,
+      "tokens": 244,
+      "reason": "Check what a brain imaging temporal forward model assumes before the teaching implementation.",
+      "document": "brettconv",
+      "document_start": 29,
+      "document_end": 34
+    },
+    {
+      "source": "jahn",
+      "start": 77,
+      "end": 84,
+      "tokens": 367,
+      "reason": "What makes an ROI independent, and why an orthogonal label needs checking?",
+      "document": "jahnB",
+      "document_start": 21,
+      "document_end": 28
+    },
+    {
+      "source": "jahn",
+      "start": 128,
+      "end": 130,
+      "tokens": 714,
+      "reason": "Locate the actual conditional probabilities in reverse inference.",
+      "document": "jahnG",
+      "document_start": 13,
+      "document_end": 15
+    },
+    {
+      "source": "jahn",
+      "start": 27,
+      "end": 29,
+      "tokens": 212,
+      "reason": "Check the rationale and scope of the demonstration sphere.",
+      "document": "jahn9",
+      "document_start": 27,
+      "document_end": 29
+    },
+    {
+      "source": "jahn",
+      "start": 158,
+      "end": 160,
+      "tokens": 428,
+      "reason": "Contrast testing a direction with comparing two significant labels.",
+      "document": "jahnH",
+      "document_start": 22,
+      "document_end": 24
+    },
+    {
+      "source": "jahn",
+      "start": 148,
+      "end": 156,
+      "tokens": 650,
+      "reason": "Reconstruct the five stated criteria and distinguish the interaction from separate thresholding.",
+      "document": "jahnH",
+      "document_start": 12,
+      "document_end": 20
+    },
+    {
+      "source": "jahn",
+      "start": 85,
+      "end": 86,
+      "tokens": 158,
+      "reason": "Check the data-dependent region replacement example.",
+      "document": "jahnB",
+      "document_start": 29,
+      "document_end": 30
+    },
+    {
+      "source": "brett",
+      "start": 216,
+      "end": 217,
+      "tokens": 134,
+      "reason": "Differentiate the header byte count from the start of the array.",
+      "document": "brett3d",
+      "document_start": 7,
+      "document_end": 8
+    },
+    {
+      "source": "brett",
+      "start": 230,
+      "end": 230,
+      "tokens": 228,
+      "reason": "Differentiate the header byte count from the start of the array.",
+      "document": "brett3d",
+      "document_start": 21,
+      "document_end": 21
+    },
+    {
+      "source": "brett",
+      "start": 294,
+      "end": 294,
+      "tokens": 207,
+      "reason": "Verify the displayed size-of-header field rather than assuming a common offset is the header length.",
+      "document": "bretthdr",
+      "document_start": 20,
+      "document_end": 20
+    },
+    {
+      "source": "jahn",
+      "start": 122,
+      "end": 124,
+      "tokens": 441,
+      "reason": "Check which base rate appears in the example and what it can establish.",
+      "document": "jahnG",
+      "document_start": 7,
+      "document_end": 9
+    },
+    {
+      "source": "jahn",
+      "start": 126,
+      "end": 127,
+      "tokens": 320,
+      "reason": "Verify the reported anterior cingulate example rather than treating its corpus frequency as a prior for a new task.",
+      "document": "jahnG",
+      "document_start": 11,
+      "document_end": 12
+    },
+    {
+      "source": "jahn",
+      "start": 67,
+      "end": 71,
+      "tokens": 623,
+      "reason": "Separate selection bias in the estimated effect from error control for detection.",
+      "document": "jahnB",
+      "document_start": 11,
+      "document_end": 15
+    },
+    {
+      "source": "brett",
+      "start": 44,
+      "end": 50,
+      "tokens": 646,
+      "reason": "Distinguish authority, software reproducibility and the independent check in this teaching argument.",
+      "document": "brettprob",
+      "document_start": 44,
+      "document_end": 50
+    },
+    {
+      "source": "jahn",
+      "start": 146,
+      "end": 146,
+      "tokens": 368,
+      "reason": "Verify the chapter’s orthogonality assumption.",
+      "document": "jahnH",
+      "document_start": 10,
+      "document_end": 10
+    },
+    {
+      "source": "jahn",
+      "start": 174,
+      "end": 176,
+      "tokens": 392,
+      "reason": "Locate the design comparison and the trade-off between estimation and overlap.",
+      "document": "jahnD",
+      "document_start": 12,
+      "document_end": 14
+    },
+    {
+      "source": "jahn",
+      "start": 231,
+      "end": 232,
+      "tokens": 107,
+      "reason": "Locate the design comparison and the trade-off between estimation and overlap.",
+      "document": "jahnD",
+      "document_start": 69,
+      "document_end": 70
+    },
+    {
+      "source": "brett",
+      "start": 51,
+      "end": 53,
+      "tokens": 375,
+      "reason": "Check what methods and failures ought to be reconstructable.",
+      "document": "brettprob",
+      "document_start": 51,
+      "document_end": 53
+    },
+    {
+      "source": "oreilly",
+      "start": 1861,
+      "end": 1869,
+      "tokens": 462,
+      "reason": "Collect the competing accounts of neglect and the discriminating bilateral-lesion prediction.",
+      "document": "oreilly6",
+      "document_start": 143,
+      "document_end": 151
+    },
+    {
+      "source": "oreilly",
+      "start": 2579,
+      "end": 2585,
+      "tokens": 375,
+      "reason": "Check how maintenance, output and updating are separated in the implementation.",
+      "document": "oreilly10",
+      "document_start": 97,
+      "document_end": 103
+    },
+    {
+      "source": "oreilly",
+      "start": 2641,
+      "end": 2641,
+      "tokens": 0,
+      "reason": "Check how maintenance, output and updating are separated in the implementation.",
+      "document": "oreilly10",
+      "document_start": 159,
+      "document_end": 159,
+      "result": "Empty after cleaning. No substantive evidence."
+    },
+    {
+      "source": "oreilly",
+      "start": 1943,
+      "end": 1953,
+      "tokens": 444,
+      "reason": "Check the reward-learning equation and timing in the fourth-edition motor chapter.",
+      "document": "oreilly7",
+      "document_start": 68,
+      "document_end": 78
+    },
+    {
+      "source": "oreilly",
+      "start": 2099,
+      "end": 2101,
+      "tokens": 260,
+      "reason": "Check separation and completion and the chapter heading used in this release.",
+      "document": "oreilly8",
+      "document_start": 43,
+      "document_end": 45
+    },
+    {
+      "source": "oreilly",
+      "start": 2299,
+      "end": 2305,
+      "tokens": 243,
+      "reason": "Check the triangle-model account and specific chapter location in the fourth edition.",
+      "document": "oreilly9",
+      "document_start": 67,
+      "document_end": 73
+    },
+    {
+      "source": "oreilly",
+      "start": 1871,
+      "end": 1873,
+      "tokens": 111,
+      "reason": "Identify the chapter’s name for the attention simulation and avoid claiming measured fit.",
+      "document": "oreilly6",
+      "document_start": 153,
+      "document_end": 155
+    },
+    {
+      "source": "brett",
+      "start": 169,
+      "end": 172,
+      "tokens": 104,
+      "reason": "Check why another introductory page mentions 352 bytes and distinguish its exercise from the structured header.",
+      "document": "brettwhat",
+      "document_start": 51,
+      "document_end": 54
+    },
+    {
+      "source": "brett",
+      "start": 567,
+      "end": 577,
+      "tokens": 388,
+      "reason": "Locate residual and design factors in the denominator.",
+      "document": "bretttest",
+      "document_start": 24,
+      "document_end": 34
+    },
+    {
+      "source": "brett",
+      "start": 586,
+      "end": 586,
+      "tokens": 118,
+      "reason": "Locate residual and design factors in the denominator.",
+      "document": "bretttest",
+      "document_start": 43,
+      "document_end": 43
+    },
+    {
+      "source": "byrne",
+      "start": 287,
+      "end": 290,
+      "tokens": 428,
+      "reason": "Why a reduced system supports cellular analysis and where the connection to behavior remains conditional.",
+      "document": "byrne7",
+      "document_start": 32,
+      "document_end": 35
+    },
+    {
+      "source": "byrne",
+      "start": 312,
+      "end": 312,
+      "tokens": 224,
+      "reason": "Why a reduced system supports cellular analysis and where the connection to behavior remains conditional.",
+      "document": "byrne7",
+      "document_start": 57,
+      "document_end": 57
+    },
+    {
+      "source": "byrne",
+      "start": 684,
+      "end": 686,
+      "tokens": 236,
+      "reason": "Check whether imagining the square from a second vantage point distinguishes attention from loss of the stored scene.",
+      "document": "byrne9",
+      "document_start": 25,
+      "document_end": 27
+    },
+    {
+      "source": "byrne",
+      "start": 689,
+      "end": 691,
+      "tokens": 461,
+      "reason": "Check whether imagining the square from a second vantage point distinguishes attention from loss of the stored scene.",
+      "document": "byrne9",
+      "document_start": 30,
+      "document_end": 32
+    },
+    {
+      "source": "byrne",
+      "start": 291,
+      "end": 292,
+      "tokens": 284,
+      "reason": "Check how a simplified culture constrains a mechanism and whether the short-to-long distinction is absolute.",
+      "document": "byrne7",
+      "document_start": 36,
+      "document_end": 37
+    },
+    {
+      "source": "byrne",
+      "start": 309,
+      "end": 311,
+      "tokens": 446,
+      "reason": "Check how a simplified culture constrains a mechanism and whether the short-to-long distinction is absolute.",
+      "document": "byrne7",
+      "document_start": 54,
+      "document_end": 56
+    },
+    {
+      "source": "byrne",
+      "start": 687,
+      "end": 688,
+      "tokens": 153,
+      "reason": "Check what the petal observation and the object frame add to the imagined square.",
+      "document": "byrne9",
+      "document_start": 28,
+      "document_end": 29
+    },
+    {
+      "source": "byrne",
+      "start": 692,
+      "end": 693,
+      "tokens": 252,
+      "reason": "Check what the petal observation and the object frame add to the imagined square.",
+      "document": "byrne9",
+      "document_start": 33,
+      "document_end": 34
+    },
+    {
+      "source": "lim",
+      "start": 5,
+      "end": 8,
+      "tokens": 15,
+      "reason": "Verify the first-edition title and identify when changing preparation changes generalizability.",
+      "document": "lim",
+      "document_start": 5,
+      "document_end": 8
+    },
+    {
+      "source": "lim",
+      "start": 494,
+      "end": 518,
+      "tokens": 276,
+      "reason": "Verify the first-edition title and identify when changing preparation changes generalizability.",
+      "document": "lim",
+      "document_start": 494,
+      "document_end": 518
+    },
+    {
+      "source": "lim",
+      "start": 7416,
+      "end": 7448,
+      "tokens": 244,
+      "reason": "Verify the first-edition title and identify when changing preparation changes generalizability.",
+      "document": "lim",
+      "document_start": 7416,
+      "document_end": 7448
+    },
+    {
+      "source": "lim",
+      "start": 7656,
+      "end": 7682,
+      "tokens": 286,
+      "reason": "Verify the first-edition title and identify when changing preparation changes generalizability.",
+      "document": "lim",
+      "document_start": 7656,
+      "document_end": 7682
+    },
+    {
+      "source": "byrne",
+      "start": 277,
+      "end": 282,
+      "tokens": 892,
+      "reason": "Check what is preserved in the H.M. example and which modalities are compared.",
+      "document": "byrne7",
+      "document_start": 22,
+      "document_end": 27
+    },
+    {
+      "source": "lim",
+      "start": 6257,
+      "end": 6300,
+      "tokens": 376,
+      "reason": "Compare alternative study designs and check the preparation terminology directly.",
+      "document": "lim",
+      "document_start": 6257,
+      "document_end": 6300
+    },
+    {
+      "source": "lim",
+      "start": 519,
+      "end": 531,
+      "tokens": 130,
+      "reason": "Compare alternative study designs and check the preparation terminology directly.",
+      "document": "lim",
+      "document_start": 519,
+      "document_end": 531
+    },
+    {
+      "source": "byrne",
+      "start": 8,
+      "end": 11,
+      "tokens": 553,
+      "reason": "Determine what makes a change heterosynaptic and whether that determines a unique intracellular mechanism.",
+      "document": "byrneplastic",
+      "document_start": 8,
+      "document_end": 11
+    },
+    {
+      "source": "byrne",
+      "start": 23,
+      "end": 23,
+      "tokens": 264,
+      "reason": "Determine what makes a change heterosynaptic and whether that determines a unique intracellular mechanism.",
+      "document": "byrneplastic",
+      "document_start": 23,
+      "document_end": 23
+    },
+    {
+      "source": "byrne",
+      "start": 102,
+      "end": 102,
+      "tokens": 128,
+      "reason": "Compare the degree of impairment in the hippocampus chapter with the memory chapter.",
+      "document": "byrnehippo",
+      "document_start": 64,
+      "document_end": 64
+    },
+    {
+      "source": "byrne",
+      "start": 553,
+      "end": 559,
+      "tokens": 120,
+      "reason": "Check the repetition criterion as a task comparison within the source.",
+      "document": "byrnelang",
+      "document_start": 98,
+      "document_end": 104
+    },
+    {
+      "source": "byrne",
+      "start": 560,
+      "end": 573,
+      "tokens": 103,
+      "reason": "Compare language functions in the example table without converting task performance into a diagnostic rule.",
+      "document": "byrnelang",
+      "document_start": 105,
+      "document_end": 118
+    },
+    {
+      "source": "lim",
+      "start": 6160,
+      "end": 6190,
+      "tokens": 312,
+      "reason": "Confirm what the temporal-resolution figure and ex vivo discussion actually illustrate.",
+      "document": "lim",
+      "document_start": 6160,
+      "document_end": 6190
+    },
+    {
+      "source": "lim",
+      "start": 6301,
+      "end": 6328,
+      "tokens": 211,
+      "reason": "Confirm what the temporal-resolution figure and ex vivo discussion actually illustrate.",
+      "document": "lim",
+      "document_start": 6301,
+      "document_end": 6328
+    },
+    {
+      "source": "lim",
+      "start": 348,
+      "end": 417,
+      "tokens": 663,
+      "reason": "Check the sleep and study comparison and the sampling illustration with their stated conditions.",
+      "document": "lim",
+      "document_start": 348,
+      "document_end": 417
+    },
+    {
+      "source": "lim",
+      "start": 6203,
+      "end": 6243,
+      "tokens": 294,
+      "reason": "Check the sleep and study comparison and the sampling illustration with their stated conditions.",
+      "document": "lim",
+      "document_start": 6203,
+      "document_end": 6243
+    },
+    {
+      "source": "math",
+      "start": 27,
+      "end": 54,
+      "tokens": 311,
+      "reason": "Check pre-update timing, nonresponse convention and the projection test in the teaching code.",
+      "document": "math",
+      "document_start": 27,
+      "document_end": 54
+    },
+    {
+      "source": "math",
+      "start": 81,
+      "end": 100,
+      "tokens": 198,
+      "reason": "Check pre-update timing, nonresponse convention and the projection test in the teaching code.",
+      "document": "math",
+      "document_start": 81,
+      "document_end": 100
+    },
+    {
+      "source": "math",
+      "start": 122,
+      "end": 146,
+      "tokens": 349,
+      "reason": "Check pre-update timing, nonresponse convention and the projection test in the teaching code.",
+      "document": "math",
+      "document_start": 122,
+      "document_end": 146
+    },
+    {
+      "source": "math",
+      "start": 55,
+      "end": 80,
+      "tokens": 328,
+      "reason": "Verify the decision deadline, missing-response initialization and equal-area schedule construction.",
+      "document": "math",
+      "document_start": 55,
+      "document_end": 80
+    },
+    {
+      "source": "math",
+      "start": 147,
+      "end": 174,
+      "tokens": 369,
+      "reason": "Verify the decision deadline, missing-response initialization and equal-area schedule construction.",
+      "document": "math",
+      "document_start": 147,
+      "document_end": 174
+    },
+    {
+      "source": "byrne",
+      "start": 324,
+      "end": 325,
+      "tokens": 401,
+      "reason": "Verify the timing and the claim under single-target learning effects in the historical example.",
+      "document": "byrne7",
+      "document_start": 69,
+      "document_end": 70
+    },
+    {
+      "source": "lim",
+      "start": 7683,
+      "end": 7691,
+      "tokens": 94,
+      "reason": "Distinguish the original causal and measurement questions from editorial method selection.",
+      "document": "lim",
+      "document_start": 7683,
+      "document_end": 7691
+    },
+    {
+      "source": "lim",
+      "start": 7337,
+      "end": 7349,
+      "tokens": 116,
+      "reason": "Distinguish the original causal and measurement questions from editorial method selection.",
+      "document": "lim",
+      "document_start": 7337,
+      "document_end": 7349
+    },
+    {
+      "source": "lim",
+      "start": 7692,
+      "end": 7708,
+      "tokens": 194,
+      "reason": "Keep the physical specificity and measurement illustrations while separating dated clinical claims.",
+      "document": "lim",
+      "document_start": 7692,
+      "document_end": 7708
+    },
+    {
+      "source": "lim",
+      "start": 7461,
+      "end": 7479,
+      "tokens": 179,
+      "reason": "Keep the physical specificity and measurement illustrations while separating dated clinical claims.",
+      "document": "lim",
+      "document_start": 7461,
+      "document_end": 7479
+    },
+    {
+      "source": "byrne",
+      "start": 303,
+      "end": 303,
+      "tokens": 136,
+      "reason": "Confirm the reversal of channel modification and the use of duration as a testable hypothesis.",
+      "document": "byrne7",
+      "document_start": 48,
+      "document_end": 48
+    },
+    {
+      "source": "byrne",
+      "start": 308,
+      "end": 308,
+      "tokens": 137,
+      "reason": "Confirm the reversal of channel modification and the use of duration as a testable hypothesis.",
+      "document": "byrne7",
+      "document_start": 53,
+      "document_end": 53
+    },
+    {
+      "source": "stocco",
+      "start": 1,
+      "end": 11,
+      "tokens": 27,
+      "reason": "Verify source identity, contributor spelling and supplied edition.",
+      "document": "stocco",
+      "document_start": 1,
+      "document_end": 11
+    },
+    {
+      "source": "forstmann",
+      "start": 1,
+      "end": 35,
+      "tokens": 172,
+      "reason": "Verify source identity, contributor spelling and supplied edition.",
+      "document": "forstmann",
+      "document_start": 1,
+      "document_end": 35
+    },
+    {
+      "source": "fornito",
+      "start": 1,
+      "end": 10,
+      "tokens": 18,
+      "reason": "Verify source identity, contributor spelling and supplied edition.",
+      "document": "fornito",
+      "document_start": 1,
+      "document_end": 10
+    },
+    {
+      "source": "series",
+      "start": 5,
+      "end": 10,
+      "tokens": 17,
+      "reason": "Verify source identity, contributor spelling and supplied edition.",
+      "document": "series",
+      "document_start": 5,
+      "document_end": 10
+    },
+    {
+      "source": "kappenman",
+      "start": 42,
+      "end": 50,
+      "tokens": 21,
+      "reason": "Verify source identity, contributor spelling and supplied edition.",
+      "document": "kappenman",
+      "document_start": 42,
+      "document_end": 50
+    },
+    {
+      "source": "lim",
+      "start": 6330,
+      "end": 6373,
+      "tokens": 444,
+      "reason": "Check the denominator behind the teaching example of study populations and the perceptual contrast.",
+      "document": "lim",
+      "document_start": 6330,
+      "document_end": 6373
+    },
+    {
+      "source": "kappenman",
+      "start": 36,
+      "end": 41,
+      "tokens": 27,
+      "reason": "Confirm that the preceding editor credit belongs to this title rather than a neighboring series title.",
+      "document": "kappenman",
+      "document_start": 36,
+      "document_end": 41
+    },
+    {
+      "source": "fornito",
+      "start": 11,
+      "end": 32,
+      "tokens": 165,
+      "reason": "Check author order and year in the title leaves.",
+      "document": "fornito",
+      "document_start": 11,
+      "document_end": 32
+    },
+    {
+      "source": "series",
+      "start": 15,
+      "end": 15,
+      "tokens": 72,
+      "reason": "Verify that the source leaf is the 2020 edition.",
+      "document": "series",
+      "document_start": 15,
+      "document_end": 15
+    },
+    {
+      "source": "lim",
+      "start": 6374,
+      "end": 6390,
+      "tokens": 175,
+      "reason": "Verify the extent of the illusion comparison on the next page.",
+      "document": "lim",
+      "document_start": 6374,
+      "document_end": 6390
+    },
+    {
+      "source": "oreilly",
+      "start": 2307,
+      "end": 2313,
+      "tokens": 534,
+      "reason": "Distinguish modeled acquired patterns from claims about literacy development.",
+      "document": "oreilly9",
+      "document_start": 75,
+      "document_end": 81
+    },
+    {
+      "source": "oreilly",
+      "start": 2627,
+      "end": 2627,
+      "tokens": 145,
+      "reason": "Check the source’s claim about separate selection of maintenance and readout in a temporal task.",
+      "document": "oreilly10",
+      "document_start": 145,
+      "document_end": 145
+    },
+    {
+      "source": "oreilly",
+      "start": 1876,
+      "end": 1876,
+      "tokens": 13,
+      "reason": "Bind the motor and learning example to its edition-specific chapter number.",
+      "document": "oreilly7",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 2057,
+      "end": 2057,
+      "tokens": 4,
+      "reason": "Bind memory to its edition-specific chapter number.",
+      "document": "oreilly8",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 2233,
+      "end": 2233,
+      "tokens": 5,
+      "reason": "Bind language to its edition-specific chapter number.",
+      "document": "oreilly9",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 2483,
+      "end": 2483,
+      "tokens": 8,
+      "reason": "Bind executive function to its edition-specific chapter number.",
+      "document": "oreilly10",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 1,
+      "end": 1,
+      "tokens": 3,
+      "reason": "Bind the model section to the chapter heading of the fourth-edition tag.",
+      "document": "oreilly1",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 110,
+      "end": 110,
+      "tokens": 7,
+      "reason": "Bind the model section to the chapter heading of the fourth-edition tag.",
+      "document": "oreilly2",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 776,
+      "end": 776,
+      "tokens": 5,
+      "reason": "Bind the model section to the chapter heading of the fourth-edition tag.",
+      "document": "oreilly3",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 1022,
+      "end": 1022,
+      "tokens": 5,
+      "reason": "Bind the model section to the chapter heading of the fourth-edition tag.",
+      "document": "oreilly4",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 1585,
+      "end": 1585,
+      "tokens": 8,
+      "reason": "Bind the model section to the chapter heading of the fourth-edition tag.",
+      "document": "oreilly5",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 1719,
+      "end": 1719,
+      "tokens": 9,
+      "reason": "Bind the model section to the chapter heading of the fourth-edition tag.",
+      "document": "oreilly6",
+      "document_start": 1,
+      "document_end": 1
+    },
+    {
+      "source": "oreilly",
+      "start": 1082,
+      "end": 1086,
+      "tokens": 392,
+      "reason": "Check the STDP qualification and whether parameter defaults are prescriptions or simulation settings.",
+      "document": "oreilly4",
+      "document_start": 61,
+      "document_end": 65
+    },
+    {
+      "source": "oreilly",
+      "start": 1327,
+      "end": 1328,
+      "tokens": 269,
+      "reason": "Check the STDP qualification and whether parameter defaults are prescriptions or simulation settings.",
+      "document": "oreilly4",
+      "document_start": 306,
+      "document_end": 307
+    },
+    {
+      "source": "oreilly",
+      "start": 816,
+      "end": 816,
+      "tokens": 166,
+      "reason": "Check model-specific claims about sparsity and winners.",
+      "document": "oreilly3",
+      "document_start": 41,
+      "document_end": 41
+    },
+    {
+      "source": "oreilly",
+      "start": 830,
+      "end": 830,
+      "tokens": 0,
+      "reason": "Check model-specific claims about sparsity and winners.",
+      "document": "oreilly3",
+      "document_start": 55,
+      "document_end": 55,
+      "result": "Empty after cleaning. No substantive evidence."
+    },
+    {
+      "source": "oreilly",
+      "start": 1656,
+      "end": 1656,
+      "tokens": 231,
+      "reason": "Check the brain-area comparison in the framework rather than treating it as a map of hard divisions.",
+      "document": "oreilly5",
+      "document_start": 72,
+      "document_end": 72
+    },
+    {
+      "source": "oreilly",
+      "start": 1164,
+      "end": 1171,
+      "tokens": 462,
+      "reason": "Check whether a decimal learning-rate default is linked to this version.",
+      "document": "oreilly4",
+      "document_start": 143,
+      "document_end": 150
+    },
+    {
+      "source": "oreilly",
+      "start": 15,
+      "end": 19,
+      "tokens": 226,
+      "reason": "Identify how model performance and explanatory adequacy are related in the introduction.",
+      "document": "oreilly1",
+      "document_start": 15,
+      "document_end": 19
+    },
+    {
+      "source": "oreilly",
+      "start": 1878,
+      "end": 1880,
+      "tokens": 151,
+      "reason": "Check functional simplification of action selection versus movement timing.",
+      "document": "oreilly7",
+      "document_start": 3,
+      "document_end": 5
+    },
+    {
+      "source": "math",
+      "start": 101,
+      "end": 121,
+      "tokens": 208,
+      "reason": "Verify normalization of the response, sample spacing and design columns before updating the guide.",
+      "document": "math",
+      "document_start": 101,
+      "document_end": 121
+    },
+    {
+      "source": "math",
+      "start": 175,
+      "end": 178,
+      "tokens": 72,
+      "reason": "Verify normalization of the response, sample spacing and design columns before updating the guide.",
+      "document": "math",
+      "document_start": 175,
+      "document_end": 178
+    },
+    {
+      "source": "oreilly",
+      "start": 928,
+      "end": 928,
+      "tokens": 177,
+      "reason": "Confirm ranges and inhibitory gain settings as illustrative defaults.",
+      "document": "oreilly3",
+      "document_start": 153,
+      "document_end": 153
+    },
+    {
+      "source": "oreilly",
+      "start": 958,
+      "end": 958,
+      "tokens": 94,
+      "reason": "Confirm ranges and inhibitory gain settings as illustrative defaults.",
+      "document": "oreilly3",
+      "document_start": 183,
+      "document_end": 183
+    },
+    {
+      "source": "oreilly",
+      "start": 336,
+      "end": 336,
+      "tokens": 0,
+      "reason": "Check the signal represented by a rate model.",
+      "document": "oreilly2",
+      "document_start": 227,
+      "document_end": 227,
+      "result": "Empty after cleaning. No substantive evidence."
+    },
+    {
+      "source": "oreilly",
+      "start": 342,
+      "end": 342,
+      "tokens": 188,
+      "reason": "Check the signal represented by a rate model.",
+      "document": "oreilly2",
+      "document_start": 233,
+      "document_end": 233
+    },
+    {
+      "source": "oreilly",
+      "start": 2848,
+      "end": 2848,
+      "tokens": 246,
+      "reason": "Compare the later fourth-edition wording and check the study attribution in the inherited worked example.",
+      "document": "oreilly6updates",
+      "document_start": 155,
+      "document_end": 155
+    },
+    {
+      "source": "oreilly",
+      "start": 950,
+      "end": 957,
+      "tokens": 280,
+      "reason": "Check the parameters and equation form in the tagged edition rather than importing later software defaults.",
+      "document": "oreilly3",
+      "document_start": 175,
+      "document_end": 182
+    },
+    {
+      "source": "oreilly",
+      "start": 959,
+      "end": 962,
+      "tokens": 82,
+      "reason": "Check the parameters and equation form in the tagged edition rather than importing later software defaults.",
+      "document": "oreilly3",
+      "document_start": 184,
+      "document_end": 187
+    },
+    {
+      "source": "oreilly",
+      "start": 1882,
+      "end": 1884,
+      "tokens": 49,
+      "reason": "Check whether the functional division entails anatomical isolation.",
+      "document": "oreilly7",
+      "document_start": 7,
+      "document_end": 9
+    },
+    {
+      "source": "oreilly",
+      "start": 963,
+      "end": 968,
+      "tokens": 310,
+      "reason": "Resolve the feedback gain and integration constant in the chapter.",
+      "document": "oreilly3",
+      "document_start": 188,
+      "document_end": 193
+    },
+    {
+      "source": "oreilly",
+      "start": 2119,
+      "end": 2119,
+      "tokens": 373,
+      "reason": "Check exactly what an overlap percentage counts and when random-pattern independence was assumed.",
+      "document": "oreilly8",
+      "document_start": 63,
+      "document_end": 63
+    },
+    {
+      "source": "oreilly",
+      "start": 2201,
+      "end": 2201,
+      "tokens": 322,
+      "reason": "Check exactly what an overlap percentage counts and when random-pattern independence was assumed.",
+      "document": "oreilly8",
+      "document_start": 145,
+      "document_end": 145
+    },
+    {
+      "source": "oreilly",
+      "start": 1886,
+      "end": 1890,
+      "tokens": 152,
+      "reason": "Check the separation of two motor tasks in the chapter.",
+      "document": "oreilly7",
+      "document_start": 11,
+      "document_end": 15
+    },
+    {
+      "source": "oreilly",
+      "start": 1891,
+      "end": 1891,
+      "tokens": 315,
+      "reason": "Check whether the chapter uses the action selection argument as a functional abstraction.",
+      "document": "oreilly7",
+      "document_start": 16,
+      "document_end": 16
+    },
+    {
+      "source": "byrne",
+      "start": 466,
+      "end": 469,
+      "tokens": 490,
+      "reason": "Distinguish the successful disconnection prediction from evidence that language networks are more extensive.",
+      "document": "byrnelang",
+      "document_start": 11,
+      "document_end": 14
+    },
+    {
+      "source": "oreilly",
+      "start": 1627,
+      "end": 1627,
+      "tokens": 635,
+      "reason": "Replace the homunculus warning with the actual organization proposed for a PFC strip.",
+      "document": "oreilly5",
+      "document_start": 43,
+      "document_end": 43
+    },
+    {
+      "source": "health",
+      "start": 782,
+      "end": 790,
+      "tokens": 180,
+      "reason": "Clarify what binding changes at the molecular scale and which sense of a control mechanism is justified.",
+      "document": "health",
+      "document_start": 782,
+      "document_end": 790
+    },
+    {
+      "source": "learn",
+      "start": 1574,
+      "end": 1578,
+      "tokens": 880,
+      "reason": "Check the learning history, manipulation and memory comparison for nighttime reactivation.",
+      "document": "learn",
+      "document_start": 1574,
+      "document_end": 1578
+    },
+    {
+      "source": "body",
+      "start": 232,
+      "end": 232,
+      "tokens": 482,
+      "reason": "Distinguish the cartoon rating, subjective affect and facial-position manipulation before the later replication note.",
+      "document": "body",
+      "document_start": 232,
+      "document_end": 232
+    },
+    {
+      "source": "body",
+      "start": 294,
+      "end": 294,
+      "tokens": 471,
+      "reason": "Distinguish the cartoon rating, subjective affect and facial-position manipulation before the later replication note.",
+      "document": "body",
+      "document_start": 294,
+      "document_end": 294
+    },
+    {
+      "source": "body",
+      "start": 1155,
+      "end": 1155,
+      "tokens": 480,
+      "reason": "Check the original coffee comparison and which judgment is the outcome.",
+      "document": "body",
+      "document_start": 1155,
+      "document_end": 1155
+    },
+    {
+      "source": "body",
+      "start": 1161,
+      "end": 1161,
+      "tokens": 466,
+      "reason": "Check the original coffee comparison and which judgment is the outcome.",
+      "document": "body",
+      "document_start": 1161,
+      "document_end": 1161
+    },
+    {
+      "source": "byrne",
+      "start": 460,
+      "end": 465,
+      "tokens": 653,
+      "reason": "Recover the contrasting method of historical localization and its limits.",
+      "document": "byrnelang",
+      "document_start": 5,
+      "document_end": 10
+    },
+    {
+      "source": "byrne",
+      "start": 536,
+      "end": 543,
+      "tokens": 477,
+      "reason": "Check what cannot be isolated by a lesion affecting the language network.",
+      "document": "byrnelang",
+      "document_start": 81,
+      "document_end": 88
+    },
+    {
+      "source": "oreilly",
+      "start": 1642,
+      "end": 1646,
+      "tokens": 822,
+      "reason": "Check how the separation–integration contrast trades off generalization and retention.",
+      "document": "oreilly5",
+      "document_start": 58,
+      "document_end": 62
+    },
+    {
+      "source": "byrne",
+      "start": 523,
+      "end": 534,
+      "tokens": 538,
+      "reason": "Check which element of comprehension is sensitive to intervening material in the language examples.",
+      "document": "byrnelang",
+      "document_start": 68,
+      "document_end": 79
+    },
+    {
+      "source": "byrne",
+      "start": 266,
+      "end": 270,
+      "tokens": 798,
+      "reason": "Distinguish a false intrusion in a word list from a measure of a single underlying process.",
+      "document": "byrne7",
+      "document_start": 11,
+      "document_end": 15
+    },
+    {
+      "source": "byrne",
+      "start": 730,
+      "end": 730,
+      "tokens": 131,
+      "reason": "Verify whether post-lesion behavior reflects adjustment as well as lost tissue.",
+      "document": "byrne9",
+      "document_start": 71,
+      "document_end": 71
+    },
+    {
+      "source": "byrne",
+      "start": 252,
+      "end": 255,
+      "tokens": 574,
+      "reason": "Check the actual comparisons between a learned autonomic response and verbal report.",
+      "document": "byrne6",
+      "document_start": 54,
+      "document_end": 57
+    },
+    {
+      "source": "byrne",
+      "start": 785,
+      "end": 787,
+      "tokens": 260,
+      "reason": "Bound the historical comparison between aging and disease without importing dated diagnostic rules.",
+      "document": "byrne10",
+      "document_start": 6,
+      "document_end": 8
+    },
+    {
+      "source": "brett",
+      "start": 104,
+      "end": 105,
+      "tokens": 108,
+      "reason": "Check truth value testing and why essential validation cannot depend on an assertion.",
+      "document": "brettassert",
+      "document_start": 11,
+      "document_end": 12
+    },
+    {
+      "source": "brett",
+      "start": 116,
+      "end": 118,
+      "tokens": 121,
+      "reason": "Check truth value testing and why essential validation cannot depend on an assertion.",
+      "document": "brettassert",
+      "document_start": 23,
+      "document_end": 25
+    },
+    {
+      "source": "jahn",
+      "start": 96,
+      "end": 98,
+      "tokens": 334,
+      "reason": "Check what a simple difference in activity leaves unresolved in the illustrated three scenarios.",
+      "document": "jahnOtherD",
+      "document_start": 4,
+      "document_end": 6
+    },
+    {
+      "source": "lim",
+      "start": 6612,
+      "end": 6622,
+      "tokens": 122,
+      "reason": "Separate the price of a structural image, approximate EEG spatial scale and inferential limitations of functional imaging.",
+      "document": "lim",
+      "document_start": 6612,
+      "document_end": 6622
+    },
+    {
+      "source": "lim",
+      "start": 6735,
+      "end": 6745,
+      "tokens": 124,
+      "reason": "Separate the price of a structural image, approximate EEG spatial scale and inferential limitations of functional imaging.",
+      "document": "lim",
+      "document_start": 6735,
+      "document_end": 6745
+    },
+    {
+      "source": "lim",
+      "start": 6972,
+      "end": 6987,
+      "tokens": 154,
+      "reason": "Separate the price of a structural image, approximate EEG spatial scale and inferential limitations of functional imaging.",
+      "document": "lim",
+      "document_start": 6972,
+      "document_end": 6987
+    },
+    {
+      "source": "byrne",
+      "start": 829,
+      "end": 830,
+      "tokens": 152,
+      "reason": "Identify the source of the inherited staging language before marking it historical.",
+      "document": "byrne10",
+      "document_start": 50,
+      "document_end": 51
+    },
+    {
+      "source": "oreilly",
+      "start": 1221,
+      "end": 1221,
+      "tokens": 328,
+      "reason": "Determine what the 2020 model predicts and how it scopes the Lim reference.",
+      "document": "oreilly4",
+      "document_start": 200,
+      "document_end": 200
+    },
+    {
+      "source": "oreilly",
+      "start": 2091,
+      "end": 2091,
+      "tokens": 188,
+      "reason": "Verify the AB–AC comparison, the role of inhibition and how the text treats the generalization trade-off.",
+      "document": "oreilly8",
+      "document_start": 35,
+      "document_end": 35
+    },
+    {
+      "source": "oreilly",
+      "start": 2143,
+      "end": 2149,
+      "tokens": 894,
+      "reason": "Verify the AB–AC comparison, the role of inhibition and how the text treats the generalization trade-off.",
+      "document": "oreilly8",
+      "document_start": 87,
+      "document_end": 93
+    },
+    {
+      "source": "oreilly",
+      "start": 2521,
+      "end": 2521,
+      "tokens": 145,
+      "reason": "Check the delay-period example and exact conditions for the tag-based credit proposal.",
+      "document": "oreilly10",
+      "document_start": 39,
+      "document_end": 39
+    },
+    {
+      "source": "oreilly",
+      "start": 2575,
+      "end": 2577,
+      "tokens": 775,
+      "reason": "Check the delay-period example and exact conditions for the tag-based credit proposal.",
+      "document": "oreilly10",
+      "document_start": 93,
+      "document_end": 95
+    },
+    {
+      "source": "oreilly",
+      "start": 2345,
+      "end": 2356,
+      "tokens": 236,
+      "reason": "Check what benchmark is being compared and whether similarity requires direct co-occurrence.",
+      "document": "oreilly9",
+      "document_start": 113,
+      "document_end": 124
+    },
+    {
+      "source": "oreilly",
+      "start": 2382,
+      "end": 2384,
+      "tokens": 330,
+      "reason": "Check what benchmark is being compared and whether similarity requires direct co-occurrence.",
+      "document": "oreilly9",
+      "document_start": 150,
+      "document_end": 152
+    },
+    {
+      "source": "lim",
+      "start": 6960,
+      "end": 6971,
+      "tokens": 132,
+      "reason": "Check the historical setting of behavioral selection limits and the specific EEG sampling example.",
+      "document": "lim",
+      "document_start": 6960,
+      "document_end": 6971
+    },
+    {
+      "source": "lim",
+      "start": 6730,
+      "end": 6734,
+      "tokens": 55,
+      "reason": "Check the historical setting of behavioral selection limits and the specific EEG sampling example.",
+      "document": "lim",
+      "document_start": 6730,
+      "document_end": 6734
+    },
+    {
+      "source": "lim",
+      "start": 6951,
+      "end": 6959,
+      "tokens": 98,
+      "reason": "Check what the tunnel and noise examples imply for sample selection.",
+      "document": "lim",
+      "document_start": 6951,
+      "document_end": 6959
+    },
+    {
+      "source": "byrne",
+      "start": 1152,
+      "end": 1152,
+      "tokens": 252,
+      "reason": "Check the substrate example and what stimulus-linked metabolism and BOLD measurements actually license.",
+      "document": "byrne11",
+      "document_start": 54,
+      "document_end": 54
+    },
+    {
+      "source": "byrne",
+      "start": 1164,
+      "end": 1171,
+      "tokens": 436,
+      "reason": "Check the substrate example and what stimulus-linked metabolism and BOLD measurements actually license.",
+      "document": "byrne11",
+      "document_start": 66,
+      "document_end": 73
+    },
+    {
+      "source": "byrne",
+      "start": 1158,
+      "end": 1159,
+      "tokens": 339,
+      "reason": "Compare substrate shifts to the assumptions behind a glucose-based signal.",
+      "document": "byrne11",
+      "document_start": 60,
+      "document_end": 61
+    },
+    {
+      "source": "choke",
+      "start": 32,
+      "end": 48,
+      "tokens": 44,
+      "reason": "Distinguish the Free Press imprint and jacket date from a verified edition leaf.",
+      "document": "choke",
+      "document_start": 32,
+      "document_end": 48
+    },
+    {
+      "source": "choke",
+      "start": 3003,
+      "end": 3005,
+      "tokens": 161,
+      "reason": "Distinguish the Free Press imprint and jacket date from a verified edition leaf.",
+      "document": "choke",
+      "document_start": 3003,
+      "document_end": 3005
+    },
+    {
+      "source": "jahn",
+      "start": 17,
+      "end": 18,
+      "tokens": 222,
+      "reason": "Verify the estimand and data unit for the group and individual examples.",
+      "document": "jahn9",
+      "document_start": 17,
+      "document_end": 18
+    },
+    {
+      "source": "jahn",
+      "start": 24,
+      "end": 25,
+      "tokens": 144,
+      "reason": "Verify the estimand and data unit for the group and individual examples.",
+      "document": "jahn9",
+      "document_start": 24,
+      "document_end": 25
+    },
+    {
+      "source": "oreilly",
+      "start": 134,
+      "end": 144,
+      "tokens": 860,
+      "reason": "Identify the cortical model assumptions behind E/I grouping and the function of synaptic weights.",
+      "document": "oreilly2",
+      "document_start": 25,
+      "document_end": 35
+    },
+    {
+      "source": "oreilly",
+      "start": 2061,
+      "end": 2061,
+      "tokens": 235,
+      "reason": "Scope the contrast between activity and weight changes and the role of the model’s invertible pathway.",
+      "document": "oreilly8",
+      "document_start": 5,
+      "document_end": 5
+    },
+    {
+      "source": "oreilly",
+      "start": 2109,
+      "end": 2109,
+      "tokens": 384,
+      "reason": "Scope the contrast between activity and weight changes and the role of the model’s invertible pathway.",
+      "document": "oreilly8",
+      "document_start": 53,
+      "document_end": 53
+    },
+    {
+      "source": "oreilly",
+      "start": 2131,
+      "end": 2131,
+      "tokens": 330,
+      "reason": "Scope the contrast between activity and weight changes and the role of the model’s invertible pathway.",
+      "document": "oreilly8",
+      "document_start": 75,
+      "document_end": 75
+    },
+    {
+      "source": "oreilly",
+      "start": 2153,
+      "end": 2157,
+      "tokens": 760,
+      "reason": "Check which phenomena were used to motivate consolidation and whether one gradient decides the issue.",
+      "document": "oreilly8",
+      "document_start": 97,
+      "document_end": 101
+    },
+    {
+      "source": "oreilly",
+      "start": 2163,
+      "end": 2165,
+      "tokens": 651,
+      "reason": "Check which phenomena were used to motivate consolidation and whether one gradient decides the issue.",
+      "document": "oreilly8",
+      "document_start": 107,
+      "document_end": 109
+    },
+    {
+      "source": "oreilly",
+      "start": 116,
+      "end": 116,
+      "tokens": 164,
+      "reason": "Identify what the detection analogy means in the neuron model.",
+      "document": "oreilly2",
+      "document_start": 7,
+      "document_end": 7
+    },
+    {
+      "source": "oreilly",
+      "start": 2063,
+      "end": 2063,
+      "tokens": 323,
+      "reason": "Scope the interference argument to rapid learning with overlapping codes.",
+      "document": "oreilly8",
+      "document_start": 7,
+      "document_end": 7
+    },
+    {
+      "source": "oreilly",
+      "start": 2145,
+      "end": 2145,
+      "tokens": 209,
+      "reason": "verification",
+      "question": "Does the Figure 8.6 caption, removed by cleaning, supply a worked contrast between current and typical events?",
+      "resolution": "The original Markdown caption contrasts today’s parking place with a parking strategy across days.",
+      "format": "Raw Markdown figure caption. The wider cleaned interval omitted the caption.",
+      "document": "oreilly8",
+      "document_start": 89,
+      "document_end": 89
+    }
+  ]
+}

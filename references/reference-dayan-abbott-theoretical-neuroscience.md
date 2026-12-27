@@ -114,6 +114,8 @@ The **cable equation** adds spatial current flow to membrane current balance. Fo
 
 where λ is the length constant; geometry and boundary conditions determine the solution. A soma-only model can miss attenuation, delays, and location dependence of dendritic inputs.
 
+To approximate a branching dendrite by a single passive cable, add up each segment’s physical length divided by its own λ along each soma-to-tip path. Match the mean of those path lengths in electrotonic units for attenuation and match total surface area for membrane resistance and capacitance. Two branches of equal physical length can therefore count differently. This equivalent cylinder preserves aggregate properties at the cost of terminal-specific differences (Ch 6, Rall model).
+
 **Multi-compartment models** discretize morphology into electrically coupled compartments with local membrane and axial currents. They can represent dendritic processing and propagating spikes, including effects of myelination. Compartment length, time step, parameter identifiability, and boundary conditions matter to a simulation. Morphological detail is useful when the question depends on location; it can otherwise add cost and poorly constrained parameters.
 
 ### Chapter 7 — Network models: dynamics before interpretation
@@ -168,6 +170,8 @@ A **generative model** specifies a latent distribution and an observation proces
 **Reconstruction:** §9.2 and its conditioning table, using a unit reward and an idealized asymptotic state; this is an algebraic teaching case, not new data.
 
 Train cue A alone with reward r=1 until its weight approaches `wA=1`. Introduce cue B with initial `wB=0`, and present A+B with the same reward. With both cue indicators one, the model predicts `v=wA+wB=1`; hence `δ=r−v=0` and `ΔwB=ηBδ=0`. B is paired with reward but acquires no additional value at this exact limit. If pretraining is incomplete, some positive error remains and blocking is partial. If the compound produces a larger reward, error returns and B can learn.
+
+A weak response to B alone need not mean blocking. With no A-only pretraining, A and B can acquire unequal shares of the prediction through different learning rates (overshadowing). With rewarded A trials interleaved with unrewarded A+B trials, B can instead acquire negative weight. Test it alongside a separately trained reward predictor C. An inhibitory B should reduce the prediction for C, whereas a completely blocked B with zero weight should leave it unchanged (§9.2, Table 9.1).
 
 This worked case identifies the explanatory commitment: the learning signal is prediction error relative to the combined prediction, not mere co-occurrence. It neither proves a particular neural implementation nor covers every conditioning phenomenon. Temporal conditioning questions require the timing and state representation supplied by the TD extension.
 

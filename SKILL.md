@@ -95,21 +95,21 @@ Load the smallest reference set supporting the claim, combining mechanism, model
 |---|---|
 | Neural dynamics, learning, memory, attention, or control | [Computational Cognitive Neuroscience, 4e — O'Reilly et al.](references/reference-oreilly-comp-cog-neuro.md) |
 | Cellular plasticity, anatomical pathways, or patient dissociations | [Neuroscience Online — Byrne et al.](references/reference-byrne-neuroscience-online.md) |
-| Method capabilities, causal control, resolution, or generalizability | [Open Neuroscience Initiative — Lim](references/reference-lim-open-neuroscience.md) |
+| Method capabilities, causal control, resolution, or generalizability | [Open Neuroscience Initiative — Lim, 1e (2021)](references/reference-lim-open-neuroscience.md) |
 | Choice/response-time models linked to neural data | [An Introduction to Model-Based Cognitive Neuroscience, 2e — Forstmann & Turner](references/reference-forstmann-model-based-cogneuro.md) |
-| Explanatory model construction and computational assumptions | [Explanatory Computational Models in Cognitive Neuroscience — Stocco](references/reference-stocco-explanatory-models.md) |
+| Explanatory model construction and computational assumptions | [Explanatory Computational Models in Cognitive Neuroscience — Stocco, January 2023 draft](references/reference-stocco-explanatory-models.md) |
 | Computational psychiatry; parameter/model recovery and comparison | [Computational Psychiatry: A Primer — Seriès](references/reference-series-computational-psychiatry.md) |
 | fMRI, multiplicity, circularity, or reverse inference | [Andy's Brain Book — Jahn](references/reference-jahn-brain-book.md) |
 | GLM, convolution, image geometry, or error control | [Nipraxis — Brett et al.](references/reference-brett-nipraxis.md) |
 | Connectivity, hubs, modules, or group network differences | [Fundamentals of Brain Network Analysis — Fornito et al.](references/reference-fornito-brain-network-analysis.md) |
-| Named ERP components and interpretation | [The Oxford Handbook of Event-Related Potential Components — Kappenman & Luck](references/reference-kappenman-luck-erp-components.md) |
+| Named ERP components and interpretation | [The Oxford Handbook of Event-Related Potential Components — Luck & Kappenman, eds.](references/reference-kappenman-luck-erp-components.md) |
 | Mechanism sketches, constitutive relevance, lesions, or levels | [Explaining the Brain — Craver](references/reference-craver-explaining-brain.md) |
 | Neural coding, information, circuit dynamics, or learning rules | [Theoretical Neuroscience — Dayan & Abbott](references/reference-dayan-abbott-theoretical-neuroscience.md) |
 | Causal effects, confounding, selection, or treatment histories | [Causal Inference: What If — Hernán & Robins](references/reference-hernan-robins-causal-inference.md) |
 | ERP acquisition, timing, preprocessing, or measurement | [An Introduction to the Event-Related Potential Technique — Luck, supplied 1e](references/reference-luck-erp-technique.md) |
 | Conscious access, attention/report, masking, or theory tests | [Consciousness and the Brain — Dehaene, 2014](references/reference-dehaene-consciousness-brain.md) |
 | Literacy, neuronal recycling, or reading difficulties | [Reading in the Brain — Dehaene, 2009](references/reference-dehaene-reading-brain.md) |
-| Numerosity, SNARC, number symbols, or arithmetic strategies | [The Number Sense — Dehaene, original 1997 edition](references/reference-dehaene-number-sense.md) |
+| Numerosity, SNARC, number symbols, or arithmetic strategies | [The Number Sense — Dehaene, 1997 text, 1999 paperback](references/reference-dehaene-number-sense.md) |
 | Instruction, attention, feedback, consolidation, retention, or transfer | [How We Learn — Dehaene, 2020](references/reference-dehaene-how-we-learn.md) |
 | Diagnose pressure-related failure, worry, overmonitoring, or expertise-dependent attention | [Choke — Beilock](references/reference-beilock-choke.md) — differential diagnosis and conditional interventions |
 | Explain gesture, enactment, bodily experience, or material surroundings; assess embodiment claims | [How the Body Knows Its Mind — Beilock](references/reference-beilock-body-knows-mind.md) — task-relevant mechanisms and specific replication boundaries |
@@ -119,10 +119,12 @@ Load the smallest reference set supporting the claim, combining mechanism, model
 
 For a numerical demonstration, simulation, parameter-recovery exercise, or calculated figure, optionally load the [computational-demonstration guide](references/computational-demonstrations.md). Maintenance audits and evaluation records are not routine domain references.
 
-Pair model-to-mechanism claims with Craver; causal interventions with Hernán–Robins. ERP acquisition/analysis needs Luck; component interpretation needs Kappenman–Luck; consciousness may need both. Pair reading with O’Reilly for models and How We Learn for instruction; causal educational effects need Hernán–Robins.
+Use Craver to test a model’s proposed biological mechanism and Hernán–Robins to identify the effect of an intervention. For an ERP contrast, check the timing and processing in Luck’s methods text, then test which contributions to the waveform could differ using the handbook edited by Luck and Kappenman. A claim about consciousness also needs a way to separate access from reporting. For reading, use O’Reilly and colleagues to examine the computational model and How We Learn for instructional hypotheses. A claim that teaching caused a gain requires a defensible comparison.
 
 For performance problems, combine Choke and Klingberg; add Body Knows Its Mind for action/material support and How We Learn for acquisition/transfer. Add What Is Health? when sustained demands, recovery, or participation change the outcome being evaluated; add Neural Design for resource mechanisms. Pair reward-learning equations with Dayan–Abbott. These integrations are explanatory syntheses, not validated individual assessments. Clinical applications require current primary evidence; Sterling’s disease and pharmacotherapy claims remain attributed and bounded.
 
-**Scope and currency:** Covers cognitive mechanisms, formal models, causal inference, fMRI/networks, ERP methods, conscious access, cultural learning, situated performance, neural resource constraints, predictive regulation, and sustainable participation. Thinner on MEG source modelling, naturalistic large-scale datasets, and recent deep-learning accounts. Newest full source: 2024; selected research supplements through 2025 are not comprehensive coverage. Preserve edition limits: Number Sense is the original 1997/1999 text, Luck is 2005 first edition, Dayan–Abbott a December 2000 draft; Choke's supplied edition leaf is unverified. Historical AI comparisons, brain-training promises, and incidental priming findings need current primary evidence before application. Fixed sources do not establish current effect sizes, replication status, or clinical guidance.
+**Scope and currency.** The strongest coverage concerns cognitive mechanisms, formal models, causal inference, fMRI and networks, ERP methods, conscious access, cultural learning, situated performance, neural resources, predictive regulation and participation. MEG source modelling, large naturalistic datasets and recent deep-learning accounts need additional evidence. The newest dated full volume is from 2024. Selected supplements extend through 2025. A live tutorial can change independently.
 
-**Sources**: 23 | **Revised**: 2026-09-20 | **Depth**: study
+Use the fourth-edition chapter numbers for O’Reilly and colleagues. Motor learning is in Chapter 7, memory in 8, language in 9 and executive function in 10. The supplied Luck methods text is the 2005 first edition. The Oxford component handbook is a separate edited volume. Dayan–Abbott is a December 2000 draft. The supplied Choke text has a 2010 jacket notice but no verified edition leaf. Check current primary evidence before applying historical comparisons about AI, training transfer or incidental priming. Treat current effect sizes, replication status and clinical guidance as separate evidence questions.
+
+**Sources**: 23 | **Revised**: 2026-12-27 | **Depth**: study

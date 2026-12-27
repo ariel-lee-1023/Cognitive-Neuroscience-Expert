@@ -172,7 +172,7 @@ flowchart LR
     class g1,s1_0,s1_1 group1
     core --> g2["Methods and inference"]
     g2 --> s2_0["Jahn · Andy’s Brain Book<br/>Brett et al. · Nipraxis<br/>Fornito et al. · Brain Network Analysis"]
-    g2 --> s2_1["Kappenman &amp; Luck, eds. · ERP Components<br/>Hernán &amp; Robins · Causal Inference<br/>Luck · ERP Technique"]
+    g2 --> s2_1["Luck &amp; Kappenman, eds. · ERP Components<br/>Hernán &amp; Robins · Causal Inference<br/>Luck · ERP Technique"]
     classDef group2 fill:#fef3c7,stroke:#b45309,color:#78350f
     class g2,s2_0,s2_1 group2
     core --> g3["Access and learning"]
@@ -199,16 +199,16 @@ The library contains **23 source references**, grouped below by topic. Each sour
 #### Mechanism & systems
 | Source | Distillation |
 |---|---|
-| **Computational Cognitive Neuroscience, 4th ed.** — O'Reilly, Munakata, Hazy, Frank et al. ([CompCogNeuro/ed4](https://github.com/CompCogNeuro/ed4)) | [`reference-oreilly-comp-cog-neuro.md`](references/reference-oreilly-comp-cog-neuro.md) |
+| **Computational Cognitive Neuroscience, 4th ed.** — O’Reilly, Munakata, Frank, Hazy and contributors ([fourth-edition release, v1.0.0](https://github.com/compcogneuro/book/tree/v1.0.0)) | [`reference-oreilly-comp-cog-neuro.md`](references/reference-oreilly-comp-cog-neuro.md) |
 | **Neuroscience Online** — Byrne, Wright, Dougherty et al., UTHealth ([nba.uth.tmc.edu](https://nba.uth.tmc.edu/neuroscience/)) | [`reference-byrne-neuroscience-online.md`](references/reference-byrne-neuroscience-online.md) |
-| **Open Neuroscience Initiative** — Austin Lim ([austinlim.com](https://www.austinlim.com/open-neuroscience-initiative)) | [`reference-lim-open-neuroscience.md`](references/reference-lim-open-neuroscience.md) |
+| **Open Neuroscience Initiative** — Austin Lim, first edition, 2021 ([author’s download page](https://www.austinlim.com/download)) | [`reference-lim-open-neuroscience.md`](references/reference-lim-open-neuroscience.md) |
 | **Explaining the Brain: Mechanisms and the Mosaic Unity of Neuroscience** — Carl F. Craver, OUP 2007 | [`reference-craver-explaining-brain.md`](references/reference-craver-explaining-brain.md) |
 
 #### Formal models
 | Source | Distillation |
 |---|---|
 | **An Introduction to Model-Based Cognitive Neuroscience, 2nd ed.** — Forstmann & Turner (eds.), Springer 2024 | [`reference-forstmann-model-based-cogneuro.md`](references/reference-forstmann-model-based-cogneuro.md) |
-| **Explanatory Computational Models in Cognitive Neuroscience** — Andrea Stocco | [`reference-stocco-explanatory-models.md`](references/reference-stocco-explanatory-models.md) |
+| **Explanatory Computational Models in Cognitive Neuroscience** — Andrea Stocco, January 24, 2023 draft | [`reference-stocco-explanatory-models.md`](references/reference-stocco-explanatory-models.md) |
 | **Computational Psychiatry: A Primer** — Peggy Seriès (ed.), MIT Press 2020 | [`reference-series-computational-psychiatry.md`](references/reference-series-computational-psychiatry.md) |
 | **Theoretical Neuroscience** — Peter Dayan & L. F. Abbott, supplied December 2000 chapter drafts | [`reference-dayan-abbott-theoretical-neuroscience.md`](references/reference-dayan-abbott-theoretical-neuroscience.md) |
 
@@ -216,9 +216,9 @@ The library contains **23 source references**, grouped below by topic. Each sour
 | Source | Distillation |
 |---|---|
 | **Andy's Brain Book** — Andrew Jahn ([readthedocs](https://andysbrainbook.readthedocs.io/)) | [`reference-jahn-brain-book.md`](references/reference-jahn-brain-book.md) |
-| **Nipraxis: Practical Neuroimaging in Python** — Matthew Brett et al. ([textbook.nipraxis.org](https://textbook.nipraxis.org/)) | [`reference-brett-nipraxis.md`](references/reference-brett-nipraxis.md) |
+| **Nipraxis** — Matthew Brett et al. ([Practice and theory of brain imaging](https://textbook.nipraxis.org/intro.html)) | [`reference-brett-nipraxis.md`](references/reference-brett-nipraxis.md) |
 | **Fundamentals of Brain Network Analysis** — Fornito, Zalesky & Bullmore, Academic Press 2016 | [`reference-fornito-brain-network-analysis.md`](references/reference-fornito-brain-network-analysis.md) |
-| **The Oxford Handbook of Event-Related Potential Components** — Kappenman & Luck (eds.), OUP | [`reference-kappenman-luck-erp-components.md`](references/reference-kappenman-luck-erp-components.md) |
+| **The Oxford Handbook of Event-Related Potential Components** — Steven J. Luck & Emily S. Kappenman (eds.), OUP 2012 | [`reference-kappenman-luck-erp-components.md`](references/reference-kappenman-luck-erp-components.md) |
 | **Causal Inference: What If** — Miguel A. Hernán & James M. Robins, February 21, 2020 version | [`reference-hernan-robins-causal-inference.md`](references/reference-hernan-robins-causal-inference.md) |
 | **An Introduction to the Event-Related Potential Technique** — Steven J. Luck, supplied **first edition (2005)** | [`reference-luck-erp-technique.md`](references/reference-luck-erp-technique.md) |
 
@@ -235,7 +235,7 @@ The library contains **23 source references**, grouped below by topic. Each sour
 
 | Source | Distillation |
 |---|---|
-| **Choke: What the Secrets of the Brain Reveal About Getting It Right When You Have To** — Sian Beilock, 2010 publication; supplied edition leaf unverified | [Pressure, expertise, and attentional control](references/reference-beilock-choke.md) |
+| **Choke: What the Secrets of the Brain Reveal About Getting It Right When You Have To** — Sian Beilock, Free Press, 2010 jacket notice, exact edition unverified | [Pressure, expertise, and attentional control](references/reference-beilock-choke.md) |
 | **How the Body Knows Its Mind: The Surprising Power of the Physical Environment to Influence How You Think and Feel** — Sian Beilock, copyright 2015; supplied 2017 paperback | [Action, gesture, and material support](references/reference-beilock-body-knows-mind.md) |
 | **The Overflowing Brain: Information Overload and the Limits of Working Memory** — Torkel Klingberg, OUP 2009, translated by Neil Betteridge | [Working-memory demands and training transfer](references/reference-klingberg-overflowing-brain.md) |
 
@@ -248,7 +248,19 @@ The library contains **23 source references**, grouped below by topic. Each sour
 
 ## Coverage and validation
 
-### Neural-design and allostasis extension (2026-09-20)
+### Source review (2026-12-27)
+
+A learner who remembers where the car is parked today may still have a poor strategy for finding a space tomorrow. The fourth-edition memory chapter uses that distinction to test what rapid learning preserves and what gets lost when each new case overwrites the last. The revised references give the task, the competing explanations and the comparison that can distinguish them. The demonstration guide makes the link to a model explicit. For instance, a reward received after the last recorded value estimate cannot tell us how the next estimate changed.
+
+The [source review](fidelity-ledger/source-review-2026-12-27.md) traces the revisions to passages in 18 supplied texts and five original online works. The [allocation review](fidelity-ledger/allocation-2026-12-27.md) compares each reference with its proposed range and the chapter-based estimate where applicable. The 23 works support one expert and an optional demonstration guide.
+
+The [December verification record](fidelity-ledger/review-2026-12-27/validation.md) distinguishes local checks from the historical answer evaluations. The September inputs already differed from the starting version. Their saved results remain specific to the earlier candidate. No new behavioral comparison was run.
+
+### Earlier extensions
+
+The entries below describe what each extension preserved or added at the time. All 23 source references and the demonstration guide were subsequently revised in December.
+
+#### Neural-design and allostasis extension (2026-09-20)
 
 The two Sterling sources listed above extend the library’s explanatory scope from task mechanisms to their resource constraints and the regulation of a living organism.
 
@@ -256,7 +268,7 @@ The core now asks what useful performance costs, traces demands and adaptation a
 
 The existing architecture, all 21 earlier source references, demonstration code, and historical evaluations are preserved. See the [Sterling fidelity ledger](fidelity-ledger/sterling-2026-09-20/README.md) for coverage, source limitations, checks, and evaluation status. Eight new scenarios were frozen before semantic extraction. Their inspection is editorial: fresh-context baseline/core/reference comparisons and behavioral regressions remain **unrun**; no measured gain in reasoning is claimed.
 
-### Situated-cognition extension (2026-09-17)
+#### Situated-cognition extension (2026-09-17)
 
 Three references add a practical diagnostic capability: decide whether improvement calls for further learning, different attentional control, bodily or material support, or a redesigned task environment. The core distinguishes skill gaps, worry competing with deliberate reasoning, and excessive monitoring of practiced movement. It separates environmental demand reduction and external support from capacity training, and assesses transfer independently of practiced-task gains.
 
@@ -266,7 +278,7 @@ Examples: compare an algebra student's lost intermediate steps with a musician's
 
 The existing repository architecture, all 18 earlier references, demonstrations, and historical evaluations are preserved. See the [fidelity and validation record](fidelity-ledger/situated-cognition-2026-09-17/README.md). Scenario review is editorial; fresh-context baseline/core/reference behavioral comparisons are **unrun**, so no measured model-performance gain is claimed.
 
-### Dehaene extension (2026-09-15)
+#### Dehaene extension (2026-09-15)
 
 Four source-specific references add mechanisms and judgment for conscious access, literacy, numerical cognition, and learning. The core now distinguishes awareness from report, treats neuronal recycling as constrained developmental change, decomposes numerical performance, and separates plausible teaching mechanisms from measured retention, transfer, and intervention effects.
 
@@ -276,7 +288,7 @@ Examples: explain why a masked word can prime without being consciously reported
 
 The existing architecture, 14 prior references, demonstrations, and historical evaluation records are preserved. See the [Dehaene fidelity and validation record](fidelity-ledger/dehaene-2026-09-15/README.md) for source scope, sampled coverage, and the exact extent of behavioral evaluation.
 
-### Four-book extension (2026-09-12)
+#### Four-book extension (2026-09-12)
 
 The extension strengthens four linked capabilities: distinguishing a mechanism sketch from an established biological mechanism; deriving neural coding, dynamics, and learning results with their assumptions; identifying causal effects before estimating them; and tracing ERP conclusions through experimental design, acquisition, preprocessing, and measurement. The core now uses these distinctions in its reasoning, with four new source references and combined-loading guidance.
 
@@ -301,7 +313,7 @@ python scripts/check_references.py --external --report outputs/reference-check-e
 
 Local checks validate links, required provenance fields, and known problematic formulations, and flag categorical language for substantive review. External HTTP failures are recorded as unverified; passing link checks does not establish source accuracy. Numerical tests cover analytical limits, identifiability, seed repeatability, sampling conventions, and figure/data consistency. Passing these tests is implementation evidence, not scientific validation.
 
-The [maintenance audit](maintenance/audit/README.md) explains the correction process and unresolved source checks. The [validation report](maintenance/validation.md) records executed checks and limitations; [conversation evaluations](maintenance/evaluations/README.md) retain prompts, actual responses, and reviewer assessments. These records are not part of routine domain loading.
+The [maintenance audit](maintenance/audit/README.md) explains the correction process and unresolved source checks. The [September validation report](maintenance/validation.md) records earlier checks and limitations. The saved [conversation evaluations](maintenance/evaluations/README.md) retain prompts, actual responses and reviewer assessments. These records are not part of routine domain loading.
 
 ### Provenance
 
@@ -313,7 +325,7 @@ Built with [`books-to-skill-refs`](https://github.com/ariel-lee-1023/Books-to-Sk
 
 Strong on perception and attention, memory systems, PFC/BG executive function, language, reinforcement learning, sequential-sampling decision models, network/connectome analysis, ERP/EEG temporal dynamics, computational psychiatry, fMRI methodology, mechanistic explanation standards, neural encoding/decoding and information theory, causal identification, ERP acquisition and measurement, neural resource tradeoffs, predictive regulation, and the relation between sustained performance, recovery, and participation.
 
-Thinner on MEG source modelling, naturalistic/large-scale datasets, deep-learning models of cognition beyond classical connectionism, and comprehensive post-2024 work (newest full source is 2024; selected Dehaene-related supplements reach 2025). `SKILL.md` instructs the agent to **name the gap and search rather than extrapolate** when a question falls outside the corpus, and to mark which part of an answer rests on the library versus on retrieval.
+Coverage is thinner for MEG source modelling, naturalistic large-scale datasets and recent deep-learning models of cognition. The newest dated full volume is from 2024. Selected supplements extend through 2025, and online courses may change independently. For claims beyond that coverage, identify the missing evidence and check primary sources. State which findings alter the conclusion.
 
 ## License
 

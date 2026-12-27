@@ -4,7 +4,7 @@
 **Source edition:** Oxford University Press, 2007. Source locators below use chapter/section titles; the supplied Markdown preserves printed page labels but has OCR and heading defects. This is a synthesis of Craver's account, not a claim that all philosophers endorse it.
 
 ## Mental Model (read first)
-An explanation of a neural phenomenon describes the organized entities and activities that produce it. Reproducing an input–output pattern, naming an activated region, and establishing an actual mechanism are different achievements. Craver evaluates mechanisms by how evidence constrains their components, activities, organization, and relevance to a carefully characterized phenomenon. Progress comes from integrating constraints across fields and mechanistic levels; it does not require reducing every explanation to molecules.
+An explanation of a neural phenomenon describes the organized entities and activities that produce it. Reproducing an input–output pattern, naming an activated region, and establishing an actual mechanism are different achievements. A proposed mechanism gains credibility as evidence rules out alternative components, activities and arrangements and shows why the survivors matter to this phenomenon. Different fields can supply such constraints at different levels.
 
 Two distinctions remain independent: **how-possibly → how-plausibly → how-actually** concerns support for the proposed mechanism's actuality; **mechanism sketch → more complete mechanism model** concerns missing detail. A biologically supported sketch can still be incomplete, while a detailed simulation can remain speculative.
 
@@ -102,6 +102,8 @@ The **space of possible mechanisms** contains alternative arrangements of compon
 
 The **mosaic unity of neuroscience** arises when different fields constrain the same multilevel mechanism. Upward-looking work asks how an activity contributes to a larger system; downward-looking work identifies its components. Neither direction exhausts integration, and integration within a level does not require one field's theories to reduce to another's.
 
+Consider the proposed chain from NMDA receptor activity to long-term potentiation, hippocampal map formation and spatial navigation (§4.1). Evidence about how a synapse potentiates can fill in a lower-level mechanism while leaving open whether that potentiation contributes to the map and whether the task depends on that map. Each upward step needs its own evidence. In the opposite direction, preserved skill learning alongside impaired declarative memory in the H.M. case helps split “memory” into phenomena that need separate explanations.
+
 **How:** list rival mechanisms; identify the constraint each experiment supplies; distinguish independent constraints from restatements; track what each finding excludes and what survives. Agreement among methods is valuable when their vulnerabilities differ. A disagreement can expose an incorrect task taxonomy, measurement assumption, or proposed organizational link.
 
 ## Worked Example — the action potential as an explanatory audit
@@ -110,6 +112,8 @@ The **mosaic unity of neuroscience** arises when different fields constrain the 
 Begin with a model that reproduces an action-potential waveform. This establishes a predictive achievement for the tested conditions. Separate the conductance equations from their biological interpretation: a good fitted gating variable does not alone identify a molecular gate.
 
 Next require the model to address inhibition by sodium-channel blockade, modulation by extracellular ion concentrations, and nonstandard voltage-clamp behavior. These tests restrict candidate mechanisms that fit the ordinary waveform equally well. Ask whether the proposed entities have independently established properties and whether manipulating them produces the predicted changes. Then check spatial, active, and temporal organization: ion selectivity and the sequence of conductance changes matter, not merely the presence of channels.
+
+Gating charge gives a more exacting test (Ch 4, voltage sensors). A theory of the voltage sensor must account for the small movement of charge associated with activation even if the ordinary spike can be reproduced without modeling it. Every competing sensor model discussed here accommodates that observation. It constrains admissible mechanisms without picking a winner.
 
 Finally, distinguish the remaining gaps. A model with verified channels but an unresolved conformational transition is an evidence-supported sketch at that point. A detailed gating story without the required biological evidence remains how-possibly or how-plausibly. The useful next experiment targets the unresolved distinction, rather than collecting another instance of the already fitted waveform.
 

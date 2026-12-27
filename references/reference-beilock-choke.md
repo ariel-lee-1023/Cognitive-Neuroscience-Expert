@@ -1,7 +1,7 @@
 # Choke: What the Secrets of the Brain Reveal About Getting It Right When You Have To — Sian Beilock
 **Format**: md | **Pages**: ~347 (extraction estimate) | **Sections**: 9 chapters | **Depth**: study | **Type**: text
 
-**Source edition:** supplied English Markdown of *Choke*, associated with the 2010 publication; the transcription lacks a reliably identified copyright/edition leaf. It includes discussion of the 2010 Winter Olympics. Chapter titles and named experiments are the stable locators; page fragments and OCR figures are unreliable. Later evidence below is explicitly supplemental.
+**Source edition:** the supplied English Markdown of *Choke* gives the Free Press imprint. The jacket carries a 2010 Simon & Schuster notice. The precise edition leaf is unverified. It includes discussion of the 2010 Winter Olympics. Chapter titles and named experiments are the stable locators; page fragments and OCR figures are unreliable. Later evidence below is explicitly supplemental.
 
 ## Mental Model (read first)
 Pressure changes how an existing skill is executed. In deliberative tasks, worry can compete with maintaining intermediate results and selecting a strategy. In practiced routines, pressure can induce **explicit monitoring** of components that ordinarily run together, disrupting fluent coordination: **paralysis by analysis**. First establish competence on a comparable task without evaluative pressure; failure to acquire a skill is different from failure to express it. These are competing or coexisting explanations, not diagnoses obtainable from one bad performance.
@@ -31,7 +31,7 @@ The diagnostic table is **editorial synthesis** from the book's distinctions. �
 
 The implication is conditional: vulnerability depends on the strategy used and its resource requirements. Do not turn “high-powered failure” into a law that more intelligent people always choke more, or treat a span score as a personal stress forecast. The book's horsepower metaphor does not identify one brain region, a single fixed capacity, or a cause of intelligence differences.
 
-**Pause before planning:** when a problem requires explicit reasoning, identify its underlying structure before acting. The book contrasts experts' initial physics classification with novices' surface-feature matching. Extra time helps only if relevant knowledge and a productive strategy are available; a pause during an automatic movement is a different intervention.
+**Where would extra time go?** A physics expert may spend an initial pause classifying the problem before calculating. A practiced golfer may use an added pause to start supervising a stroke that normally runs fluently. In the putting study, a faster instruction helped skilled players. A beginner still learning the sequence may need the time. Separate time for planning from time spent inspecting execution (Chs 1 and 8, “Just Do It!”).
 
 ### Chapters 2–3 — Acquisition changes the useful form of control
 **Locators:** “Training Success,” “Practice, Practice, Practice”; “Less Can Be More.”
@@ -65,9 +65,9 @@ The implication is conditional: vulnerability depends on the strategy used and i
 
 **Degrees of freedom:** beginning performers may rigidly couple joints; skilled coordination permits more differentiated movement. Under stress, stiffening and coupling may recur. This explains a candidate path from attention to disrupted execution, but observed stiffness could also reflect biomechanics or fear. It does not prove the proposed attentional cause.
 
-**External focus / strategy focus:** direct attention to a relevant movement effect or task goal, rather than each body component. The book contrasts technique goals with strategic goals in soccer and describes holistic cues such as “smooth” in putting. A desired action effect differs from preoccupation with winning or being judged. Cue choice needs practice and feedback; a cue that omits essential information can hurt.
+**A whole movement or its parts?** In the putting comparison (Ch 8, “Focus on the Goal”), experienced golfers used a cue for the complete stroke, such as “smooth,” or cues for individual body parts. The first group did better even in practice and maintained performance with prize money at stake. The second deteriorated under pressure. Compare the change within each group as well as the final scores. A whole-stroke cue and an external target both differ from attending to mechanics, but the two direct attention to different things.
 
-**Distraction as a probe:** a modest secondary task sometimes improved practiced golf performance by reducing component monitoring. This is not a general recommendation to multitask. Added load can damage deliberation, target detection, or unfamiliar movements. Prefer a task-relevant cue to unrelated distraction in a mixed task; do not transfer a putting experiment directly to driving or surgery.
+**Distraction as a probe.** A modest secondary task sometimes improved practiced putting, consistent with less monitoring of movement components. Added load can also damage deliberation, target detection or unfamiliar movements. In a mixed task, identify the information that still needs attention before changing the cue. A secondary task that helps a golfer offers no basis for using it during driving or surgery.
 
 **Attention remains useful:** decide where to aim, recognize a changed situation, and correct a newly learned technique. Then allow well-practiced components to run. The learning stage, novelty, and level of control determine whether attention helps. Reduced frontal activity or changed EEG coherence is not a literal switch for “turning off the prefrontal cortex.”
 

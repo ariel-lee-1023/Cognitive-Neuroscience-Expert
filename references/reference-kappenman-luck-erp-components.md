@@ -1,14 +1,14 @@
-# The Oxford Handbook of Event-Related Potential Components — Emily S. Kappenman & Steven J. Luck (eds.)
-**Format**: md (from pdf, OUP) | **Pages**: ~1677 | **Sections**: 23 chapters, 4 parts | **Depth**: study
+# The Oxford Handbook of Event-Related Potential Components — Steven J. Luck & Emily S. Kappenman (eds.)
+**Format**: md (from pdf, OUP) | **Pages**: ~1677 | **Sections**: 22 chapters, 4 parts | **Depth**: study
 
 ## Mental Model (read first)
-This is the library's **electrophysiology and temporal-dynamics** source — the answer to a corpus that was otherwise fMRI-heavy and therefore blind to millisecond structure. ERPs "provide a narration of neural processes as they unfold millisecond by millisecond, **adding whole pages to the story of the mind that behavioral and imaging techniques leave blank**."
+A scalp waveform combines several processes unfolding over milliseconds. Begin with the experimental contrast. Which processes should differ between conditions, which should cancel, and what would their sum look like at the recorded sites?
 
-Its governing discipline is a single distinction that most published ERP work quietly violates: **peaks are not components**. A peak is "a reliable local positive or negative maximum in the observed ERP waveform." A **component** is "a scalp-recorded voltage change that reflects a specific neural or psychological process." The observed waveform is the *weighted sum* of many simultaneously active components, so **a change in one component routinely produces apparent changes in peaks belonging to others**. Everything methodological in the handbook follows from that superposition problem.
+A **peak** is an extremum in the waveform. A **component** is a hypothesized contribution associated with a neural or psychological process. One component can shift the height or timing of an adjacent peak even when the process usually associated with that peak stays the same.
 
 **Reach for this book when you need**: what an ERP component is and where the voltage physically comes from; whether an amplitude or latency effect is real; the functional interpretation of a named component (N170, MMN, P300, ERN, N400, N2pc, CDA, LRP, CNV); how ERPs relate to oscillations and ICA; or component abnormalities in a clinical or developmental population.
 
-**Coverage note**: front-loads Ch 1 (Kappenman & Luck's conceptual framework) — the chapter that governs the rest — plus the component inventory and its interpretive constraints. Compressed: the clinical and special-population chapters (development, aging, schizophrenia, depression, neurodegenerative disease, nonhuman primates) to their diagnostic claims. Dropped with reason: recording hardware, filtering, and artifact-rejection procedure — covered in Luck's companion textbook rather than this handbook.
+**Coverage note.** The component definitions and simulations in Ch 1 guide the later inventory. The language and lateralized examples illustrate how a contrast earns an interpretation. Population chapters supply examples of dissociations, with hardware, filtering and artifact handling treated in Luck’s companion methods text.
 
 ---
 
@@ -57,7 +57,7 @@ The chapter's simulated three-component example (Fig. 1.2) is the most useful si
 - **Ch 2 (oscillatory dynamics)**: the motivating recognition, dating to the 1980s–90s, that "an ERP only represents a **certain part** of the event-related EEG signal." Because time-locked averaging discards non-phase-locked activity, oscillatory analysis "extracts information from the EEG/MEG signal that is **largely lost** with the traditional time-locked averaging" — hence "at least a useful addition to the traditional ERP approach."
 - **Ch 3 (Makeig & Onton, ICA perspective)**: reframes the ERP as averaging potentials from spatially coherent cortical source areas **plus non-brain sources normally treated as artifacts**. Introduces **ERP-image plotting** to visualize across-trial variability rather than averaging it away, and ICA to "undo the effects of source signal mixing at scalp electrodes."
 
-### The component inventory — Part II
+### The component inventory — Parts II and III
 - **Sensory evoked potentials** (Pratt) — auditory, somatosensory, visual. **Short-latency** components are clinical workhorses and, within cognitive ERP studies, serve "mostly as **controls for the integrity of the sensory input**." Auditory **middle- and long-latency** components reflect cortical activity that "often includes elements of cognitive processing."
 - **N170** (Rossion & Jacques) — occipitotemporal, **100–200 ms**, face-sensitive; historically related to the earlier-reported **vertex positive potential (VPP)**. The chapter's conclusion: N170 reflects **both** "the initial basic-level categorization of the stimulus as a face" **and** "the coding of individual face representations." It explicitly engages the **controversial expertise question** — whether N170 processes are partly recruited for non-face objects after extensive visual experience. Also noted in Ch 1 as one of the components where the **polarity reversal on the opposite side of the dipole is easily observed**.
 - **MMN** (Näätänen & Kreegipuu) — a **change-specific** auditory component "elicited **even in the absence of attention**," usable as "an **objective index of sound-discrimination accuracy and auditory sensory memory**."
@@ -70,7 +70,7 @@ The chapter's simulated three-component example (Fig. 1.2) is the most useful si
 - **N2pc and related contralateral components** (Luck) — the ERP signature of **focusing attention onto a peripheral location**. The chapter frames a processing sequence for complex arrays: **store a target template in working memory → detect relevant features → focus attention on a peripheral location → shift overt attention → expand or contract attention around the object**, with ERP components corresponding to each step. Motivating distinction: simple-stimulus attention acts as a **gain control** on feedforward processing (Ch 11), whereas complex arrays require **iterative, reentrant processes and perception–action loops**.
 - **CDA (contralateral delay activity)** — the working-memory component, used to index the number of items held in visual working memory.
 - **Episodic memory components** (Wilding & Ranganath) — focused on **retrieval**, including the parietal **old/new effect** as an index of recollective processing.
-- **Language components** (Ch 15) — the N400 family plus P600; the chapter covers "the main models of what these ERPs reflect in terms of linguistic and neural processes" and flags **methodological issues specific to language research**. Language is singled out because it "is a cognitive function that is **not readily investigated using neuroscience approaches in animal models**" — which is precisely why a non-invasive millisecond method matters here.
+- **Language components** (Ch 15, Figure 15.10). In a story that treats a peanut as a character with feelings, a description of its romantic attachment elicited a smaller N400 than a conventional description of its saltiness (Nieuwland & van Berkum, 2006). The story makes the ordinarily unusual continuation contextually apt. A word’s typical association in isolation is an inadequate baseline. Check the discourse and possible overlap with a changing P3 before assigning a semantic interpretation.
 - **Emotion components** (Ch 16) — including the **late positive potential (LPP)**. **The warning from Ch 1 applies directly**: the LPP "appears as a single component that is hundreds of milliseconds in duration; however, the LPP **may actually be composed of several distinct shorter-duration components**." The chapter opens by conceding a "definitional imbroglio… as many conceptualizations of emotion as there are emotion researchers."
 
 ### Part IV: Special populations — what ERPs are good for
@@ -90,7 +90,7 @@ The Ch 1 procedure, made explicit. Run it on any reported ERP difference:
 2. **What else changed in the waveform?** If an adjacent deflection also moved, suspect a single underlying component change producing two apparent effects (simulation case 2). If a *latency* shift accompanies an amplitude change in a neighbouring peak, suspect that one component's amplitude change is masquerading as another's latency shift (case 3).
 3. **Could this be latency jitter rather than amplitude?** A condition with more variable timing yields a **broader, lower-amplitude** average with **earlier apparent onset and later apparent offset**. If the manipulation plausibly increases trial-to-trial variability (harder task, patient group, older adults), jitter is a live alternative — and single-trial or ERP-image inspection is the check.
 4. **Does the effect hold across electrode sites in a way consistent with one generator?** Different components weight differently across electrodes; multi-site consistency is the main practical leverage against superposition.
-5. **Is a difference wave available?** Isolating a component by subtracting a matched condition removes components common to both — the standard defence, and the reason so many components (MMN, N2pc, LRP, old/new effect) are *defined* as difference waves rather than as raw peaks.
+5. **What survives subtraction?** In a response-hand contrast, subtract the ipsilateral trace from the contralateral trace. A smaller lateralized readiness potential could reflect a change on either side, or different timing. Inspect both original traces. Subtraction isolates the target only to the extent that competing contributions match (Ch 1, difference waveforms).
 6. **If the claim is anatomical, what assumptions produced it?** Infinitely many generator configurations fit any scalp distribution; source localization requires added assumptions (fixed dipole count, smoothness) that must be stated.
 7. **If the claim is about an oscillation, is the band being reverse-inferred?** Theta in one experiment need not index the same process as theta in another — the explicit analogue of assuming any positive deflection in the P3 window is one process.
 
@@ -116,7 +116,7 @@ The Ch 1 procedure, made explicit. Run it on any reported ERP difference:
 - **When behavior and ERP disagree, that is often the finding** — e.g. P3a failing to habituate in older adults, indicating continued prefrontal recruitment for events that should no longer capture attention.
 
 ## Key Takeaways
-1. **Peaks are not components.** This single distinction governs the interpretation of essentially every ERP result.
+1. **Identify the contrast that isolates a component.** A change at a peak can come from any overlapping contribution.
 2. **Superposition is unavoidable**: ~6–10 generators active within a 150 ms window, each contributing to every electrode, with skull resistance blurring everything laterally.
 3. **The inverse problem has no unique solution.** Source localization requires assumptions that must be stated and cannot be verified from the data alone.
 4. **Latency jitter mimics amplitude reduction** and distorts onset/offset estimates in both trial averages and grand averages.

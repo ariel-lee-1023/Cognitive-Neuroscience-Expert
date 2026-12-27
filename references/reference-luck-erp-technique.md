@@ -71,7 +71,7 @@ A **component-independent design** can test a processing sequence or whether inf
 
 **Baseline correction** subtracts the mean voltage in a chosen reference interval. If conditions differ in prestimulus activity, subtraction shifts the whole poststimulus waveform and may alter its apparent topography. A baseline is an assumption about the comparison, not a guarantee that the starting state was equal.
 
-**Adjacent-response overlap** occurs when earlier events still contribute during a later epoch. Varying inter-event intervals can smear the overlap without removing its mean or preventing baseline contamination. Model the actual event sequence and check whether preceding responses differ between conditions. Longer intervals, broader jitter, or designs that estimate overlap can help, each with assumptions. An omitted-stimulus control can itself elicit an omission response, so it is not automatically a clean sample of preceding activity alone.
+**Adjacent-response overlap** can shift the baseline even when preceding events are jittered. Jitter smears their sharp peaks first. Their slower activity can persist across the next epoch. Estimate the overlap from the actual sequence, including any condition differences in preceding responses. One design occasionally leaves the scheduled stimulus out and averages around its expected time. Subtracting that estimate assumes the omission itself evokes no response. If participants notice the missing event, the subtraction can introduce a new difference.
 
 **Artifact rejection** removes affected trials; **artifact correction** estimates and subtracts or separates contamination. Both can introduce problems. Unequal rejection changes retained sample size and can select different behavioral states across conditions. Correction can remove neural signal, leave residual artifact, or rely on a faulty separation model. A smooth result is not sufficient validation.
 
@@ -92,7 +92,7 @@ A linear filter can be expressed as convolution, `y(t)=∫h(τ)x(t−τ)dτ`, wh
 
 **How:** inspect the impulse response; apply the intended filter to a plausible waveform or calibration signal; compare amplitude, onset, duration, and surrounding lobes; test the measurement under defensible alternative settings. Keep boundary handling and the timing of filtering relative to epoching visible. Use the weakest filtering adequate for the scientific target, rather than choosing the prettiest plot.
 
-The book does not supply one universally safe cutoff. Broad mean amplitude already averages nearby samples; extra smoothing may add little precision while importing neighboring activity. Acquisition anti-alias filtering and later display smoothing serve different purposes and should not be conflated.
+Choose a cutoff against the time course you must preserve. Inspect the filter’s impulse response for activity that would be spread into neighboring intervals. A broad mean-amplitude window already averages nearby samples, so extra smoothing may add little precision. Distinguish anti-alias filtering at acquisition from smoothing for a plot.
 
 ### Chapter 6 — Plotting, measurement, and analysis
 **Locator:** Ch 6, pp. 225–266; amplitude pp. 229–237, latency pp. 237–250, statistics pp. 250–264.
@@ -140,7 +140,7 @@ In a pop-out search condition, changing set size need not strongly increase the 
 
 Align each trial to stimulus onset and average. Equal-size single-trial deflections occurring at more variable times produce a broader and lower averaged peak. Thus a smaller grand-average peak does not uniquely imply weaker cognitive processing. Compare the timing distribution where measurement permits, inspect the width and area within a defensible window, consider response-locked versus stimulus-locked activity, and check overlap and retained trials.
 
-The book's interpretation does not authorize assuming that all apparent amplitude effects are jitter. It shows an alternative mechanism of the measurement that must be discriminated from true amplitude change. Any response alignment or single-trial estimation adds its own assumptions and may shift other components; report those rather than declaring the ambiguity solved by a new plot.
+A reduced peak is only one possible outcome. In Figure 4.2C an event can trigger an oscillation on every trial, yet the average tends to zero when its phase varies uniformly across trials. Averaging tests the part that survives alignment. Before inferring a missing response, ask how consistent its timing or phase would have to be to survive that operation. A different alignment changes which components can cancel.
 
 ## Decision Rules & Judgment
 

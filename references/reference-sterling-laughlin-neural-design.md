@@ -95,7 +95,7 @@ A neural mechanism must perform a useful task using real, noisy components at af
 
 - **Match optics, capture, and transduction:** investment in sensing has value only when downstream stages preserve and exploit its resolution. Photon noise changes which spatial/temporal precision is affordable.
 - **Rods and cones specialize:** the book contrasts low-noise, high-gain, slower rod operation in dim conditions with lower-gain, faster cone operation in brighter conditions. These are matched operating regimes, not a ranking of good and bad sensors.
-- **Fly phototransduction:** fast, high-bandwidth vision justifies a different mixture of gain, feedback, compartmentation, and cost. The authors explicitly describe a speed–efficiency tradeoff; mammal and fly need not share the same optimum.
+- **Fly phototransduction:** why pay more for a receptor in one part of the same eye? In the high-acuity zone, fine moving details impose demands on timing as well as spatial resolution. Longer receptors with more microvilli can collect more photons and support a higher signal-to-noise ratio. The additional bandwidth and signal quality cost efficiency. Compare useful detail at the relevant speed, rather than information per unit cost alone (source line 5316).
 - **Adaptation to input statistics:** reduce gain or integration time when the signal improves enough to support speed; integrate longer when noise dominates. Rate, gain, and receptor number cannot be chosen independently.
 - **Boundary:** strong visual examples support general design questions. They do not prove that cortex, psychiatric symptoms, or whole-person learning follows the same quantitative optimum.
 
@@ -130,9 +130,10 @@ A neural mechanism must perform a useful task using real, noisy components at af
 ### 12. Beyond the Retina: Pathways to Perception and Action
 *Printed pp. 323–362; source lines 7314–8058; synthesis at 8038–8058.*
 
-- **Route for use:** selective retinal outputs can guide subcortical behavior; richer outputs preserve distinct channels through the LGN for cortical analysis. “Relay” does not imply a free, passive, or functionless stage.
-- **Recombine where useful:** V1 combines selected ON/OFF inputs into oriented filters while preserving other distinctions across layers in the account presented here. Segregation for economical transmission and later combination for computation are compatible.
-- **From features to useful patterns:** subsequent areas group and segment input for perception/action. Their account motivates checking which operation and consumer justify each transformation, not treating “what/where” streams as complete algorithms.
+- **Route for use:** selected retinal signals guide subcortical behavior, while other channels reach cortex through the lateral geniculate nucleus (LGN). The intermediate stage has its own costs. What downstream expense can it save?
+- **Two possible savings** (source lines 7529–7545). Gating by arousal can reduce traffic before signals are distributed widely. A strong main retinal input and weaker, overlapping neighbors can sharpen spike timing. In the chapter’s estimate, the relay carries comparable information onward with roughly half the spikes. That estimate concerns a specific pathway. Higher information per spike and higher information per second are different claims.
+- **Recombine where useful:** V1 combines selected ON/OFF inputs into oriented filters while preserving other distinctions across layers in this account. Segregation during transmission and later recombination can serve different needs.
+- **From features to useful patterns:** subsequent areas group and segment input for perception and action. Identify the operation and the consumer that justify each transformation. Naming a visual stream leaves the algorithm unspecified.
 - **Store selectively:** some information matters only for current control; other patterns repay storage because they improve later recognition, decisions, and interaction. The present task’s information requirement and the value of future reuse are distinct.
 
 ### 13. Principles of Efficient Wiring
