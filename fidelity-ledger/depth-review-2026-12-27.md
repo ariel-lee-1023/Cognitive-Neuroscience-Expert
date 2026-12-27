@@ -16,6 +16,8 @@ Each source consists of its listed documents in order, without intervening lines
 
 For each window, trim the selected lines, apply the bookrefs PDF, reStructuredText and blank-line filters to prose, collapse whitespace and take the zero-based, end-exclusive character interval. The digest in a read refers to that returned string. Searches for headings, metadata, source names and positions do not enter the estimates. No recorded source interval intersects the preceding review under the same document key. Source passages can still restate earlier ideas. Each work has at least two substantive new windows. Expenditure was compared with four times the upper end of the corresponding earlier editorial body range. No alert arose. That comparison is an accounting check only.
 
+A [separate source check](depth-2026-12-27/source-cross-check.json) revisited selected claims in 22 works. It follows the units in the fly example, the null distribution in the recall exercise, the sensory control for lateralized attention, the consequence of the next action in a maze and the regional comparisons needed for a dissociation. These checks used the same editions, including the earlier capture of Appendix H in Andy’s Brain Book. They leave the reading-window totals above unchanged.
+
 ## Decisions by work
 
 ### Sian Beilock — How the Body Knows Its Mind: The Surprising Power of the Physical Environment to Influence How You Think and Feel (2017 Atria paperback, copyright 2015)
@@ -182,11 +184,11 @@ The old worked audit treated modularity as a ratio, overgeneralized fragmentatio
 
 **Scope.** Chs 1–3 cover links, representation geometry and model-based fMRI. Chs 4–6 separate diffusion, inferred stages and spiking constraints. Chs 7–10 connect spatial resolution, electrophysiology, joint models and a rotation test. Chs 11–14 cover working memory, free recall, neuroeconomics and control. Equipment construction, full numerical routines and exercise solutions remain compressed.
 
-Nine contributions had been compressed or excluded under presumed overlap, and the closing rules made the drift and bias interpretations too categorical. The reference restores each chapter’s distinguishing comparison, including a sixth EEG bump versus a variable stage, a vascular alternative to laminar timing, crossed rotation links, selective removal and a permutation preserving trial structure.
+Nine contributions had been compressed or excluded under presumed overlap, and the closing rules made the drift and bias interpretations too categorical. The reference restores the comparisons between a sixth EEG bump and a variable stage, neural and vascular interpretations of laminar timing, crossed rotation links and selective removal. In the recall exercise, an intact score can beat many permutations and still lie in the middle of the distribution.
 
 **Check.** Does a better recall fit show event-specific reinstatement if trial-swapping the neural series preserves the improvement?
 
-**Passages.** Ch 1 §1.1. Ch 2 §§9–10. Ch 3 §§2–4 and exercises. Ch 4 §§4, 8–9. Ch 5 Figures 2–4. Ch 6 §2 and Eq. 1. Ch 7 §§2–4. Ch 8 §§4–6. Ch 9 §§5–6 and Figure 5. Ch 10 Eq. 2 and Figures 3–4. Ch 11 §§2.1–2.4. Ch 12 Exercise 2. Ch 13 Eqs. 1–3, 7–8. Ch 14 §3.2 Figure 3.
+**Passages.** Ch 1 §1.1. Ch 2 §§9–10. Ch 3 §§2–4 and exercises. Ch 4 §§4, 8–9. Ch 5 Figures 2–4. Ch 6 §2 and Eq. 1. Ch 7 §§2–4. Ch 8 §§4–6. Ch 9 §§5–6 and Figure 5. Ch 10 Eq. 2 and Figures 3–4. Ch 11 §§2.1–2.4. Ch 12 Exercise 2, including the twenty trial permutations. Ch 13 Eqs. 1–3, 7–8. Ch 14 §3.2 Figure 3.
 
 **Limits.** Second edition chapter arguments only. Unreadable figure elements were excluded. Exercise contrasts have been traced to the printed accounts, without rerunning the original data or inferring current software behavior.
 
@@ -212,11 +214,11 @@ A correct longitudinal formula did not show why common baseline weights work for
 
 **Scope.** The live sidebar has 31 named groups. The full group-to-role map is in the depth review. FSL, AFNI and SPM enter by analysis level. Timing, FIR, modulation, surface and voxel measures, ASL, diffusion, connectivity, machine learning, site harmonization and meta-analysis each supply distinct questions. Installation, scripting, general statistics and viewer operations are condensed or omitted where they do not change the inference.
 
-CONN and GingerALE were names in one bullet. A mask defined by an omnibus statistic was treated as automatically independent, a cross-run block as only same-condition cells, and a scanner effect as absent from the transfer problem. An older nested-page count looked like a chapter count. The model now distinguishes a canonical coefficient, a time course and a trial-wise slope. There is an explicit held-out site counterexample, an RSA block interpretation, package-specific level mapping and distinct evidence for streamlines, correlations, morphometry and convergence of foci.
+CONN and GingerALE were names in one bullet. A mask defined by an omnibus statistic was treated as automatically independent, a cross-run block as only same-condition cells, and a scanner effect as absent from the transfer problem. An older nested-page count looked like a chapter count. The model now distinguishes a canonical coefficient, a time course and a trial-wise slope. The site simulation shows why holding out people can leave scanners shared. The dissociation example identifies the within-region tests missing from the tutorial summary. An RSA block, package-specific analysis levels, streamlines, correlations, morphometry and convergence of foci each support different inferences.
 
 **Check.** How can a classifier score AUC 0.809 under cross-validation after all genuine class signal is removed, and what transfer claim remains untested?
 
-**Passages.** FSL Tutorials 3–5, 7–8 and Appendices A and I. AFNI 7, SPM 8, Mixed Gambles mean-centering warning, FIR AFNI 1. ML Introduction and 1, 5, 7–9. Scanner Harmonization Block 3, When ComBat Fails and Site Effects in Machine Learning. CONN 6–8, MRtrix 7–8, TBSS 6, FreeSurfer 6 and 8, CAT12 4, ASL Techniques, BIDS, MRIQC and GingerALE 1.
+**Passages.** FSL Tutorials 3–5, 7–8 and Appendices A, H (criteria and Figure 5) and I. AFNI 7, SPM 8, Mixed Gambles mean-centering warning, FIR AFNI 1. ML Introduction and 1, 5, 7–9. Scanner Harmonization Block 3, When ComBat Fails and Site Effects in Machine Learning. CONN 6–8, MRtrix 7–8, TBSS 6, FreeSurfer 6 and 8, CAT12 4, ASL Techniques, BIDS, MRIQC and GingerALE 1.
 
 **Limits.** Live English 1.0 documentation, including the separately authored harmonization course. The earlier 265-page RST collection was unavailable for line-by-line comparison. The 31 navigation groups are not chapters. Simulation values are reported by the contributors, not rerun. Some tutorial pages are explicitly unfinished. No software-default or clinical claim is updated.
 
@@ -240,11 +242,11 @@ The harmonization material is attributed on its overview page to Nicolás Nieto,
 
 **Scope.** Part I (1–3) distinguishes component definitions, phase and single-trial timing. Part II (4–10) goes from input controls to face, change, target, anticipation, motor and error contrasts. Part III (11–16) covers selective attention, lateralization, storage, retrieval, language and appraisal. Part IV (17–22) tests developmental, aging, group and cross-species comparisons. Tables of recording settings and clinical applications are omitted.
 
-A list of component names omitted the independent attention experiment in Ch 11 and often supplied the final label without the contrast. Treating the N2pc as a unitary measure obscured a distractor contribution with the same apparent sign. A standard with no response requirement isolates attention. Midline placement separates two opposite-polarity effects whose contributions add in the ordinary target-relative difference. Reference loads distinguish storage and exclusion. Later chapters specify what comparison populations and follow-up can establish.
+A list of component names omitted the independent attention experiment in Ch 11 and often supplied the final label without the contrast. Treating the N2pc as a unitary measure obscured a distractor contribution with the same apparent sign. A standard with no response requirement isolates attention. The lateralized comparison follows the same red line across two roles because its luminance match reduced the early sensory difference. The opposite-polarity effects add in the ordinary target-relative difference. Reference loads distinguish storage and exclusion. Later chapters specify what comparison populations and follow-up can establish.
 
 **Check.** How could an unchanged target response yield a larger contralateral negativity when the distractor moves from the midline to the opposite side?
 
-**Passages.** Ch 1 on error timing. Figures 2.1, 3.2 and 4.1. Ch 5 front-view face/car control. Figures 6.1, 7.1, 8.1, Ch 9 Eq. 2, Figures 10.1, 10.11, 11.1 and 12.17. Ch 13 two and four red items, Ch 14 conceptual priming, Figure 15.1, Ch 16 reappraisal. Chs 17–18 conclusions, Ch 19 MMN specificity, Ch 20 target P3, Ch 21 prognosis and Ch 22 criteria for homology.
+**Passages.** Ch 1 on error timing. Figures 2.1, 3.2 and 4.1. Ch 5 front-view face/car control. Figures 6.1, 7.1, 8.1, Ch 9 Eq. 2, Figures 10.1, 10.11, 11.1 and 12.17, including the early sensory comparison for the lateral line. Ch 13 two and four red items, Ch 14 conceptual priming, Figure 15.1, Ch 16 reappraisal. Chs 17–18 conclusions, Ch 19 MMN specificity, Ch 20 target P3, Ch 21 prognosis and Ch 22 criteria for homology.
 
 **Limits.** Supplied English conversion has split columns, broken words and incomplete figure images. Checks use legible prose and captions. The interpretations concern the volume’s evidence. No clinical validation is inferred.
 
@@ -342,11 +344,11 @@ The nine principles and social argument were already substantial. The worked com
 
 **Scope.** The ten stated principles recur in Chs 1–4 on system design, scale and errors, Chs 5–7 on information, noise and energy, Chs 8–12 on visual coding from capture to readout, Chs 13–14 on wiring and retention, and Ch 15 on portability and limits. Detailed anatomy, molecular catalogues and illegible figure data are omitted.
 
-The reference contained the principles and a contrast-code reconstruction. It lacked the quantitative gap between an ideal channel count and feasible transmission, and the scope of the cable cost comparison. The fly calculation now shows where independence and costless recoding enter. The fixed-length assumption in the cable estimate, opposite cost trends in a receptor, two kinds of action error and the limits of selective forgetting are explicit.
+The reference contained the principles and a contrast-code reconstruction. It lacked the quantitative gap between an ideal channel count and feasible transmission, and the scope of the cable cost comparison. The fly calculation compares the joint output of six terminals with 39 ideal channels and identifies the cost of splitting their shared signal. The fixed-length assumption in the cable estimate, opposite cost trends in a receptor, two kinds of action error and the limits of selective forgetting are explicit.
 
 **Check.** What would have to be true of the inputs to 39 synapses before their nominal capacities could replace the observed parallel array?
 
-**Passages.** Chs 1–4, Integrating across systems, conclusions, three transmission principles and Correcting errors. Chs 5–7, entropy bound, parallel array p. 135 and Figure 7.19. Chs 8–12, rod energy, output synapses following Figure 9.6, vestibular comparison, Figure 11.5 and Gabor filter. Chs 13–15, passive spread, Store only what is needed and pp. 440–441.
+**Passages.** Chs 1–4, Integrating across systems, conclusions, three transmission principles and Correcting errors. Chs 5–7, entropy bound, parallel array p. 135 and Figure 7.19. Chs 8–12, rod energy, R1–R6 and the array of 1,320 synapses before and after Figure 9.6, vestibular comparison, Figure 11.5 and Gabor filter. Chs 13–15, passive spread, Store only what is needed and pp. 440–441.
 
 **Limits.** The reconstructions use the stated approximations. Broken superscripts, figure fragments and category-specific energy budgets have not been extrapolated to absolute population costs or a unique engineering optimum.
 
@@ -356,11 +358,11 @@ The reference contained the principles and a contrast-code reconstruction. It la
 
 **Scope.** The introduction supplies the interpretation of fit. Part I Chs 1–3 cover planning, choices and retrieval. Part II Chs 4–5 cover hidden representations and associative networks. Ch 6 is a numbered outline with a substantive Elman paragraph and a vanishing-gradient warning. The race simulation, visual comparison and hippocampal application break off. Bare topic names stay explicitly incomplete.
 
-A previous note treated the accumulation chapter as displaced by another book and summarized Part II mostly by name. The last takeaway overstated an anatomical mapping, and the pit comparison overstated what a backup says about risk. The draft’s own boundary coding, fan effect, retrieval–race mapping, XOR diagnosis, contrastive update, associative recall and limits of temporal context are now usable. Policy risk is distinguished from transition risk. The title count reflects six chapter headings including an outline.
+A previous note treated the accumulation chapter as displaced by another book and summarized Part II mostly by name. The last takeaway overstated an anatomical mapping, and the pit comparison overstated what a backup says about risk. The draft’s own boundary coding, fan effect, retrieval–race mapping, XOR diagnosis, contrastive update, associative recall and limits of temporal context are now usable. The pit comparison separates risk from exploration and risk from transitions. Ties show why low temperature need not yield one certain choice. The title count reflects six chapter headings including an outline.
 
 **Check.** Can two models predict the same choice frequencies from value differences while only one commits to a distribution of decision times?
 
-**Passages.** Introduction, Inside a Model and fitting grid. Ch 1, Figures 12, 16, 18 and Table 4. Ch 2, Figures 19–23. Ch 3, Eqs. 25–28, Figure 31 and Connection to Accumulator Models. Ch 4, Figures 41, 45, 47–48. Ch 5, Figures 49 and 52–55. Ch 6, numbered outline before Bibliography.
+**Passages.** Introduction, Inside a Model and fitting grid. Ch 1, Eqs. 8–10, Figures 12, 16, 18 and Table 4. Ch 2, Figures 19–23. Ch 3, Eqs. 25–28, Figure 31 and Connection to Accumulator Models. Ch 4, Figures 41, 45, 47–48. Ch 5, Figures 49 and 52–55. Ch 6, numbered outline before Bibliography.
 
 **Limits.** January 2023 teaching draft. Fragmentary equations and unfinished examples remain marked. The reference does not complete them from another edition or assume a verified neural implementation.
 

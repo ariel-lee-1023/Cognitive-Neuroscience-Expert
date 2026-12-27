@@ -4,7 +4,7 @@ The [work-by-work review](depth-review-2026-12-27.md) documents the questions, e
 
 The [core](../SKILL.md) costs about 4,959 tokens, including 2,961 before the loading guide after front matter and 1,791 from the guide onward. The main text connects behavioral evidence with competing mechanisms and measurements. The guide explains which of 23 works can distinguish them. Numerical demonstrations load separately.
 
-The 24 files together changed from 156,898 to 190,346 body tokens and from 162,562 to 196,517 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 17 fall below, 4 within and 1 above. 2 require a separate assessment.
+The 24 files together changed from 156,898 to 190,657 body tokens and from 162,562 to 196,827 whole-file tokens. A consultation loads the selected files only. Against the whole-file comparison, 17 fall below, 4 within and 1 above. 2 require a separate assessment.
 
 ## Two different comparisons
 
@@ -26,18 +26,18 @@ The Books-to-Skill-Refs comparison uses the table of contents. The estimate adds
 | [dehaene-number-sense](../references/reference-dehaene-number-sense.md) | 9 | 3,800–6,050 | 5,411 → 6,510 | 5,670 → 6,769 | 7,020–8,580 | below |
 | [dehaene-reading-brain](../references/reference-dehaene-reading-brain.md) | 8 | 3,750–5,950 | 5,411 → 6,603 | 5,648 → 6,840 | 6,788–8,297 | within |
 | [fornito-brain-network-analysis](../references/reference-fornito-brain-network-analysis.md) | 11 | 5,050–7,750 | 6,691 → 8,672 | 6,950 → 8,949 | 9,888–12,085 | below |
-| [forstmann-model-based-cogneuro](../references/reference-forstmann-model-based-cogneuro.md) | 14 | 6,050–9,450 | 8,841 → 11,305 | 9,105 → 11,769 | 10,720–13,102 | within |
+| [forstmann-model-based-cogneuro](../references/reference-forstmann-model-based-cogneuro.md) | 14 | 6,050–9,450 | 8,841 → 11,333 | 9,105 → 11,797 | 10,720–13,102 | within |
 | [hernan-robins-causal-inference](../references/reference-hernan-robins-causal-inference.md) | 22 | 5,000–7,900 | 6,555 → 9,446 | 6,879 → 9,781 | 12,577–15,372 | below |
-| [jahn-brain-book](../references/reference-jahn-brain-book.md) | — | 6,800–11,450 | 10,548 → 12,138 | 10,813 → 12,459 | — | separate |
-| [kappenman-luck-erp-components](../references/reference-kappenman-luck-erp-components.md) | 22 | 4,500–7,450 | 6,513 → 8,169 | 6,742 → 8,403 | 12,577–15,372 | below |
+| [jahn-brain-book](../references/reference-jahn-brain-book.md) | — | 6,800–11,450 | 10,548 → 12,215 | 10,813 → 12,536 | — | separate |
+| [kappenman-luck-erp-components](../references/reference-kappenman-luck-erp-components.md) | 22 | 4,500–7,450 | 6,513 → 8,220 | 6,742 → 8,454 | 12,577–15,372 | below |
 | [klingberg-overflowing-brain](../references/reference-klingberg-overflowing-brain.md) | 15 | 3,050–5,150 | 4,234 → 5,133 | 4,442 → 5,340 | 8,199–10,020 | below |
 | [lim-open-neuroscience](../references/reference-lim-open-neuroscience.md) | 16 | 5,350–9,180 | 7,623 → 9,062 | 7,922 → 9,401 | 11,225–13,720 | below |
 | [luck-erp-technique](../references/reference-luck-erp-technique.md) | 8 | 4,550–6,950 | 6,199 → 7,802 | 6,429 → 8,031 | 8,932–10,917 | below |
 | [oreilly-comp-cog-neuro](../references/reference-oreilly-comp-cog-neuro.md) | 10 | 8,150–13,150 | 12,214 → 12,923 | 12,452 → 13,167 | 9,585–11,715 | above |
 | [series-computational-psychiatry](../references/reference-series-computational-psychiatry.md) | 11 | 5,100–8,150 | 7,542 → 9,122 | 7,753 → 9,350 | 9,888–12,085 | below |
 | [sterling-health-allostasis](../references/reference-sterling-health-allostasis.md) | 7 | 4,950–7,800 | 6,808 → 7,324 | 7,060 → 7,576 | 6,542–7,995 | within |
-| [sterling-laughlin-neural-design](../references/reference-sterling-laughlin-neural-design.md) | 15 | 5,750–8,650 | 7,582 → 8,972 | 7,882 → 9,272 | 10,977–13,416 | below |
-| [stocco-explanatory-models](../references/reference-stocco-explanatory-models.md) | 6 | 4,650–7,650 | 6,867 → 8,790 | 7,022 → 9,013 | 8,190–10,010 | within |
+| [sterling-laughlin-neural-design](../references/reference-sterling-laughlin-neural-design.md) | 15 | 5,750–8,650 | 7,582 → 9,007 | 7,882 → 9,306 | 10,977–13,416 | below |
+| [stocco-explanatory-models](../references/reference-stocco-explanatory-models.md) | 6 | 4,650–7,650 | 6,867 → 8,910 | 7,022 → 9,133 | 8,190–10,010 | within |
 
 ## Why the space is used this way
 
@@ -119,7 +119,7 @@ The normalized difference defining Q, reciprocal distances, search probability, 
 
 Study depth, technical. Body above the earlier range. The second-edition contents on pp. v–vi list nine articles followed by five more. Count the separately authored General Introduction and the final Cognitive Control chapter.
 
-The reference restores each chapter’s distinguishing comparison, including a sixth EEG bump versus a variable stage, a vascular alternative to laminar timing, crossed rotation links, selective removal and a permutation preserving trial structure. Second edition chapter arguments only. Unreadable figure elements were excluded. Exercise contrasts have been traced to the printed accounts, without rerunning the original data or inferring current software behavior.
+The reference restores the comparisons between a sixth EEG bump and a variable stage, neural and vascular interpretations of laminar timing, crossed rotation links and selective removal. In the recall exercise, an intact score can beat many permutations and still lie in the middle of the distribution. Second edition chapter arguments only. Unreadable figure elements were excluded. Exercise contrasts have been traced to the printed accounts, without rerunning the original data or inferring current software behavior.
 
 ### hernan-robins-causal-inference
 
@@ -131,13 +131,13 @@ Worked arithmetic reconstructs both standardized means and both weighting scheme
 
 Study depth, technical. Body above the earlier range. This is a set of self-contained software courses and appendices. The earlier extraction counts 265 nested pages across roughly 20 courses. Neither measure defines a single comparable chapter sequence.
 
-The model now distinguishes a canonical coefficient, a time course and a trial-wise slope. There is an explicit held-out site counterexample, an RSA block interpretation, package-specific level mapping and distinct evidence for streamlines, correlations, morphometry and convergence of foci. Live English 1.0 documentation, including the separately authored harmonization course. The earlier 265-page RST collection was unavailable for line-by-line comparison. The 31 navigation groups are not chapters. Simulation values are reported by the contributors, not rerun. Some tutorial pages are explicitly unfinished. No software-default or clinical claim is updated.
+The model now distinguishes a canonical coefficient, a time course and a trial-wise slope. The site simulation shows why holding out people can leave scanners shared. The dissociation example identifies the within-region tests missing from the tutorial summary. An RSA block, package-specific analysis levels, streamlines, correlations, morphometry and convergence of foci each support different inferences. Live English 1.0 documentation, including the separately authored harmonization course. The earlier 265-page RST collection was unavailable for line-by-line comparison. The 31 navigation groups are not chapters. Simulation values are reported by the contributors, not rerun. Some tutorial pages are explicitly unfinished. No software-default or clinical claim is updated.
 
 ### kappenman-luck-erp-components
 
 Study depth, technical. Body above the earlier range. The Oxford volume lists chapters 1–22 in four parts. Nonhuman primates is chapter 22 on p. 611, followed by the index on p. 627. The earlier header count of 23 is unsupported.
 
-A standard with no response requirement isolates attention. Midline placement separates two opposite-polarity effects whose contributions add in the ordinary target-relative difference. Reference loads distinguish storage and exclusion. Later chapters specify what comparison populations and follow-up can establish. Supplied English conversion has split columns, broken words and incomplete figure images. Checks use legible prose and captions. The interpretations concern the volume’s evidence. No clinical validation is inferred.
+A standard with no response requirement isolates attention. The lateralized comparison follows the same red line across two roles because its luminance match reduced the early sensory difference. The opposite-polarity effects add in the ordinary target-relative difference. Reference loads distinguish storage and exclusion. Later chapters specify what comparison populations and follow-up can establish. Supplied English conversion has split columns, broken words and incomplete figure images. Checks use legible prose and captions. The interpretations concern the volume’s evidence. No clinical validation is inferred.
 
 ### klingberg-overflowing-brain
 
@@ -179,10 +179,10 @@ Figure 6.7 now distinguishes excursions from time spent at the extreme. A litera
 
 Study depth, technical. Body above the earlier range. The Sterling provenance ledger maps 15 numbered chapters in the source. The ten design principles organize the argument across them.
 
-The fly calculation now shows where independence and costless recoding enter. The fixed-length assumption in the cable estimate, opposite cost trends in a receptor, two kinds of action error and the limits of selective forgetting are explicit. The reconstructions use the stated approximations. Broken superscripts, figure fragments and category-specific energy budgets have not been extrapolated to absolute population costs or a unique engineering optimum.
+The fly calculation compares the joint output of six terminals with 39 ideal channels and identifies the cost of splitting their shared signal. The fixed-length assumption in the cable estimate, opposite cost trends in a receptor, two kinds of action error and the limits of selective forgetting are explicit. The reconstructions use the stated approximations. Broken superscripts, figure fragments and category-specific energy budgets have not been extrapolated to absolute population costs or a unique engineering optimum.
 
 ### stocco-explanatory-models
 
 Study depth, technical. Body above the earlier range. The January 2023 contents list three algorithmic and three neural-network chapters. The separate introduction and bibliography are excluded.
 
-The draft’s own boundary coding, fan effect, retrieval–race mapping, XOR diagnosis, contrastive update, associative recall and limits of temporal context are now usable. Policy risk is distinguished from transition risk. The title count reflects six chapter headings including an outline. January 2023 teaching draft. Fragmentary equations and unfinished examples remain marked. The reference does not complete them from another edition or assume a verified neural implementation.
+The draft’s own boundary coding, fan effect, retrieval–race mapping, XOR diagnosis, contrastive update, associative recall and limits of temporal context are now usable. The pit comparison separates risk from exploration and risk from transitions. Ties show why low temperature need not yield one certain choice. The title count reflects six chapter headings including an outline. January 2023 teaching draft. Fragmentary equations and unfinished examples remain marked. The reference does not complete them from another edition or assume a verified neural implementation.

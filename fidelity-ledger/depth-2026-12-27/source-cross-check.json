@@ -1,0 +1,945 @@
+{
+  "date": "2026-12-27",
+  "scope": "Supplementary checks of selected inferences in 22 works. The selected passages record the comparisons examined and any changes they supported. These revisits are separate from the reading-window totals. Nipraxis and the demonstration guide were outside this comparison.",
+  "method": "Source keys resolve in the ledger named in each record. Lines are one-based within the individual document. Zero-based, end-exclusive offsets apply to normalized text within that inclusive range, using the same cleaning as the depth review. The windows include repeated passages. The digests compare the version immediately before these checks with the reviewed version.",
+  "references_examined": 22,
+  "references_changed": 5,
+  "supplemental_windows": 52,
+  "checks": [
+    {
+      "file": "references/reference-beilock-body-knows-mind.md",
+      "reference_lines": [
+        112
+      ],
+      "checked": "Equal route length and the same participants on the second walk.",
+      "changed_lines": [],
+      "prior_sha256": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00",
+      "reviewed_sha256": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "6c517d4119f4d7c0563d4799e5dd392eaca2af8e7a9b76fcac3a064022e3b900",
+      "windows": [
+        {
+          "key": "body",
+          "first": 1617,
+          "last": 1617,
+          "offset": [
+            299,
+            1123
+          ],
+          "sha256": "d47d9efb2c1d98e8646dfca217308921eb69453f8260d950a75c7a286c5e043f",
+          "tokens": 206
+        }
+      ]
+    },
+    {
+      "file": "references/reference-beilock-choke.md",
+      "reference_lines": [
+        67,
+        91
+      ],
+      "checked": "Laboratory waiting comparator and return to putting after description.",
+      "changed_lines": [],
+      "prior_sha256": "ae09910a6d71876b037d97f4619b67e4543e14db724dd4548f481efb154c823a",
+      "reviewed_sha256": "ae09910a6d71876b037d97f4619b67e4543e14db724dd4548f481efb154c823a",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "89f52194791c62bb9310c1430706e5b7eebca4b705eda7df8960833197d1ed08",
+      "windows": [
+        {
+          "key": "choke",
+          "first": 1429,
+          "last": 1429,
+          "offset": [
+            1069,
+            1611
+          ],
+          "sha256": "266c63dbc154a14bd9d5d8e5fb6c53a99da12d18db3eb80360531b333bc05437",
+          "tokens": 135
+        },
+        {
+          "key": "choke",
+          "first": 1988,
+          "last": 1994,
+          "offset": [
+            1631,
+            2061
+          ],
+          "sha256": "938289851640a689a3fef56f03c4dad9a9452fc5d62534d2b67ec9f0faa8cb7a",
+          "tokens": 107
+        }
+      ]
+    },
+    {
+      "file": "references/reference-byrne-neuroscience-online.md",
+      "reference_lines": [
+        137,
+        146
+      ],
+      "checked": "Object-relative attention and a word-to-object match without a spoken answer.",
+      "changed_lines": [],
+      "prior_sha256": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a",
+      "reviewed_sha256": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "b875ca8a05a7450484ac3ef3a04dd2c5da4b00cef976ec2c7074903e42019147",
+      "windows": [
+        {
+          "key": "byrne9",
+          "first": 33,
+          "last": 33,
+          "offset": [
+            25,
+            347
+          ],
+          "sha256": "f73fcf5529a1050d93c0dbbfb3c8852c749cb4d026517e7b680d98f290c14e96",
+          "tokens": 80
+        },
+        {
+          "key": "byrne9",
+          "first": 63,
+          "last": 65,
+          "offset": [
+            709,
+            1190
+          ],
+          "sha256": "0ecb7adbebcb6ed3658f38b9888674b76966833749db90805dac330655300f65",
+          "tokens": 120
+        }
+      ]
+    },
+    {
+      "file": "references/reference-craver-explaining-brain.md",
+      "reference_lines": [
+        82,
+        102,
+        104
+      ],
+      "checked": "Compensation after stimulation and dependence on the contrast.",
+      "changed_lines": [],
+      "prior_sha256": "e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+      "reviewed_sha256": "e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "67422f13c054e3c003042161e833e9d89a99425f084dd256f9633dc987799dc6",
+      "windows": [
+        {
+          "key": "craver",
+          "first": 1960,
+          "last": 1960,
+          "offset": [
+            0,
+            398
+          ],
+          "sha256": "75b7eb9721c8964d0d6849dea7bf297ba8923505b7061f52a01aadaf003793c9",
+          "tokens": 99
+        },
+        {
+          "key": "craver",
+          "first": 2554,
+          "last": 2562,
+          "offset": [
+            1438,
+            1806
+          ],
+          "sha256": "e9aea5de530fe59c652441abee705b7b7cc90acbde5b16ea29d830c1906d17fa",
+          "tokens": 92
+        },
+        {
+          "key": "craver",
+          "first": 2568,
+          "last": 2568,
+          "offset": [
+            0,
+            345
+          ],
+          "sha256": "049ec95721f429fd8f417417b3e987eb1f82b9c29c47cc56156b0ab6929f982d",
+          "tokens": 86
+        }
+      ]
+    },
+    {
+      "file": "references/reference-dayan-abbott-theoretical-neuroscience.md",
+      "reference_lines": [
+        109,
+        188,
+        190
+      ],
+      "checked": "Fly entropy subtraction and conditional errors for exact state values.",
+      "changed_lines": [],
+      "prior_sha256": "3c7b42001353b1779982b8107cd7ab54bfc50a4094c7632ca6ef1bd50138ef94",
+      "reviewed_sha256": "3c7b42001353b1779982b8107cd7ab54bfc50a4094c7632ca6ef1bd50138ef94",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "1ae54da30b7ecdf41a759d9e7db6ad22b146019f2047ada4ea3161a4a5ec2200",
+      "windows": [
+        {
+          "key": "dayan",
+          "first": 3798,
+          "last": 3798,
+          "offset": [
+            790,
+            1002
+          ],
+          "sha256": "78b1a92e25b64842a5aeb527fc1bf8ecdd5f0b1ab0334b1fd0329a31f5c5a452",
+          "tokens": 53
+        },
+        {
+          "key": "dayan",
+          "first": 3824,
+          "last": 3824,
+          "offset": [
+            0,
+            243
+          ],
+          "sha256": "1bb41080d4b538a37319e4582c9b5541d5b43bb03666afb3ef85947eac21739e",
+          "tokens": 60
+        },
+        {
+          "key": "dayan",
+          "first": 8975,
+          "last": 8977,
+          "offset": [
+            0,
+            371
+          ],
+          "sha256": "36b5eee2c766ad25960487e1a32ec4bd8156ac5b7c30c7033fabcdca365925e4",
+          "tokens": 92
+        }
+      ]
+    },
+    {
+      "file": "references/reference-dehaene-consciousness-brain.md",
+      "reference_lines": [
+        109,
+        111
+      ],
+      "checked": "Infant response timing and opting out before feedback at fixed stimulus.",
+      "changed_lines": [],
+      "prior_sha256": "b7f2431822d1d61af243440d04579d72a85d10ac97b89b2b58b3059623b0c69c",
+      "reviewed_sha256": "b7f2431822d1d61af243440d04579d72a85d10ac97b89b2b58b3059623b0c69c",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "5f47274a9c75a5487d67f70b0d1c6dc4b48cbd6f63d484c73d22ec73b117d5e8",
+      "windows": [
+        {
+          "key": "conscious",
+          "first": 1633,
+          "last": 1633,
+          "offset": [
+            95,
+            633
+          ],
+          "sha256": "ad9e99c01f5437a55c928d9c167355cf2d561a4da6b8b827cd07e58deb48da53",
+          "tokens": 134
+        },
+        {
+          "key": "conscious",
+          "first": 1675,
+          "last": 1675,
+          "offset": [
+            683,
+            1105
+          ],
+          "sha256": "fa6ba6d35666e814cde2815e592ee9e798f8d9ab7c211d82c1abb6e995212c7d",
+          "tokens": 105
+        }
+      ]
+    },
+    {
+      "file": "references/reference-dehaene-how-we-learn.md",
+      "reference_lines": [
+        106,
+        126
+      ],
+      "checked": "Selecting the arithmetic operation and prediction by an earlier cue.",
+      "changed_lines": [],
+      "prior_sha256": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f",
+      "reviewed_sha256": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "0f681153768ea875c548ad5ed83477dfb55062bb5b3bd95fbe3ac233c4a10284",
+      "windows": [
+        {
+          "key": "learn",
+          "first": 1126,
+          "last": 1126,
+          "offset": [
+            226,
+            585
+          ],
+          "sha256": "186c0b7af13f74f37224e9748d5479c6389fe4c18d984f970cb61fe8e13ffb22",
+          "tokens": 89
+        },
+        {
+          "key": "learn",
+          "first": 1407,
+          "last": 1407,
+          "offset": [
+            0,
+            476
+          ],
+          "sha256": "c0434a86b64146b497fd1aca322d60c9626dad6c2804a18314142ef9820d6e9d",
+          "tokens": 119
+        }
+      ]
+    },
+    {
+      "file": "references/reference-dehaene-number-sense.md",
+      "reference_lines": [
+        68,
+        94
+      ],
+      "checked": "Choice of representations for 25 and date distance in the calendar task.",
+      "changed_lines": [],
+      "prior_sha256": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
+      "reviewed_sha256": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "63d9690987aae2650bfb2ae50c5ba2d702462c8d5818665982c12f0ebc6cf156",
+      "windows": [
+        {
+          "key": "number",
+          "first": 4403,
+          "last": 4408,
+          "offset": [
+            0,
+            454
+          ],
+          "sha256": "a86b7df43641267517cffe4389fae223f203fda7971a70f1f50eb8f33038d6e6",
+          "tokens": 113
+        },
+        {
+          "key": "number",
+          "first": 6981,
+          "last": 6988,
+          "offset": [
+            0,
+            442
+          ],
+          "sha256": "6f951375823d70348a32cb86024013f1a8973e9a9273f90e621b13b2d78b490e",
+          "tokens": 110
+        }
+      ]
+    },
+    {
+      "file": "references/reference-dehaene-reading-brain.md",
+      "reference_lines": [
+        82
+      ],
+      "checked": "Changing the list reveals interference and transfer.",
+      "changed_lines": [],
+      "prior_sha256": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
+      "reviewed_sha256": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "dd13ba37d798ed5d144f8ae43ec9c18ba0632d60a1ac268375fc3e9427a6050b",
+      "windows": [
+        {
+          "key": "reading",
+          "first": 1684,
+          "last": 1684,
+          "offset": [
+            1210,
+            1735
+          ],
+          "sha256": "32f49d173bac4bc0a8f2090fab60f1c28962e91564f48a76f34a30a3c5230211",
+          "tokens": 131
+        },
+        {
+          "key": "reading",
+          "first": 1688,
+          "last": 1688,
+          "offset": [
+            0,
+            320
+          ],
+          "sha256": "ce477e5a3725e54180158a25e75c91558844dc7ee2b964b66ac877f131e45a0c",
+          "tokens": 80
+        }
+      ]
+    },
+    {
+      "file": "references/reference-fornito-brain-network-analysis.md",
+      "reference_lines": [
+        109,
+        125,
+        127
+      ],
+      "checked": "Signed thresholds and the maximum-component comparison.",
+      "changed_lines": [],
+      "prior_sha256": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
+      "reviewed_sha256": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "c95930a6b76b93e50427bad987df25810f40afe2e5e6b653834edcc0928c9b59",
+      "windows": [
+        {
+          "key": "fornito",
+          "first": 18033,
+          "last": 18039,
+          "offset": [
+            52,
+            552
+          ],
+          "sha256": "9f20c20e5223580b63c30bc621211a699c62e21d23a2e7229522be0271fd4ffa",
+          "tokens": 125
+        },
+        {
+          "key": "fornito",
+          "first": 19067,
+          "last": 19080,
+          "offset": [
+            58,
+            624
+          ],
+          "sha256": "840c9533143dd70c589711c8f07be3d6323b23cd1515e1eb12663697585baf98",
+          "tokens": 141
+        },
+        {
+          "key": "fornito",
+          "first": 19111,
+          "last": 19115,
+          "offset": [
+            45,
+            402
+          ],
+          "sha256": "84df400426d2030d16215188a2d532b3fa721561744807b3c2f9b269f8845613",
+          "tokens": 89
+        }
+      ]
+    },
+    {
+      "file": "references/reference-forstmann-model-based-cogneuro.md",
+      "reference_lines": [
+        148
+      ],
+      "checked": "An intact score must be evaluated against the distribution of trial shuffles.",
+      "changed_lines": [
+        148
+      ],
+      "prior_sha256": "9cea0515823ed1a7114850d63c2391d90bbecde34b1f2f98e39c5a04345aafd8",
+      "reviewed_sha256": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "3c14e161cfe4ea64d2b07d4375365c3993eeecf36740e91b67dd1eb8ffdcd600",
+      "windows": [
+        {
+          "key": "forstmann",
+          "first": 18317,
+          "last": 18324,
+          "offset": [
+            0,
+            480
+          ],
+          "sha256": "21eb9e7b4821224eb0eb72ff22b7e1c043f3d729fa122e00129008b328009360",
+          "tokens": 120
+        },
+        {
+          "key": "forstmann",
+          "first": 18325,
+          "last": 18338,
+          "offset": [
+            19,
+            949
+          ],
+          "sha256": "152d1930425d16aaba4916d47b63b8262e912068a946bdcf38e1ad60403504fc",
+          "tokens": 232
+        }
+      ]
+    },
+    {
+      "file": "references/reference-hernan-robins-causal-inference.md",
+      "reference_lines": [
+        211,
+        215,
+        216,
+        218,
+        237
+      ],
+      "checked": "Equal regime means despite conditional differences and an event during the grace period.",
+      "changed_lines": [],
+      "prior_sha256": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
+      "reviewed_sha256": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "273b8dfa7938ebaae3fbdfbf20f0fa3bb29f4265fa9fc5cf8754adb268f8d43b",
+      "windows": [
+        {
+          "key": "hernan",
+          "first": 5548,
+          "last": 5548,
+          "offset": [
+            182,
+            558
+          ],
+          "sha256": "c0f38f2895f92b5d9bc339581b2c863b22d4bda6277636fa91f91eed02683b78",
+          "tokens": 94
+        },
+        {
+          "key": "hernan",
+          "first": 5900,
+          "last": 5900,
+          "offset": [
+            1997,
+            2411
+          ],
+          "sha256": "13f73749225d4f43d806de29fdf2bafd63b0680e0590317bc3c46e82660b5e6e",
+          "tokens": 103
+        }
+      ]
+    },
+    {
+      "file": "references/reference-jahn-brain-book.md",
+      "reference_lines": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        85
+      ],
+      "checked": "Comparison of the within-region tests required in Appendix H with the contrasts reported for Figure 5.",
+      "changed_lines": [
+        78,
+        85
+      ],
+      "prior_sha256": "a72ae907c8a90a560d7193f2ffc024d2eaa00570876a17de20f7ce791a82e1db",
+      "reviewed_sha256": "9ff0bf468b6f02a85231150d656f4c7a7513ebd7885deaa6a7a73069f671d477",
+      "source_ledger": "../review-2026-12-27/reading-ledger.json",
+      "document_sha256": "5e6ebb61cda3ac92fc3ca59210f4677233a21fb0dd06ac7d52c1ec18c4d92ee9",
+      "windows": [
+        {
+          "key": "jahnH",
+          "first": 12,
+          "last": 18,
+          "offset": [
+            8,
+            798
+          ],
+          "sha256": "dc8683fac0bbbd9a8ba559726b9d5f17dc91c626ad03eca7d4b7df784ea084c1",
+          "tokens": 197
+        },
+        {
+          "key": "jahnH",
+          "first": 19,
+          "last": 19,
+          "offset": [
+            0,
+            780
+          ],
+          "sha256": "ac44f07a601c09b652772515849267b3876eccc523c807a7c09be4a2dc7c49ae",
+          "tokens": 195
+        },
+        {
+          "key": "jahnH",
+          "first": 20,
+          "last": 21,
+          "offset": [
+            12,
+            1252
+          ],
+          "sha256": "cffaffee4346373392570b99331101b257634ec84f852c46810c3a5842564b73",
+          "tokens": 310
+        }
+      ]
+    },
+    {
+      "file": "references/reference-kappenman-luck-erp-components.md",
+      "reference_lines": [
+        83
+      ],
+      "checked": "Possible midline interactions and the luminance control that makes the red line informative.",
+      "changed_lines": [
+        83
+      ],
+      "prior_sha256": "f581a6c650fda9bddd1b1fb49e87a56a4f6110c8315db774aefb560d8a67c12f",
+      "reviewed_sha256": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "b40c030bd191af650c291af7a62cc660216079fb6c8ee341b14524d3b3cfee25",
+      "windows": [
+        {
+          "key": "kappenman",
+          "first": 6509,
+          "last": 6509,
+          "offset": [
+            732,
+            1188
+          ],
+          "sha256": "22932a345621b4aeed9c8766404c93903651ef5c76ee9b4226cc2ae41de03ac2",
+          "tokens": 114
+        },
+        {
+          "key": "kappenman",
+          "first": 6511,
+          "last": 6511,
+          "offset": [
+            89,
+            1519
+          ],
+          "sha256": "a19857d3f0ea31a225d73a24013154f57ba7cbfcb540e654658f3683623a4bf3",
+          "tokens": 357
+        },
+        {
+          "key": "kappenman",
+          "first": 6517,
+          "last": 6519,
+          "offset": [
+            0,
+            849
+          ],
+          "sha256": "8354dd6b7257b205bb3372c9f22132fd24a7859ae3da2c080ac03fca1a6123ad",
+          "tokens": 212
+        }
+      ]
+    },
+    {
+      "file": "references/reference-klingberg-overflowing-brain.md",
+      "reference_lines": [
+        81,
+        110,
+        112
+      ],
+      "checked": "Duration difference and the number of repeat scans.",
+      "changed_lines": [],
+      "prior_sha256": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
+      "reviewed_sha256": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "145c29b561ac4bd190f4331f2ac24b542cea1063b1571c6cb2ecee4963999ab4",
+      "windows": [
+        {
+          "key": "overflow",
+          "first": 677,
+          "last": 677,
+          "offset": [
+            1838,
+            2442
+          ],
+          "sha256": "57a431c89347f63dd5acca0b2a25e88cda3031e6a746e89cf79a886bd2b9e349",
+          "tokens": 151
+        },
+        {
+          "key": "overflow",
+          "first": 701,
+          "last": 701,
+          "offset": [
+            870,
+            1188
+          ],
+          "sha256": "10da98412957bf8f0ba882228839cbb68a2ef32536087f422cc581cd7f07db13",
+          "tokens": 79
+        }
+      ]
+    },
+    {
+      "file": "references/reference-lim-open-neuroscience.md",
+      "reference_lines": [
+        156,
+        158
+      ],
+      "checked": "Across-day retention and the distinction between left-hand matching and naming.",
+      "changed_lines": [],
+      "prior_sha256": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
+      "reviewed_sha256": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "2450497ccb593ed82c982aacd41c670c7343d41dcedb565b5bbc995b17198cdd",
+      "windows": [
+        {
+          "key": "lim",
+          "first": 16696,
+          "last": 16711,
+          "offset": [
+            17,
+            636
+          ],
+          "sha256": "4fbb5b52fc82aeaa6e5ae947e62b57bf1de6d7204136a51e52972959fc429e9c",
+          "tokens": 154
+        },
+        {
+          "key": "lim",
+          "first": 18596,
+          "last": 18612,
+          "offset": [
+            0,
+            702
+          ],
+          "sha256": "cb680c719d26dd1f45f6e09e62265f083c81be8239ccf5e7f494e8a32a36ccdd",
+          "tokens": 175
+        }
+      ]
+    },
+    {
+      "file": "references/reference-luck-erp-technique.md",
+      "reference_lines": [
+        52,
+        54,
+        109
+      ],
+      "checked": "Visual noise control for the null comparison and filter cutoffs.",
+      "changed_lines": [],
+      "prior_sha256": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
+      "reviewed_sha256": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "ed62353729dcb03547b9f064adc8161ef9cab86cee33b561e49da60c96ae28b8",
+      "windows": [
+        {
+          "key": "luck",
+          "first": 4207,
+          "last": 4221,
+          "offset": [
+            0,
+            458
+          ],
+          "sha256": "ab019244fc02dc8ad3877cfb4c57a0f1bdd014ed846c6daacfe7744f83013f34",
+          "tokens": 114
+        },
+        {
+          "key": "luck",
+          "first": 7572,
+          "last": 7582,
+          "offset": [
+            139,
+            692
+          ],
+          "sha256": "b725e6c5dcb966239d30efd071e744e0f9a9ce8edd35f830d8b7e8b0f8a7219e",
+          "tokens": 138
+        }
+      ]
+    },
+    {
+      "file": "references/reference-oreilly-comp-cog-neuro.md",
+      "reference_lines": [
+        133,
+        134
+      ],
+      "checked": "The difference between a cue response and training its own pathway.",
+      "changed_lines": [],
+      "prior_sha256": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
+      "reviewed_sha256": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "b67893ba2cdfc439cf3d4222bf1e3a1ed5bc93e2f2d803a66b7256b60ebb3f69",
+      "windows": [
+        {
+          "key": "oreilly7",
+          "first": 143,
+          "last": 145,
+          "offset": [
+            409,
+            1002
+          ],
+          "sha256": "5d78d5246021afd561bbf6c284c85851d5a532b938a183a30a3674bf2352fc99",
+          "tokens": 148
+        },
+        {
+          "key": "oreilly7",
+          "first": 147,
+          "last": 147,
+          "offset": [
+            394,
+            1132
+          ],
+          "sha256": "0c7b92bea4ad33bffaba99303aca43093bbd97677bfcd3044f30f1cc0f5a538c",
+          "tokens": 184
+        }
+      ]
+    },
+    {
+      "file": "references/reference-series-computational-psychiatry.md",
+      "reference_lines": [
+        102,
+        104
+      ],
+      "checked": "Separate reward sensitivity and learning rate within the fitted model.",
+      "changed_lines": [],
+      "prior_sha256": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
+      "reviewed_sha256": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "4135d44d9162e6b9c6b9eaf2c1331b078d2ad3b17477821fd2743546be83b46c",
+      "windows": [
+        {
+          "key": "series",
+          "first": 2331,
+          "last": 2331,
+          "offset": [
+            0,
+            322
+          ],
+          "sha256": "162c10db367a15157b22130db48419e50383d5dde57179525ce2476bc95cd500",
+          "tokens": 80
+        },
+        {
+          "key": "series",
+          "first": 2403,
+          "last": 2403,
+          "offset": [
+            605,
+            975
+          ],
+          "sha256": "e923b48c4695bedea872a0f502081364e9e374d173412728cfa7d55c98e4ed99",
+          "tokens": 92
+        }
+      ]
+    },
+    {
+      "file": "references/reference-sterling-health-allostasis.md",
+      "reference_lines": [
+        131
+      ],
+      "checked": "Sustained high use while preserving range in Figure 6.7.",
+      "changed_lines": [],
+      "prior_sha256": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
+      "reviewed_sha256": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "057fcb2bce03d59c31d40316def82fb41dccdda8a6bf778df377d6858ca034a0",
+      "windows": [
+        {
+          "key": "health",
+          "first": 3921,
+          "last": 3925,
+          "offset": [
+            0,
+            586
+          ],
+          "sha256": "791bb88eba447bdfc33c2338a333f270416a97d71f8a84b62ddad0684e3c280c",
+          "tokens": 146
+        }
+      ]
+    },
+    {
+      "file": "references/reference-sterling-laughlin-neural-design.md",
+      "reference_lines": [
+        122,
+        124
+      ],
+      "checked": "Joint signal from six terminals, comparison to a hypothetical independent code and the cost of separation.",
+      "changed_lines": [
+        122,
+        124
+      ],
+      "prior_sha256": "275e14e526714940a74fbe32ae811b07a14b99f915ef7d3a986577a351f2db08",
+      "reviewed_sha256": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "748c7cbfa0481d91012d5c5e337e05152a654fb18e852ed696eb68e105b22b31",
+      "windows": [
+        {
+          "key": "design",
+          "first": 5560,
+          "last": 5560,
+          "offset": [
+            199,
+            663
+          ],
+          "sha256": "5fd277f750b994c51aa8020ce33c54cb79fc0e4fc46ba07b4052a5ad7ee3c405",
+          "tokens": 116
+        },
+        {
+          "key": "design",
+          "first": 5653,
+          "last": 5653,
+          "offset": [
+            194,
+            582
+          ],
+          "sha256": "9198ad91be8e36b2edd08fec7fe899c6ed5ea16338c488928d9e12d0f5bb115c",
+          "tokens": 97
+        },
+        {
+          "key": "design",
+          "first": 5706,
+          "last": 5716,
+          "offset": [
+            0,
+            1227
+          ],
+          "sha256": "c7033c6d1fac821a8eae6d731fce29388cd1141b160c6349b861b5fc78e62ec3",
+          "tokens": 306
+        }
+      ]
+    },
+    {
+      "file": "references/reference-stocco-explanatory-models.md",
+      "reference_lines": [
+        46,
+        47,
+        48,
+        49,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "checked": "Random behavior and the learning target. A softmax tie is a consequence of Eq. 8. The explicit tie convention for the other policy is editorial.",
+      "changed_lines": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "prior_sha256": "502118b811fab18a409f829e3cc8c14076df309cbe7f373612d7b72d9b8e2974",
+      "reviewed_sha256": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818",
+      "source_ledger": "reading-ledger.json",
+      "document_sha256": "d8b2e0e0798f7afc0fbc9764bc04d359a7905b498731a491240236c371d5a648",
+      "windows": [
+        {
+          "key": "stocco",
+          "first": 386,
+          "last": 386,
+          "offset": [
+            0,
+            436
+          ],
+          "sha256": "ab5851252bb3ab6d012ec15153a2f49ad51fcfa6d9b33c0edd65f90a10967987",
+          "tokens": 109
+        },
+        {
+          "key": "stocco",
+          "first": 386,
+          "last": 386,
+          "offset": [
+            958,
+            1436
+          ],
+          "sha256": "43830d76b29ff77492888f5caa6c2ba4c2a2bf1f38daaa83a823d8882299925c",
+          "tokens": 119
+        },
+        {
+          "key": "stocco",
+          "first": 388,
+          "last": 393,
+          "offset": [
+            0,
+            590
+          ],
+          "sha256": "40074e04a905cf9524bf8dcdf3af7830a451ede0bb5a4de1327fa80a026bc9e4",
+          "tokens": 147
+        },
+        {
+          "key": "stocco",
+          "first": 417,
+          "last": 417,
+          "offset": [
+            24,
+            324
+          ],
+          "sha256": "2d3f588f3bf76c57c7e5b0bb36c08653a5ffa42ef6304bfe5966528cfe343bec",
+          "tokens": 75
+        },
+        {
+          "key": "stocco",
+          "first": 440,
+          "last": 442,
+          "offset": [
+            626,
+            1428
+          ],
+          "sha256": "071225f07488c55a2e61df2cc42221c0f2840f93b1a40710ed3981811feb1485",
+          "tokens": 200
+        },
+        {
+          "key": "stocco",
+          "first": 446,
+          "last": 446,
+          "offset": [
+            1585,
+            2042
+          ],
+          "sha256": "5e2ec27db91fa4d40b4dc92955b76177b7aa384555f3ca5172f1a13319bf64c0",
+          "tokens": 114
+        }
+      ]
+    }
+  ]
+}

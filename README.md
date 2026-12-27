@@ -250,7 +250,7 @@ The library contains **23 source references**, grouped below by topic. Each sour
 
 ### Second source review (2026-12-27)
 
-A visual search experiment shows a larger negative voltage on the side opposite the target. Did the target receive more attention? A distractor on the other side can enlarge that same difference. Moving one object onto the midline helps isolate which object changed the signal. The [ERP handbook reference](references/reference-kappenman-luck-erp-components.md) now works through the geometry of that comparison.
+A visual search experiment shows a larger negative voltage on the side opposite the target. Did the target receive more attention? A distractor on the other side can enlarge that same difference. Moving one object onto the midline helps, but a bright shape off to the side can produce its own early sensory response. The [ERP handbook reference](references/reference-kappenman-luck-erp-components.md) follows a line matched to the background in luminance as it changes from target to distractor.
 
 The [second review of all 23 works](fidelity-ledger/depth-review-2026-12-27.md) identifies what was missing, which chapters matter and where the evidence ends. The [updated allocation comparison](fidelity-ledger/depth-allocation-2026-12-27.md) reports the sizes of the revised references and the optional guide. The [latest local checks](fidelity-ledger/depth-2026-12-27/validation.md) cover numerical examples, links and the status of earlier evaluations. No new behavioral comparison was run.
 

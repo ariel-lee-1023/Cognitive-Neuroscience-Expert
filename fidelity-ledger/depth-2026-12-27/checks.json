@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "starting_commit": "bbd2a100a9f7d8872247b176d7e44014e6b18109",
-  "scope": "Second content review. Structural, numerical and historical freshness checks only.",
+  "scope": "Second content review with a follow-up check of selected inferences. Runtime digests and native reference checks describe the revised files. Historical assessment freshness counts carry forward the earlier comparison without a new assessment run.",
   "environment": {
     "python": "3.12.7",
     "numpy": "1.26.4",
@@ -70,24 +70,32 @@
     "references/reference-dehaene-number-sense.md": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
     "references/reference-dehaene-reading-brain.md": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
     "references/reference-fornito-brain-network-analysis.md": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
-    "references/reference-forstmann-model-based-cogneuro.md": "9cea0515823ed1a7114850d63c2391d90bbecde34b1f2f98e39c5a04345aafd8",
+    "references/reference-forstmann-model-based-cogneuro.md": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46",
     "references/reference-hernan-robins-causal-inference.md": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
-    "references/reference-jahn-brain-book.md": "a72ae907c8a90a560d7193f2ffc024d2eaa00570876a17de20f7ce791a82e1db",
-    "references/reference-kappenman-luck-erp-components.md": "f581a6c650fda9bddd1b1fb49e87a56a4f6110c8315db774aefb560d8a67c12f",
+    "references/reference-jahn-brain-book.md": "9ff0bf468b6f02a85231150d656f4c7a7513ebd7885deaa6a7a73069f671d477",
+    "references/reference-kappenman-luck-erp-components.md": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
     "references/reference-klingberg-overflowing-brain.md": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
     "references/reference-lim-open-neuroscience.md": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
     "references/reference-luck-erp-technique.md": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
     "references/reference-oreilly-comp-cog-neuro.md": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
     "references/reference-series-computational-psychiatry.md": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
     "references/reference-sterling-health-allostasis.md": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
-    "references/reference-sterling-laughlin-neural-design.md": "275e14e526714940a74fbe32ae811b07a14b99f915ef7d3a986577a351f2db08",
-    "references/reference-stocco-explanatory-models.md": "502118b811fab18a409f829e3cc8c14076df309cbe7f373612d7b72d9b8e2974"
+    "references/reference-sterling-laughlin-neural-design.md": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348",
+    "references/reference-stocco-explanatory-models.md": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
   },
   "editorial_check": {
     "file": "wording-review.json",
-    "sha256": "71c20d78db7083f7447d2affe163fd34457514455a8065830114c4475d8ed83c",
-    "changed_references": 16,
-    "lines_changed": 70,
+    "sha256": "5675feda65ad9d74047a91424d08d8e2e2e74db663035187cab5bd79418e2720",
+    "changed_references": 17,
+    "lines_changed": 79,
     "supplemental_windows": 58
+  },
+  "source_cross_check": {
+    "file": "source-cross-check.json",
+    "sha256": "e2f89917e3915c7fd9ccf170bc8e0622ab6765f06234e1a93c2ab144e0478142",
+    "references_examined": 22,
+    "changed_references": 5,
+    "lines_changed": 10,
+    "supplemental_windows": 52
   }
 }

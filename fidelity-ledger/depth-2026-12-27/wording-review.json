@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "scope": "Editorial cross-checks of framing and attribution after the second source review. These windows include repeat readings of the same normalized documents. They are outside the source allocation calculation and are not a measure of additional coverage. Keys resolve in reading-ledger.json. Line ranges refer to individual documents and are inclusive. Character offsets are zero-based, end-exclusive within the normalized range.",
+  "scope": "Editorial checks of framing and attribution. The line comparisons run from the start of wording review through the subsequent source cross-check, whose own changes and evidence are in source-cross-check.json. The 58 windows below belong to the first editorial pass. They include repeat readings and are outside the source allocation calculation. Keys resolve in reading-ledger.json. Line ranges refer to individual documents and are inclusive. Character offsets are zero-based and end-exclusive within the normalized range.",
   "screen": "Selected author, chapter and book lead-ins followed by reporting verbs. Manual inspection also included nearby overstatement, unsupported lists and ambiguous attribution. This targeted search does not certify all prose.",
   "initial_reporting_phrases": 18,
   "revised_reporting_phrases": 1,
@@ -11,7 +11,7 @@
     "reason": "Exact audited statement of the Stroop and A-not-B implementations. The mechanisms are scoped to particular models."
   },
   "references_examined": 24,
-  "references_changed": 16,
+  "references_changed": 17,
   "changes": [
     {
       "file": "references/reference-beilock-body-knows-mind.md",
@@ -88,10 +88,11 @@
       "file": "references/reference-forstmann-model-based-cogneuro.md",
       "lines": [
         95,
-        130
+        130,
+        148
       ],
       "prior_sha256": "9c69e2527c55a47706ee00440b5801a2615fb775ef651edeea4167f1056fd7f8",
-      "reviewed_sha256": "9cea0515823ed1a7114850d63c2391d90bbecde34b1f2f98e39c5a04345aafd8"
+      "reviewed_sha256": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46"
     },
     {
       "file": "references/reference-hernan-robins-causal-inference.md",
@@ -103,9 +104,19 @@
       "reviewed_sha256": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb"
     },
     {
+      "file": "references/reference-jahn-brain-book.md",
+      "lines": [
+        78,
+        85
+      ],
+      "prior_sha256": "a72ae907c8a90a560d7193f2ffc024d2eaa00570876a17de20f7ce791a82e1db",
+      "reviewed_sha256": "9ff0bf468b6f02a85231150d656f4c7a7513ebd7885deaa6a7a73069f671d477"
+    },
+    {
       "file": "references/reference-kappenman-luck-erp-components.md",
       "lines": [
         82,
+        83,
         86,
         93,
         95,
@@ -117,7 +128,7 @@
         133
       ],
       "prior_sha256": "df68775e9165e6e4cdfefb8d321be446f127de1206072c8bc96c1f3fb0c65ce2",
-      "reviewed_sha256": "f581a6c650fda9bddd1b1fb49e87a56a4f6110c8315db774aefb560d8a67c12f"
+      "reviewed_sha256": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7"
     },
     {
       "file": "references/reference-klingberg-overflowing-brain.md",
@@ -177,6 +188,7 @@
         105,
         120,
         122,
+        124,
         132,
         163,
         177,
@@ -184,16 +196,20 @@
         195
       ],
       "prior_sha256": "df0993272d31b6901f7a5cccaff75355616cfda92f2cbadf3fbf5de3f56c95a2",
-      "reviewed_sha256": "275e14e526714940a74fbe32ae811b07a14b99f915ef7d3a986577a351f2db08"
+      "reviewed_sha256": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348"
     },
     {
       "file": "references/reference-stocco-explanatory-models.md",
       "lines": [
+        46,
+        47,
+        48,
+        49,
         108,
         110
       ],
       "prior_sha256": "7f1299d0a9641ba318e79f341ba453e41e4eeb7cfebb089d342e4a2a17c94bef",
-      "reviewed_sha256": "502118b811fab18a409f829e3cc8c14076df309cbe7f373612d7b72d9b8e2974"
+      "reviewed_sha256": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
     }
   ],
   "followup_windows": [
