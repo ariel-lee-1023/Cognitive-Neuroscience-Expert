@@ -35,6 +35,8 @@ The definitions emphasize complementary aspects of learning, rather than seven m
 6. **Learning is restricting search space.** Structural assumptions and reuse of computations reduce the possibilities that must be learned. Invariance or shared parameters can help if the assumptions fit the task; excessive or wrong constraints can obstruct learning.
 7. **Learning is projecting a priori hypotheses.** Prior structure and expectations make induction possible. A Bayesian description combines a prior with evidence, but it does not identify a unique neural algorithm or show that a child explicitly calculates probabilities.
 
+A single image can make the second and sixth definitions look contradictory. How can a learner represent a great many combinations and still learn from few examples? In “Learning Is Restricting Search Space,” a face detector can reuse the same operation across image locations. A face in one corner supplies information relevant elsewhere. The constraint is on how many distinct detectors must be learned, not on how many arrangements can occur. Sharing the operation already commits the learner to a hypothesis about what a change of location preserves.
+
 **Formal bridge, editorial notation:** a simple delta rule has V_(t+1)=V_t+α(r_t−V_t), where V is an expectation, r an observed outcome, and α an update rate. In a compound-cue Rescorla–Wagner model, the discrepancy depends on the sum of predictions by the present cues, not merely one cue's value. These are specified models of learning, not universal equations for every synaptic change or every classroom error. Use the formal references for assumptions, competing algorithms, and recovery.
 
 ### Chapter 2 — Why our brain learns better than current machines
@@ -46,12 +48,16 @@ Abstraction, compositional representations, efficient learning from limited exam
 
 **Negative evidence:** an event that should have occurred under a hypothesis but did not occur can be informative. The inference depends on what the learner could reasonably expect and observe. An absent signal is not evidence of absence if the detection procedure was weak.
 
+In the Sherlock Holmes example (“Learning Is Reasoning as a Scientist”), silence matters because the dog would probably bark at a stranger. If the two possible visitors were equally familiar, the same silence would tell us little. A proposed cortical mechanism sends predictions from higher areas to sensory regions, constraining what those regions expect to encounter. The inference from silence depends on the competing predictions. Whether the cortex implements that comparison through descending signals is a separate empirical question.
+
 **Historical boundary:** claims about what “current machines” lack refer to the 2018–2020 setting. Do not infer a present-day ranking, impossibility theorem, or absence of a capability from the title. Comparing to a named current model requires current primary evidence and a specified task/budget. Human prior development and a machine's pretraining both count when defining the comparison.
 
 ### Chapter 3 — Babies' invisible knowledge
 **Locator:** “Babies' Invisible Knowledge,” examples involving objects, number, probability, people, and language.
 
 Infants can bring structured expectations to learning before being able to explain them or act fluently. An unrestricted blank-slate account cannot explain these structured expectations within this argument. Discrimination, anticipatory looking, habituation, and surprise paradigms reveal different aspects of that competence; they do not show an explicit adult theory in the infant's head.
+
+**Which object could actually get out?** In “The Intuition of Probabilities,” a box contains more red balls than green ones. Longer looking at the rarer exit can at first be attributed to color or frequency. Changing the position of the balls, the available time or a partition changes which balls can reach the exit. Sensitivity to these changes suggests an expectation about possible events given the physical arrangement. Looking time still provides no direct readout of a verbal probability or a particular calculation.
 
 **Prior knowledge versus prenatal and postnatal experience:** early emergence can constrain how much learning an account requires, but an early response is not by itself a direct genetic assay. Distinguish inherited biases, self-organization, sensory history, and test-specific learning. Likewise, an ability being learnable does not show that the starting architecture is unconstrained.
 
@@ -64,6 +70,8 @@ Brain development is organized construction influenced by genetic programs, loca
 
 **Self-organization:** local interaction rules can produce organized patterns without a detailed blueprint for every element. This is a mechanistic idea to specify, not a replacement for identifying the relevant developmental processes. **Variation** in anatomy and developmental trajectory need not map one-to-one onto a learner's observable performance.
 
+Ch 4’s “Language Highways” distinguishes the existence of organized connections linking posterior language areas with frontal regions from what a listener eventually knows about a particular language. Ch 5 adds an important complication to interpreting change with age. Early production of connections can be followed by selective stabilization and elimination. A lower count at a later age is quite compatible with increasing specialization. Counting connections alone cannot measure how much has been learned.
+
 **Boundary for disability claims:** early candidate-gene/neural-migration accounts in the book do not justify deterministic diagnosis. Brain-based variation and trainability can coexist. For current reading-disability genetics, use the explicitly later evidence and limits in [Reading in the Brain](reference-dehaene-reading-brain.md); do not repeat historical family-risk figures as an individual prediction.
 
 ### Chapter 5 — Nurture's share: plasticity has conditions
@@ -71,7 +79,7 @@ Brain development is organized construction influenced by genetic programs, loca
 
 **Synaptic plasticity** includes changes in connection efficacy and structure; learning-related changes can also involve dendrites, axons, and myelination. A task improvement alone does not identify which biological change occurred. **Hebbian learning** links activity relationships to changed connections in a family of rules; it is not equivalent to the entire error-feedback account.
 
-**Sensitive periods** are intervals of heightened plasticity that differ by system and kind of experience. The book contrasts strong early malleability with continued, more constrained learning later. Do not turn its developmental sketches into a universal age cutoff after which learning is impossible. Critical/sensitive periods for a specific function need evidence for that function and exposure history.
+**Sensitive periods.** The same amount of exposure can have different consequences at different ages. Heightened early plasticity in one system can coexist with more constrained learning later. A claim about a closing window needs evidence for the function in question, the learner’s exposure history and the kind of learning still being tested.
 
 **Enrichment and deprivation:** effects depend on what input or practice was absent, the developmental stage, and the task. An animal deprivation experiment does not establish the dosage or efficacy of a human educational intervention. A broad “more stimulation is better” rule ignores attention, stress, sleep, and the content of the activity.
 
@@ -81,6 +89,8 @@ Brain development is organized construction influenced by genetic programs, loca
 **Neuronal niche:** a cultural invention is learned through circuits whose prior operations and connections can support the new demand. Learning changes the system while retaining constraints from its history. The account predicts neither arbitrary rewiring nor fixed inability to acquire a new practice.
 
 Reading and exact mathematics connect acquired symbols with preexisting visual, linguistic, spatial, and quantity processes. Shared regional recruitment does not imply that their representations and algorithms are identical. For a learning difficulty, identify the specific mapping that must change rather than prescribing generic “brain training.”
+
+The recycling proposal predicts changes to neighboring visual functions too. In “Reading Recycles the Circuits of Vision and Spoken Language,” repeated observations of the same children bracket the start of reading instruction. Responses to objects, houses and faces were distinguishable before a selective response to print appeared in left occipitotemporal cortex. Face responses changed more gradually, with increasing responses on the right. This sequence bears on reorganization. A loss of the ability to recognize faces would require a behavioral comparison of its own.
 
 **Causal boundary:** differences between schooled and unschooled groups can motivate hypotheses about education, but schooling co-varies with many experiences. Claims that literacy caused a particular change need longitudinal/intervention evidence or a defensible causal design, not an appealing recycling explanation alone.
 
@@ -93,6 +103,8 @@ Attention includes distinct functions: **alerting** (readiness/when to attend), 
 
 **Central bottlenecks:** unfamiliar controlled operations compete more than well-practiced routines. Task switching can feel fluent while imposing waiting time or omissions. Reduce concurrent demands during acquisition, while avoiding a universal claim that no two processes can run together. Automatization can change interference, but it must be demonstrated in the relevant tasks.
 
+**A misleading cue can win despite intact arithmetic (Ch 7, “Learning to Attend”).** Mary owns 26 marbles, four more than Gregory. The word *more* invites addition. To recover Gregory’s number the learner must represent who has the larger set, then subtract four to obtain 22. A wrong answer of 30 raises a question about how the operation was selected. It does not yet demonstrate difficulty computing a difference.
+
 ### Chapter 8 — Active engagement: generate a model, not just a movement
 **Locator:** “Active Engagement,” Held–Hein carousel experiment, critique of pure discovery, curiosity, metacognitive monitoring.
 
@@ -102,12 +114,16 @@ Attention includes distinct functions: **alerting** (readiness/when to attend), 
 
 **Curiosity / expected learning progress:** learners seek information they expect to make sense of. Material can be uninteresting because it is already mastered or because it seems impenetrable. Break an excessive challenge into a tractable question; let a knowledgeable learner progress. This is a mechanism-oriented hypothesis for adapting difficulty, not a calibrated formula prescribing a universal success rate.
 
+**Guidance also conveys how much remains to discover.** In Schulz’s toy example (“Three Ways School Can Kill Curiosity”), children explore a device with several concealed functions. A teacher’s demonstration of the music box sharply reduces subsequent exploration. A cooperative observer can reasonably infer that an informed teacher would have shown the interesting parts. Successful transmission of one function and decreased search for others can therefore occur together. The educational synthesis preserves a role for explicit instruction while making room for a problem whose solution is still open.
+
 **Metacognition:** confidence in knowing something can diverge from the ability to retrieve or explain it. Require an attempt before showing the solution and compare confidence with actual performance. Familiarity from repeated exposure is weak evidence of transferable mastery.
 
 ### Chapter 9 — Error feedback: make the discrepancy informative
 **Locator:** “Error Feedback,” Rescorla–Wagner/classical conditioning, grades, retrieval practice, and distributed practice.
 
 **Prediction error** concerns a gap between expectation and observed outcome, not just an overt mistake. In the Rescorla–Wagner account, a fully predicted outcome produces little update; this explains why merely repeating paired events is not always sufficient. A learner who gets a problem correct by guessing can still need corrective explanation, while an informative failed attempt can improve subsequent performance.
+
+**Forward blocking (Ch 9, “Surprise”).** Once a light reliably predicts food, a bell is added and the same food follows both cues. Counting bell–food pairings predicts ample occasion to learn. In the weighted-sum account, the light alone already accounts for the outcome. The joint prediction leaves little error with which to change the bell’s weight. Testing the compound would conceal the difference because the light still works. The decisive question is how much control the new cue acquires on its own.
 
 **Feedback content:** identify the relevant discrepancy and how to correct it. A grade collapses many possible errors into one number and may arrive too late to reconnect with the original reasoning. An answer explanation, a contrastive example, and a new attempt can reveal whether the learner revised the right representation. Non-punitive feedback aims to sustain willingness to attempt and update; humiliation is not an instructional mechanism.
 
@@ -123,6 +139,8 @@ In the word-list comparison in Chapter 9, all groups had eight short periods. So
 **Automatization** can make a formerly slow, controlled operation efficient enough to support a larger task. In reading, improved access to word forms reduces the burden of serial decoding. Practice effects are task- and item-dependent; a flatter word-length function in a studied range is not a universal absence of length effects.
 
 **Sleep and reactivation.** Participants first learned the locations of 50 pictures, each paired with a sound. Replaying half of the sounds in deep sleep was followed by better memory the next morning for the corresponding locations. The cue can bias which existing associations are retained. There is no test here of acquiring an unfamiliar language during sleep. A complementary-learning-systems interpretation distinguishes rapid episodic encoding from slower integration.
+
+“Discoveries During Sleep” asks a different question. Participants practice a laborious calculation that admits an undisclosed shortcut. The reported sleep comparison concerns how many discover the shortcut later, including comparisons across testing times. Merely accelerating every practiced step would improve time without explaining a switch to the shorter solution. Dehaene takes the switch as a clue to reorganization. It neither identifies the content of a dream nor establishes that every difficult problem benefits from delay.
 
 **Test alternative explanations:** time of day, elapsed time, interference, initial learning, and sleep opportunity must be considered in interpreting a sleep/wake comparison. An observed retention benefit does not uniquely identify replay or hippocampal transfer. Discovering a hidden rule after sleep in one task is evidence about that paradigm, not a guarantee of overnight creativity or improvement for every kind of memory.
 

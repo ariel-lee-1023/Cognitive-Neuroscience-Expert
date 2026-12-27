@@ -38,7 +38,11 @@ The implication is conditional: vulnerability depends on the strategy used and i
 
 **Practice and automaticity:** reliable experience can reduce dependence on conscious control of individual components. Practice should include the kinds of information and contingencies the real task presents, while retaining feedback and opportunities to correct errors. Repetition alone does not establish flexible expertise. Pressure rehearsal is a proposal to test once the basic operation is sufficiently learned; escalating pressure indiscriminately may obscure learning needs.
 
-**Less can be more:** strong top-down control can sometimes keep a familiar but unhelpful representation active. This is a reason to examine fixation and task demands, not a prescription to impair executive function. Deliberate reasoning still matters for unfamiliar problems, error correction, and selecting a safe course of action.
+**Who gets more practice?** In the youth-sport example (Ch 2, “Birth Date and Birthplace Matter”), a July 31 cutoff makes an August 1 child among the oldest on the younger team. A difference of a day on the calendar can put otherwise similar children at opposite ends of their competitive age groups. An early advantage can affect who is selected and how much training follows. Later performance therefore reflects a history of opportunity as well as the capacities on which selection began.
+
+**A correct solution can conceal fixation (Ch 3, Luchins water jars).** The instruction is to use the simplest strategy. The first problems require subtracting one jar and twice another from a large volume. For example, $96-23-2(3)=67$. With capacities 23, 49 and 3 and a goal of 20, the trained rule still works, $49-23-2(3)=20$. Yet $23-3=20$ also works. Scoring only the final quantity erases the contrast.
+
+Higher working-memory scores in this sample went with a lower likelihood of discovering the simpler route. Maintaining a successful rule and filtering alternatives had previously been useful. Once the structure changed, the very same selectivity could hide the shortcut. This is a different vulnerability from losing track of the original multi-step rule under pressure.
 
 **Curse of expertise:** fluent performance may conceal intermediate steps from the performer. Reconstruct instruction from observed novice errors and task analysis rather than assuming that an expert's introspection fully describes the skill. The book's working-memory/video-game enhancement discussion is historical; apply the later transfer checks in Klingberg's reference before recommending generic training.
 
@@ -49,12 +53,18 @@ The implication is conditional: vulnerability depends on the strategy used and i
 
 **Stereotype threat** names the possibility that an evaluative situation makes a negative group stereotype relevant to performance. Treat this as a context-dependent hypothesis; group membership alone neither establishes threat nor explains a person's score. Book-era group contrasts and intervention examples are not universal effects or biological rankings. A fair comparison specifies what was changed in the instructions, cues, or evaluation conditions and what behavior was measured.
 
+**Hold the test constant (Ch 4, “The Threat of Stereotypes”).** The difficult mathematics questions were described either as having produced a sex difference before or as equally likely to be solved well by men and women. Among the high-achieving students, the group gap appeared with the first description and disappeared with the second. A separate, less mathematically invested sample did not show the same cost. The proposed threat depends in part on what success in that domain means to the person. The samples also differed in prior attainment, so the second comparison cannot isolate the contribution of identification alone.
+
 **Stress spillover:** evaluation-related processing can extend beyond the immediate event. Check fatigue, prior demands, and recovery when comparing rehearsal to performance; do not interpret every later lapse as a direct neural consequence of an earlier worry.
+
+**Where is an intermediate result kept?** Rewriting a calculation on paper (Ch 5) changes what must survive in verbal working memory during the task. It can preserve a result even while worry persists. A gain with the written trace need not indicate less anxiety, and it need not persist when the trace is taken away.
 
 ### Chapter 6 — The choking cure has intervention-specific conditions
 **Locators:** “Writing Can Do Wonders,” “The Calm, Cool, and Collected Brain,” “Thinking Differently,” “Seeing Is Believing.”
 
 **Expressive writing:** the reported procedure involves writing privately about thoughts and feelings concerning an upcoming test for about ten minutes before performance. The proposed mechanism is reduced intrusive worry, leaving resources for the task. This differs from writing intermediate answers during the task, and from values affirmation addressing a threat to self-worth. Improvement after writing does not by itself show that working memory mediated the change.
+
+In the original laboratory comparison, practice scores were similar before stakes were announced. Money, a partner’s outcome and anticipated evaluation of a recording were then put in play. One group wrote privately about the impending test. The other waited for the same interval. The roughly 15% difference reported for that comparison concerns writing versus waiting under those conditions. It leaves open how much an equally engaging alternative activity would have helped. The separate exam evidence below is important to the claim’s scope.
 
 **Later evidence check:** Myers, Davis & Chan (2021) alternated intervention and control tasks across four authentic college exams; expressive writing did not reduce anxiety or improve performance in that setting. Thus a low-cost trial may be reasonable when worry is salient, but guaranteed score gains and the book's categorical cure language are unwarranted. [Primary study](https://doi.org/10.1186/s41235-021-00309-x).
 
@@ -78,8 +88,14 @@ Performance-related yips differ from possible focal dystonia. Preserve that alte
 
 Verbalizing mechanics can disrupt some expert performances; it does not follow that experts cannot teach. Demonstration, decomposed practice, and feedback can support learning, with detailed analysis separated from the next fluent execution. The provocative chapter heading is not a universal rule about coaching competence.
 
+**The timing of the explanation matters.** In Anderson and Flegal’s putting comparison, players first putted, then described their earlier strokes or completed an unrelated activity, then putted again. The skilled players who had described their strokes needed about twice as many attempts as their skilled controls. Beginners showed no comparable cost. The interference appeared on the return to performance, even though nobody had required continuous verbal commentary during the stroke. This finding concerns the performer’s next attempt. It does not measure how much a pupil learns from the explanation.
+
 ### Chapter 9 — Mixed tasks in the business world
 **Locator:** “Think About What to Say, Not What to Avoid Saying,” “Speaking in Front of Others,” “Anticipation.”
+
+**Why an instruction to avoid a word can make it more available.** In Wegner’s account (Ch 9), one process looks for an alternative topic and another checks for the forbidden thought. The first takes deliberate effort. With attention occupied, a person may keep detecting the very idea they now have less capacity to replace. Monitoring for a particular error and maintaining a positive target therefore make different demands.
+
+**What makes a speech evaluative?** The Trier example combines preparing a talk, having its content and delivery judged, and an unexpected arithmetic task. The panel’s judgment matters to the reported stress response. That response is distinct from the accuracy of an answer or the clarity of the talk. The example cannot by itself establish which part of a presentation would deteriorate.
 
 A presentation combines practiced delivery with controlled retrieval, listening, and novel question answering. Use an outline or visible agenda to preserve goals, rehearse transitions, and allow time to structure unfamiliar answers. A practiced cue may support delivery while explicit reasoning supports the answer. Avoidance instructions such as “don't say the wrong thing” can add monitoring demands without supplying a useful action.
 

@@ -21,12 +21,18 @@ Working memory is a **mental workbench** for retaining goals and information nee
 
 **Capacity depends on measurement:** “the magical number seven” is a historical framing, not a universal interface limit. Chunking, learned representations, stimulus complexity, task rules, and response precision change performance. A list-span result is not a direct count of the number of workplace obligations a person can hold.
 
+**How long is “short”?** In Ch 3, Klingberg keeps a phone number available for about twenty minutes by repeating it, taking care to avoid competing numbers on the way home, then writes it down. The duration looks impressive until one asks what would happen during a conversation requiring the same verbal resources. Continuous refreshment and later retrieval without refreshment make different demands.
+
 **Practical decomposition:** identify the goal, intermediate state, next operation, irrelevant input, and what must be reconstructed after switching. The total information available on the internet is less diagnostic than how much relevant state must be maintained or selected now.
 
 ### Chapters 4–5 — Neural models and limits of the workbench
 **Locators:** “Models of Working Memory,” recurrent activity; “The Brain and the Magical Number Seven,” “Mechanisms of Capacity Limitation.”
 
 Maintaining information can involve recurrent neural activity and distributed frontal/parietal systems. Recurrent excitation and inhibition provide one candidate mechanism for stable representations. Increasing task load and increasing BOLD responses do not show that blood or oxygen supply is the normal capacity bottleneck, nor does a regional response reveal a fixed number of memory slots.
+
+**What could set the limit?** Ch 5 considers a supply bottleneck. With increasing load, local blood flow can rise by more than the increment in oxygen consumption. Still higher flows occur under other conditions. The mere fact that active tissue costs energy therefore gives little evidence that oxygen delivery sets this particular span.
+
+**How would a developmental explanation earn its place?** In Klingberg’s recurrent model, stronger connections and faster transmission are different proposals for how maturation could help. A correlation with myelination had made speed attractive. The comparison also required the model to reproduce the change in measured activity between children and adults. Stronger connections stabilized maintenance under disturbance and matched that activity pattern better. The result discriminates between these implementations. It leaves the underlying developmental changes open to measurement.
 
 **Later qualification:** Rose and colleagues (2016) used TMS to reactivate decodability of a latent memory representation when it remained potentially relevant later in the trial. This supports alternatives to treating continuous decodable activity as necessary for every retained item. It does not establish absence of all neural activity, uniquely identify synaptic storage, or show that persistent activity never matters. [Primary study](https://doi.org/10.1126/science.aah7011).
 
@@ -36,6 +42,8 @@ Use [O'Reilly](reference-oreilly-comp-cog-neuro.md) or [Dayan & Abbott](referenc
 **Locators:** “Simultaneous Capacity and Mental Bandwidth,” “The Cocktail Party Effect and Other Distractions,” “The Unifying Capacity Hypothesis.”
 
 **Dual task versus distraction:** intentionally following two streams differs from trying to ignore one while doing another. Both can impair performance, but the required explanation differs. Working-memory load can weaken maintenance of a filtering goal, allowing irrelevant input to compete. Do not conflate this with the effects of perceptual load; increasing different kinds of load need not produce identical distraction patterns.
+
+**Did too little enter memory, or did too much get in?** In the filtering comparison in Ch 6, a load-sensitive electrical measure suggests that some low-span participants also carry irrelevant items through the delay. Such a participant could be holding as much in total as a more successful one. A separate experiment cues people before display onset to remember everything or to filter. Preparatory activity in prefrontal regions and basal ganglia predicts subsequent filtering. The timing gives a reason to examine control over entry separately from resistance to loss during the delay.
 
 **Overlap hypothesis.** Two activities may compete for the same processing resources. The **unifying capacity hypothesis** links some limits of working memory, dual-tasking and distractor resistance to overlapping frontal and parietal systems. A competing explanation gives an additional role to the work of coordinating tasks. Shared activation motivates the overlap account without resolving the competition.
 
@@ -64,11 +72,13 @@ The categories can be combined. A tool may reduce memory demand yet introduce se
 
 **Specify the practice.** Occasional use, repeated practice of one solution and adaptive exercises that repeatedly challenge a shared operation make different transfer predictions. Klingberg’s proposal depends on the new task drawing on the trained operation.
 
-**RoboMemo.** The historical program varied digit, letter and spatial sequences and adjusted difficulty over repeated sessions. In the children’s comparison, practice with a computer grid preceded gains on a different apparatus, a tray of blocks tapped in sequence. The book reports persistence on this measure three months later. Changing the apparatus preserves the order-of-locations demand. Persistence and breadth are separate questions.
+**RoboMemo.** The historical program varied digit, letter and spatial sequences and adjusted difficulty over repeated sessions. In the children’s comparison, practice with a computer grid preceded gains on a different apparatus, a tray of blocks tapped in sequence. In this comparison the improvement on the block task persisted at the three-month follow-up. Changing the apparatus preserves the order-of-locations demand. Persistence and breadth are separate questions.
 
 **Control quality matters.** Easier nonadaptive exercises may differ in challenge, reward, time or expectations. In the adult comparison, adding the most recent two digits in a stream tests continued updating in another format. Questionnaire reports of fewer everyday lapses ask a further question and can be sensitive to expectations. Neither a new interface nor a new informant establishes broad transfer.
 
 **Evaluate each endpoint separately.** Compare change against the control group, even if the trained group improved. The discussion of commercial games includes a reported gain that did not survive this comparison. Then distinguish practice gains, transfer to a shared operation, transfer to distinct abilities and persistence at follow-up. A study can show a durable narrow gain and leave everyday benefit unresolved. The historical program descriptions do not establish present product performance.
+
+**What changed in the scan?** In the small training example near the end of Ch 10, eight of eleven participants were scanned at five time points. Changes near the intraparietal sulcus across tasks bear on the proposal that trained operations overlap. A larger signal cannot count newly recruited neurons, identify a unique cellular mechanism, or stand in for an unmeasured gain in school performance.
 
 ### Later evidence — Keep practice gains and generalization separate
 These selected checks constrain the broad transfer claim; they do not exhaust the literature or settle every population and protocol.
@@ -82,18 +92,24 @@ These selected checks constrain the broad transfer claim; they do not exhaust th
 ### Chapters 7, 9, 11–15 — Broader claims with narrower warrant
 **Locators:** “Wallace's Paradox,” “Does ADHD Exist?,” “The Everyday Exercising of Our Mental Muscles,” “Computer Games,” “The Flynn Effect,” “Neurocognitive Enhancement,” “Flow.”
 
-**Development and intelligence:** correlations between span and reasoning motivate a shared-process model; they do not show that increasing one test score will cause an equivalent gain in intelligence. Population changes in IQ scores—the Flynn effect—do not identify a single cause such as media complexity or validate an individual training program. Evolutionary explanations here are historical hypotheses, not measured mechanisms of a modern workflow.
+**Where did the capacity come from?** The discussion of Wallace and Gould in Ch 7 admits that selection for one trait can bring correlated features with it. A capacity useful today might have acquired that use later. Its usefulness supplies no date or original function.
 
-**ADHD:** the book links working-memory difficulties with some attentional symptoms. Situational overload in an office is not thereby ADHD, and a “relative attention deficit” is not a clinical diagnosis. Similar behavior can arise from sleep, anxiety, task design, or other causes. Treatment and medication decisions require current clinical evidence outside this source.
+**Which population score changed?** Ch 13 separates reasoning in unfamiliar problems from accumulated knowledge. In Johnson’s game example, following the main quest can require keeping a hierarchy of goals alive while completing a small errand. This illustrates a demand on the player. One must still establish who experienced that demand, whether performance transferred, and whether the change fits the pattern of rising test scores before invoking it to explain the Flynn effect.
 
-**Everyday activity and games:** distinguish correlations with lifestyle from randomized changes in activity. A game can improve practiced or closely related operations without improving school or work performance. Klingberg himself stresses that different games train different functions; “gaming” is not one intervention.
+**ADHD:** working-memory difficulty can accompany attentional symptoms. Situational overload in an office is not thereby ADHD, and a “relative attention deficit” is not a clinical diagnosis. Similar behavior can arise from sleep, anxiety, task design, or other causes. Treatment and medication decisions require current clinical evidence outside this source.
+
+**Everyday activity and games (Chs 11–12).** In the Einstein Aging Study, repeated observation can relate activities to subsequent outcomes, but people who sustain an activity may already differ from those who stop. The comparison of frequent action players with nonplayers has a similar problem. Green and Bavelier also assigned inexperienced players to an action game or Tetris for ten days. That contrast asks what the action game adds over the other game. A separate study reports better mental assembly of shapes after Tetris practice. The alternative can therefore exercise a relevant skill in its own right.
+
+On a timed visual test, faster perceptual processing could resemble a change in the deployment of attention. Neither reading entails better school performance. Ch 14’s enhancement discussion raises the further issue of what a gain on one outcome might cost elsewhere.
 
 **Infostress and sense of control:** perceived demands depend on their meaning, predictability, and controllability as well as volume. Do not convert this into blaming the person for uncontrolled workloads. Distress does not demonstrate brain damage, and attractive challenge is not evidence of beneficial capacity training.
 
 **Flow:** Csíkszentmihályi's high-skill/high-challenge account organizes experience of absorption. The proposed analogy relates skill to capacity and challenge to information load. This is a heuristic analogy, not a calibrated equation prescribing seven items or a proven optimal training dose. Being absorbed, learning, and performing accurately are separable outcomes.
 
 ## Worked Example
-**Reconstruction of “A Cognitive Gym”:** a participant becomes extremely good at remembering digits by grouping them with familiar running records, yet performs much less well when the material changes to letters. Long-term knowledge changes the effective chunks. The dramatic digit score does not establish a larger domain-general working-memory store.
+**The runner’s digit span (Ch 10, “A Cognitive Gym”).** A familiar mile time, 3 minutes 49.2 seconds, gives the runner a way to recode 3492 as a single meaningful unit. Over twenty months of repeated practice his digit span rises to 79. He can also recall many of the strings later. The score now reflects access to long-term knowledge and learned organization as well as temporary storage.
+
+With brief practice on letters he recalls only six. The abrupt drop matters because the familiar time code no longer applies. It shows how little of the extraordinary score travels immediately to new material. Because the practice durations differ so greatly, it leaves open what a similarly prolonged program of letter-specific practice could produce.
 
 **Editorial workplace extension:** an analyst who uses a visible checklist makes fewer omissions. Test three distinct claims: whether the checklist improves work while available; whether practicing with it produces retained skill after removal; whether improvement reaches unrelated tasks. The first can justify keeping the checklist even if the other two fail. Conversely, if a memory-game score improves but workplace omissions do not, the game has not demonstrated the outcome the employer sought. Count preparation, lookup, and verification time rather than scoring only the aided step.
 

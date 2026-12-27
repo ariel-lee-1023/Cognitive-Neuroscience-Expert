@@ -1,0 +1,194 @@
+{
+  "body": {
+    "unique_lines": 56,
+    "repeated_lines": 2,
+    "input_tokens": 4516,
+    "unresolved": [],
+    "coverage_fraction": 0.020423048869438368,
+    "budget_alert": false
+  },
+  "choke": {
+    "unique_lines": 93,
+    "repeated_lines": 4,
+    "input_tokens": 4938,
+    "unresolved": [],
+    "coverage_fraction": 0.030764141581210717,
+    "budget_alert": false
+  },
+  "brett": {
+    "unique_lines": 506,
+    "repeated_lines": 55,
+    "input_tokens": 8727,
+    "unresolved": [],
+    "coverage_fraction": 0.41783649876135426,
+    "budget_alert": false
+  },
+  "byrne": {
+    "unique_lines": 275,
+    "repeated_lines": 21,
+    "input_tokens": 8430,
+    "unresolved": [],
+    "coverage_fraction": 0.03615566657901657,
+    "budget_alert": false
+  },
+  "craver": {
+    "unique_lines": 208,
+    "repeated_lines": 0,
+    "input_tokens": 4217,
+    "unresolved": [],
+    "coverage_fraction": 0.05387205387205387,
+    "budget_alert": false
+  },
+  "dayan": {
+    "unique_lines": 264,
+    "repeated_lines": 3,
+    "input_tokens": 5759,
+    "unresolved": [],
+    "coverage_fraction": 0.02280383519046385,
+    "budget_alert": false
+  },
+  "conscious": {
+    "unique_lines": 113,
+    "repeated_lines": 7,
+    "input_tokens": 3256,
+    "unresolved": [],
+    "coverage_fraction": 0.03997170145030067,
+    "budget_alert": false
+  },
+  "learn": {
+    "unique_lines": 146,
+    "repeated_lines": 8,
+    "input_tokens": 6128,
+    "unresolved": [],
+    "coverage_fraction": 0.05802861685214626,
+    "budget_alert": false
+  },
+  "number": {
+    "unique_lines": 434,
+    "repeated_lines": 10,
+    "input_tokens": 3556,
+    "unresolved": [],
+    "coverage_fraction": 0.038437693738375696,
+    "budget_alert": false
+  },
+  "reading": {
+    "unique_lines": 115,
+    "repeated_lines": 18,
+    "input_tokens": 4750,
+    "unresolved": [],
+    "coverage_fraction": 0.036266162093976664,
+    "budget_alert": false
+  },
+  "fornito": {
+    "unique_lines": 1006,
+    "repeated_lines": 8,
+    "input_tokens": 8221,
+    "unresolved": [],
+    "coverage_fraction": 0.037952239031199306,
+    "budget_alert": false
+  },
+  "forstmann": {
+    "unique_lines": 1290,
+    "repeated_lines": 0,
+    "input_tokens": 12444,
+    "unresolved": [],
+    "coverage_fraction": 0.05906863867393196,
+    "budget_alert": false
+  },
+  "hernan": {
+    "unique_lines": 418,
+    "repeated_lines": 30,
+    "input_tokens": 9988,
+    "unresolved": [],
+    "coverage_fraction": 0.06426814268142682,
+    "budget_alert": false
+  },
+  "jahn": {
+    "unique_lines": 628,
+    "repeated_lines": 31,
+    "input_tokens": 15008,
+    "unresolved": [],
+    "coverage_fraction": 0.3398268398268398,
+    "budget_alert": false
+  },
+  "kappenman": {
+    "unique_lines": 191,
+    "repeated_lines": 16,
+    "input_tokens": 6291,
+    "unresolved": [],
+    "coverage_fraction": 0.015850622406639005,
+    "budget_alert": false
+  },
+  "overflow": {
+    "unique_lines": 72,
+    "repeated_lines": 5,
+    "input_tokens": 6571,
+    "unresolved": [],
+    "coverage_fraction": 0.058823529411764705,
+    "budget_alert": false
+  },
+  "lim": {
+    "unique_lines": 693,
+    "repeated_lines": 48,
+    "input_tokens": 5493,
+    "unresolved": [],
+    "coverage_fraction": 0.03152292576419214,
+    "budget_alert": false
+  },
+  "luck": {
+    "unique_lines": 871,
+    "repeated_lines": 0,
+    "input_tokens": 5660,
+    "unresolved": [],
+    "coverage_fraction": 0.051869938065745594,
+    "budget_alert": false
+  },
+  "oreilly": {
+    "unique_lines": 280,
+    "repeated_lines": 33,
+    "input_tokens": 7369,
+    "unresolved": [],
+    "coverage_fraction": 0.10397326401782399,
+    "budget_alert": false
+  },
+  "series": {
+    "unique_lines": 686,
+    "repeated_lines": 44,
+    "input_tokens": 8690,
+    "unresolved": [],
+    "coverage_fraction": 0.1477493000215378,
+    "budget_alert": false
+  },
+  "health": {
+    "unique_lines": 123,
+    "repeated_lines": 0,
+    "input_tokens": 2256,
+    "unresolved": [],
+    "coverage_fraction": 0.02185501066098081,
+    "budget_alert": false
+  },
+  "design": {
+    "unique_lines": 241,
+    "repeated_lines": 1,
+    "input_tokens": 4584,
+    "unresolved": [],
+    "coverage_fraction": 0.01853560990616828,
+    "budget_alert": false
+  },
+  "stocco": {
+    "unique_lines": 411,
+    "repeated_lines": 16,
+    "input_tokens": 8020,
+    "unresolved": [],
+    "coverage_fraction": 0.24007009345794392,
+    "budget_alert": false
+  },
+  "math": {
+    "unique_lines": 148,
+    "repeated_lines": 0,
+    "input_tokens": 1954,
+    "unresolved": [],
+    "coverage_fraction": 0.4099722991689751,
+    "budget_alert": false
+  }
+}

@@ -1,12 +1,12 @@
 # Open Neuroscience Initiative, First Edition — Austin Lim, PhD (DePaul University)
-**Format**: pdf | **Pages**: ~377 | **Sections**: 16 chapters | **Depth**: study
+**Format**: pdf | **Pages**: ~377 | **Sections**: 16 chapters | **Depth**: study | **Type**: technical
 
 ## Mental Model (read first)
 Which two events, locations or explanations must the observation distinguish? A method can separate two brief events yet combine activity from several sources. A preparation can isolate a source yet omit the behavior that motivated the question. Start with the contrast and name what the measurement leaves unresolved.
 
 **Use for** choosing a measurement for a research question, judging spatial and temporal resolution, comparing study designs and asking whether a finding travels to another sample or preparation.
 
-**Coverage note.** Chapters 6 and 1 supply the method and design comparisons. Chapters 11–15 contribute selected applications. For mechanisms of learning and memory see [[reference-byrne-neuroscience-online]] and [[reference-oreilly-comp-cog-neuro]]. The anatomy and sensory surveys in Chapters 2–5 and 7–10 are compressed. Chapter 16’s clinical survey lies outside this module’s scope.
+**Coverage.** The questions about design in Ch 1 and measurement in Ch 6 recur in the cases throughout this first edition. Chs 2–5 and 7–10 supply examples of what each readout preserves or discards. Chs 11–15 distinguish several kinds of behavior often bundled together. The opening comparison of model validity in Ch 16 is included. Clinical surveys, treatment discussions, equipment settings and preparation procedures are outside this module.
 
 ---
 
@@ -40,7 +40,7 @@ A simplified preparation can isolate a variable while removing interactions that
 - **Sampling** (Figure 6.5). The first edition contrasts a study estimate of about 96% of psychology studies using Western, educated, industrialized, rich and democratic samples with about 12% of the world population. These have different denominators and describe the chapter’s historical comparison. The Müller-Lyer example asks whether even a seemingly basic perceptual result transfers across populations.
 - **Individual context.** Prior experience and momentary state can also vary within a population. Distinguish these from a claim about a population as a whole.
 
-#### 6.1 Imaging brain *activity* (structure/anatomy)
+#### 6.1 Structural imaging and anatomy
 - **Historical framing with a methodological moral**: Broca's autopsy of **"Patient Tan"** (severe language deficit, could say only "tan") revealed highly localized left-hemisphere damage. Contemporaneously, **Gall's phrenology** claimed personality from skull bumps. **Both support localization of function** — the difference is that phrenology "is a fad unsupported by the rigorous methodology of science." *The shared conclusion does not validate the method; the method has to stand on its own.* Modern addition: connections *between* areas matter as much as areas.
 - **CT / CAT scan** — *"Does the patient have a brain tumor, and where?"* A 3D X-ray: an X-ray gun revolves around the body, a computer detector opposite compiles 2D slices into a 3D reconstruction. Dense material (bone) → white; less dense (air, CSF) → dark. **Spatial resolution ~0.5 mm**; temporal resolution not a consideration (used to track change over days). Strengths: **noninvasive**, usable on the living, **minutes** for a full head scan. Cost: **X-rays are highly mutagenic** (they interfere with DNA replication); a single head CT ≈ a few months of background exposure — prescribed when diagnostic value outweighs the risk.
 - **DTI (Diffusion Tensor Imaging, 1994)** — *"Is this white matter tract's volume important for normal language processing?"* Uses MRI to detect water movement. **Isotropic diffusion**: a molecule in a cup moves any direction with equal probability. **Anisotropic diffusion**: in biological tissue movement is constrained — water diffuses easily *along* a white matter tract, poorly *across* it. DTI reads out that anisotropy. **Spatial resolution ~millimeters. Key limitation: DTI cannot give the *directionality* of axonal projections** (soma-to-terminal orientation is invisible). *Cite this whenever a tractography result is read as a directed connection.*
@@ -130,8 +130,38 @@ A taxonomy worth using when someone says "we built a model":
 - **Physics** — membrane voltages on the scale of tens of millivolts; signaling as temporary voltage change.
 - **Use this as the cross-level checklist**: any complete mechanistic account should be locatable at molecular, cellular, systems, and behavioral levels, and should say which direction — top-down or bottom-up — the argument runs.
 
-### Chapters 11–15 (compressed — see other references for depth)
-- **Ch 11 Neuropharmacology and Substance Use**; **Ch 12 Sleep and the Circadian Rhythm** (EEG-defined sleep phases are the reference standard); **Ch 13 Learning and Memory** (HM); **Ch 14 Lateralization and Language** (Patient Tan); **Ch 15 Emotion** (Patient SM, the woman who had never experienced fear). Each chapter carries clinical sidebars pairing mechanism with disorder — the book's consistent pedagogical device.
+### From a pathway to an observed response (Chs 2–5)
+
+**Direction is a property of a circuit, not of an image.** Somatosensory input reaches the dorsal side of the spinal cord. Many of the relevant cell bodies sit outside it in a dorsal root ganglion. Motor output leaves ventrally (§2.1). That direction comes from knowledge of the pathway. The preferential motion of water in an aligned bundle in Figure 6.11 gives an axis without the arrow that would identify the source of a signal.
+
+**Conduction and renewed firing answer different timing questions.** Oligodendrocytes in the central nervous system and Schwann cells in the periphery contribute myelin in different anatomical arrangements (§3.3). Figure 4.19 follows an action potential as it travels along a myelinated axon. The refractory period in §4.4 concerns a different interval, the time until the same membrane can generate another spike. In the absolute phase the relevant sodium channels are inactivated. During the relative phase another spike is possible but harder to elicit. A shorter transit time between sites does not establish that the cell can produce more spikes per second.
+
+**The link between release and response matters (§5.3).** At an ionotropic receptor, ligand binding controls the pore through which ions move. The metabotropic receptor acts through G proteins and downstream signals that can change excitability in either direction. Identifying a chemical messenger therefore leaves open the sign and timing of its effect in a particular receiving cell.
+
+### Why a sensory report can mislead (Chs 7–10)
+
+**One line, two explanations (§7.2, blind-spot sidebar).** In binocular viewing, part of the scene missing from one eye’s sample may still reach the other eye. That explanation cannot cover the monocular demonstration. A break in a line falling within the blind spot may appear filled in from its surroundings. A report of continuity does not establish uninterrupted sampling across the retina.
+
+**One touch, two contacts (§8.3).** A pair of contacts separated by an inch can feel like one on the thigh. Change their separation until the two can be reported separately. That threshold bears on the spatial scale of the receptive fields contributing to the judgment. The initial failure to report two contacts was compatible with detecting the touch. The distinction parallels the difference between detecting an event and resolving two events in Ch 6.
+
+**One sensation, different inputs (§§8.3 and 9.2).** Menthol can engage a receptor involved in sensing cold. The heat of a pepper involves a pathway also responsive to painful stimuli. Describing the experience as cold, hot or a flavor does not identify a physical temperature change or establish a separate basic taste. Sensory quality and the external variable producing it are distinct parts of the explanation.
+
+**One movement, more than one source of information (§10.2).** The account of spinocerebellar input follows feedback about limb position as movement proceeds. The discussion of the putamen concerns acquired skills, including tracing with reversed visual feedback. Accuracy late in practice therefore invites separate questions about how movement is corrected as it happens and what is retained from earlier attempts. The tracing result alone cannot localize both processes.
+
+### Which abilities can come apart? (Chs 11–15)
+**Seeking and enjoyment (§11.6, Figure 11.28).** A hedonic explanation makes the pleasure of an outcome central to repeated pursuit. In the incentive sensitization account, cues associated with an outcome can come to elicit strong pursuit even as enjoyment of the outcome declines. The informative observation is a divergence between cue-triggered wanting and reported liking. Counting instances of pursuit measures neither side of that comparison in isolation.
+
+**Sleep stage and timing (§§12.1, 12.3, Figure 12.12).** A recording can distinguish stages during an episode of sleep. A claim about the timing of the underlying cycle needs observations across successive days. The free-running examples compare timekeeping with and without external synchronizing cues. Daily drift can be invisible in a single night’s trace. The particular period estimates in the historical examples depend on the conditions of observation.
+
+**Learning without remembering the lessons (§13.1).** H.M. traced the outline of a star while seeing his hand in a mirror. His speed and accuracy improved within sessions and across days, yet Milner repeatedly had to introduce herself and explain the task again. The across-day improvement matters. It goes beyond a temporary adjustment during a single session. Calling his memory simply intact or absent would erase the difference between retaining a skill and recalling the episodes of practice.
+
+**Identifying without naming (§14.1, Figure 14.3).** In the split-brain example, a spoon shown briefly in the left visual field can go unnamed while the left hand selects the matching object behind a screen. The other hand need not succeed. A spoken answer requires access to a different output route from manual matching. The result depends on which field received the stimulus, which hand made the selection and whether information could pass between hemispheres. It gives no basis for a general division of people by hemisphere.
+
+**Fear and other reactions (§15.3, the S.M. case).** The account distinguishes approaching animals, moving through a haunted house without hesitation, reporting excitement there, and recalling anger at a threat. Behavior, reported feeling and recollection supply different observations. The limited fear reported in these situations cannot be extended to every possible elicitor or to emotional experience as a whole.
+
+### What would make a model informative? (Ch 16, opening discussion)
+
+The first edition distinguishes **face validity**, resemblance to the observed behavior, from **construct validity**, correspondence of the proposed underlying process. **Predictive validity** asks whether results in the model anticipate the specified outcome in humans. Similar behavior can arise by different routes. A shared feature of the proposed mechanism may preserve only part of a complex phenomenon. Neither observation alone supplies the independent human outcome needed for the third comparison.
 
 ---
 

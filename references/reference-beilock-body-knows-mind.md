@@ -34,12 +34,16 @@ The reported comparison contrasts children acting out sentences with objects and
 
 **Concrete-to-abstract transition.** Keep the same binder clip on the same ruler. Hold the ruler at one end and move the clip progressively closer to the fingers. Bouncing it becomes easier as the mass moves nearer the axis. In Fischer’s classroom example, this gave students a way to reason about a ring and a disc. To test the abstraction, ask what stayed fixed and what changed, then try a new arrangement without the ruler. The classroom response alone cannot isolate the contribution of handling the object from the accompanying explanation.
 
+**What counts as a different answer?** In Schaffer and Stern’s Counting Handshakes (Ch 3), each partner chooses one hand. Keeping the partners distinct gives left–left, left–right, right–left and right–right. A child who invents another secret handshake can be right about the movement and wrong about the count. If style now distinguishes outcomes, the child has changed the question. Enacting the possibilities makes the unit of counting available for discussion.
+
 ### Chapter 5 — Gesture can reveal and alter a representation
 **Locator:** mathematical equivalence, two-finger grouping gesture, gesture–speech mismatch, spatial rotation, and molecule representations.
 
 **Gesture–speech mismatch:** a learner's hands may express information not conveyed in speech. In the book's equivalence example, a grouping gesture can coexist with a spoken add-everything strategy. Treat this as a clue to partially available knowledge or competing representations; it is not proof of full understanding. Ask the learner to explain and test the relation on a changed problem.
 
 **A visible relation can play two roles.** Moving two hands as if fitting blocks together can help a learner explore a rotation. An observer may instead use the movement to see which faces matter. A correlation between spontaneous movement and accuracy leaves open whether the stronger learners were better able to represent the rotation in either form. Compare producing, observing and explaining the same relation when testing the benefit of the action.
+
+In the molecular-structure example (Ch 5), a speaker uses the space between the hands to represent relationships that would otherwise have to be described successively. The gesture can also become a retrieval cue. Remembering a presentation with that cue and understanding the represented structure are different accomplishments.
 
 **Later evidence:** Congdon and colleagues (2017) compared simultaneous speech/gesture with sequential presentation in third-grade mathematics instruction. Simultaneous presentation better supported retention and generalization in that design. The informative relation and its temporal alignment matter; this does not establish that every lesson or learner benefits from more hand movement. [Primary study](https://pubmed.ncbi.nlm.nih.gov/29051690/).
 
@@ -50,14 +54,16 @@ The reported comparison contrasts children acting out sentences with objects and
 
 Locomotor experience changes what an infant can sample and what consequences can be anticipated. The book's visual-cliff discussion highlights that experience in one mode of locomotion may not transfer automatically to another. The broader principle is calibration to a particular body–environment relation, not a developmental ranking based on when a child moves.
 
-**Active experience versus observation:** interventions such as supported grasping propose that producing an action changes later interpretation of others' goals. Distinguish an experimental manipulation from comparisons of infants who differ in age, motor maturity, or opportunities. These examples do not establish that a person must be able to execute an action to understand it.
+**What changes after supported grasping?** In the sticky-mitten example (Ch 2), a swipe that previously passed over a toy can now pick it up. The informative observation comes later, when someone else reaches. The infant becomes sensitive to a switch in the object grasped. The first outcome is a change in what the infant can do. The second concerns which change in another person’s action the infant can detect.
+
+The proposed link runs through experience of producing a goal-directed action. Simply seeing the object move supplies different information. The observation does not by itself locate the change in a particular cortical circuit.
 
 **Handwriting and letter learning:** creating letter forms may couple motor sequences with variable visual exemplars. This is a candidate contribution to learning letters; it does not settle handwriting versus typing for all ages, outcomes, or accessibility needs. The supplied notes themselves qualify a letter-recognition comparison as falling short of significance. Keep behavioral learning separate from neural activation differences.
 
 ### Chapter 4 — Movement may change the search for a solution
 **Locator:** “Don't Just Stand There,” radiation/tumor problem and eye-movement cueing.
 
-In the book's problem-solving example, eye movements following paths that converge on a target can cue a spatial solution. Such a cue supplies solution-relevant structure. It cannot establish that arbitrary movement improves reasoning. Similarly, producing possible dance movements can be part of constructing a solution, not merely expressing an already completed plan.
+**A cue can represent the solution.** In the convergence puzzle (Ch 4), a path through any one part of the surrounding area can carry only a weak input. The target needs a stronger combined effect. Tracking a dot along several radii toward the same center makes the otherwise missing relation visible. The paths cross different outer regions while meeting at one point. The informative feature is the convergence, even though participants take the tracking task to be a distraction. The finding concerns access to a particular solution. It leaves general creativity open.
 
 **Editorial application:** for a stuck spatial problem, try tracing a candidate transformation, moving a model, or changing the representation. Check whether the movement supplies a missing relation, helps keep track, or simply provides a break. Improvement on divergent idea generation differs from improved accuracy on a problem with one correct answer.
 
@@ -66,9 +72,11 @@ Literal “thinking outside the box” and other metaphor-enactment findings are
 ### Chapters 6–7 — Simulation is not a universal explanation of understanding
 **Locators:** “Shoes, Sex, and Sports,” action words and motor experience; “Tearjerkers,” “My Emotions Are Not Yours,” “Autism: Broken Mirrors?”
 
-The book links action experience to motor-system recruitment during action observation and language processing. A **mirror neuron** responds during particular executed and observed actions in the relevant recording paradigm. Regional fMRI overlap or EEG mu suppression in humans is not a direct count of such neurons and does not uniquely identify mirroring. Motor familiarity may alter prediction or interpretation without being necessary or sufficient for all semantic understanding.
+**What would simulation contribute?** While listening to a hockey broadcast, experienced players showed stronger premotor recruitment than nonplayers (Ch 6). A test of comprehension followed listening. Playing experience can supply action predictions, but that group comparison also changes familiarity with the game and its language. A mirror neuron responds during execution and observation of particular actions. A regional signal in listeners cannot establish that individual cells have this response profile or that comprehension depends on them.
 
 **Later boundary test:** Morey and colleagues' preregistered multilab replication of one action–sentence compatibility protocol found an essentially zero pooled effect. This challenges use of that particular response-compatibility finding as settled support; it neither refutes all sensorimotor contributions nor directly tests gesture teaching. [Primary report, online 2021 / volume 2022](https://pubmed.ncbi.nlm.nih.gov/34755319/).
+
+**Reading another person’s expression.** In Niedenthal’s changing-face task (Ch 7), participants free to mimic a face detected the shift in expression sooner than participants whose facial movement was constrained. In a separate judgment task, small facial muscle responses accompanied evaluation of emotional content. Measuring a response as it occurs and constraining its production answer different questions. Faster detection of a change leaves open whether the observer shares the emotion. Neither task tests accuracy in understanding a stranger’s circumstances.
 
 **Empathy and self–other distinction:** another person's situation can differ from one's own bodily state and experience. Similar neural activation is not proof of identical feeling, pain, or understanding. The historical “broken mirrors” account is not adopted as a general explanation or diagnostic marker of autism. Individual differences in action or social communication require their own evidence. Foot–genital map speculation and sex-linked footwear explanations are omitted as unsupported shortcuts from localization to everyday preferences.
 
@@ -86,18 +94,22 @@ These selected checks are not a systematic review of embodied cognition. Handedn
 ### Chapters 9–10 — Physical activity and regulation operate on different timescales
 **Locators:** “Movement: How Exercise Enhances Body and Mind,” “Fit Children”; “Buddha, Alexander, and Perlman.”
 
-The book combines fitness associations, acute exercise comparisons, and longer-term intervention findings. Keep them distinct: a fitter child's different hippocampal measurement is observational; a within-person exercise/rest comparison addresses an acute state effect; a sustained randomized program tests another intervention. Neither an animal neurogenesis finding nor a human imaging change identifies the cause of a classroom benefit by itself.
+A difference in hippocampal measurements between fitter and less fit children is an association. Comparing exercise and rest in the same child addresses an acute effect. Random assignment to a sustained program addresses change over a longer interval. To explain a classroom benefit, establish how the proposed neural change mediates the measured performance. An animal neurogenesis result or a human imaging difference alone leaves that link open.
 
-The short treadmill/rest example measures subsequent cognitive performance, not improved learning of a particular lesson or permanent capacity growth. Specify population, activity, comparison, timing, and outcome before recommending a program. This distillation does not provide an exercise dose or a comprehensive updated exercise-efficacy review.
+**The treadmill comparison (Ch 9).** The same children completed a walking visit and a seated-rest visit. Testing followed the return of heart rate toward normal. One task required selecting a relevant display item amid distractors. A difference here concerns short-term performance after activity. It cannot establish that the children acquired a particular lesson or that their long-term capacities changed.
 
-Mindfulness, breathing, and the Alexander Technique appear as ways to attend to bodily habits and regulate experience. Separate brief regulation before a task, learned movement technique, and long-term cognitive change. Do not assume relaxation cures a missing skill or protects every automatic movement. Match the target to the [pressure diagnosis](reference-beilock-choke.md).
+**Selection, training and persistence (Ch 10, “Meditation from the Neck Down”).** People already skilled at noticing distraction might be drawn to meditation. Comparing experts with novices leaves this explanation open. During the three-month retreat, attention was tested repeatedly, and volunteers still waiting to attend did not show the same improvement. That contrast bears on participation in the retreat as a whole. Five months later, continued practice covaried with maintained gains. A person’s decision to continue can itself reflect initial success. The follow-up therefore leaves the effect of a particular practice schedule uncertain.
+
+The Alexander Technique example concerns noticing and changing habitual movement. The retreat measures sustained attention. A change in one outcome cannot serve as a measurement of the other.
 
 ### Chapter 11 — The physical environment can supply support or competing demands
 **Locator:** “Greening the Brain,” technological interruptions, Kaplan's **attention restoration theory**, and natural-view examples.
 
-Attention restoration theory proposes that settings engaging attention with less effortful direction can support recovery from demanding activity. The book contrasts restorative natural settings with environments requiring repeated control of distraction. Specify the actual sound, clutter, demands, access, and person's experience; “nature” and “city” are not uniform treatments.
+**Attention restoration theory.** Suppressing distraction consumes directed attention. A setting that attracts attention gently may allow this control to rest. The contrast is between the attentional demands imposed by different surroundings, even when both activities are described as taking a break.
 
-Natural-view and parent-report comparisons cannot alone establish causality: housing assignment, expectations, activity, and other exposures may differ. A walk changes movement, time away, social context, and sensory input together. Test these alternatives before attributing a benefit to a particular neural mechanism. A claim about treating ADHD needs separate clinical evidence.
+**Separate changing the view from taking a walk (Ch 11).** In Kuo’s housing study, residents could not select their particular apartment within the development. That weakens a simple account based on choosing a green view. It cannot isolate every difference among buildings. The outcome included reported aggression, a further step from a direct test of concentration.
+
+In the Ann Arbor comparison, each participant walked a prescribed 2.8-mile route in the arboretum and a downtown route of equal length, one week apart. Testing before and after each walk included repeating letters backward. Performance improved after the arboretum walk. A separate comparison of photographs also favored natural scenes over cityscapes. Walking was common to the two routes and absent from the picture task. Together the contrasts weaken an explanation based solely on exercise, while leaving differences in noise, demands and expectations to be distinguished.
 
 **Editorial task design:** place necessary information where it can be inspected, reduce unnecessary switching, and leave a clear resumption cue before an interruption. A quiet work period, an accessible model, and a restorative break target different constraints. Material support can improve what the person–environment system accomplishes without increasing unsupported working-memory capacity. See Klingberg for the comparison design.
 

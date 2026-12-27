@@ -1,6 +1,10 @@
 # Cognitive neuroscience evidence records
 
-## December 2026 maintenance
+## Second review of the source collection
+
+The [depth review](depth-review-2026-12-27.md) maps each work to a question the expert must be able to answer. The [allocation comparison](depth-allocation-2026-12-27.md), [direct online sources](depth-2026-12-27/online-sources.md) and [verification record](depth-2026-12-27/validation.md) belong to this revision. Earlier measurements and answer assessments remain with the versions they evaluated.
+
+## First December 2026 maintenance pass
 
 The [source review](source-review-2026-12-27.md) links each revised reference to the checked passages. The [allocation review](allocation-2026-12-27.md) gives the measurements and sizing judgments. The [local checks](review-2026-12-27/validation.md) report changes in the historical evidence check separately from implementation tests. No behavioral result was transferred to this revision.
 

@@ -66,3 +66,5 @@ The following source-local spans were checked for exceptions, peripheral methods
 ## Subsequent maintenance
 
 The [27 December 2026 source review](source-review-2026-12-27.md) records later checks and revisions across the 23 works and the demonstration guide. Statements above about unchanged files and assessment status refer to the earlier build.
+
+The [second review of all 23 works](depth-review-2026-12-27.md) adds a structural map, fresh passage checks and an account of what changed in each reference. The [later allocation comparison](depth-allocation-2026-12-27.md) supersedes the earlier measurements for the revised files.

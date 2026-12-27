@@ -3,6 +3,8 @@
 
 **Source version:** supplied chapter drafts dated December 2000, principally December 17 with some December 19 headers. Do not present this file as a verified transcription of the final 2001 edition. OCR damages mathematical typography; equations below are reconstructed with defined notation, rather than copied from malformed expressions. Locators use chapter and section numbers because pagination restarts between chapters.
 
+The separately dated exercise material (February 22, 2000) includes unresolved equation references and bare chapter headings. The trailing headings for Chapters 11 and 12 in that list supply no extra substantive chapters. The Mathematical Appendix is supporting material.
+
 ## Mental Model (read first)
 **Descriptive** models address what neurons do, **mechanistic** models address how they do it, and **interpretive** models address why a computation or representation might be useful. Select a model's level of detail to answer the question: more biological detail is not automatically a better explanation. Neural coding, membrane and circuit dynamics, and learning constrain one another, but an optimal decoder or fitted generative model does not by itself establish an implemented biological mechanism.
 
@@ -27,6 +29,8 @@ Its interspike intervals are exponentially distributed. An **inhomogeneous Poiss
 
 The **Fano factor** `Var(n)/E[n]` measures count dispersion over a stated window. The **coefficient of variation** of interspike intervals is their standard deviation divided by their mean. Each is one for the homogeneous Poisson benchmark, but matching either statistic does not prove a Poisson process. Autocorrelation, cross-correlation, interval distributions, and power spectra expose different temporal structure.
 
+**Two ways of testing the benchmark (§1.4, Figures 1.14–1.15).** Count variance asks how widely repeated trials scatter around their mean. The interval distribution asks, among other things, whether a spike can closely follow the preceding one. In the book’s alternative model there is a variable refractory interval during which a second spike cannot occur. A homogeneous Poisson process resumes only after it has elapsed. This changes the short-interval distribution even if a rate is chosen to match a mean count. An apparent excess of count variance across recordings also calls for checking the states and stimuli pooled together. These are separate departures from a homogeneous process.
+
 **Independent-spike**, **independent-neuron**, and **correlation codes** make different independence assumptions. Distinguish stimulus-driven covariation from response covariation conditional on the stimulus. Whether precise timing conveys information is a question about temporal resolution and the stimulus–response relationship, not a choice between saying “spikes” and “rates.”
 
 ### Chapter 2 — Neural Encoding II: reverse correlation and receptive fields
@@ -39,6 +43,12 @@ A linear response model has the form
 Here s is a centered stimulus history, D is the causal **linear filter** or first **Wiener kernel**, and r0 is a baseline. A **static nonlinearity** produces `r_est(t)=F(r_lin(t))`, accommodating nonnegative rates, thresholding, or saturation. A **Volterra expansion** adds higher-order stimulus products; a linear filter followed by one nonlinearity remains a restricted family.
 
 **How to estimate:** define the stimulus ensemble and measured rate; choose D to minimize mean squared prediction error; account for stimulus autocorrelation. For white-noise input the optimal linear kernel is proportional to the spike-triggered average, with rate and stimulus-variance scaling. For correlated stimuli, raw spike-triggered averaging mixes neural selectivity with stimulus covariance; the linear estimation problem must account for that covariance. Nonlinear responses may require higher-order features and can escape a first-order estimate.
+
+**When opposite effective inputs average away (§2.5, Figure 2.24).** A stimulus and its contrast reversal have opposite linear projections. If either polarity drives a cell, averaging the preceding stimuli can cancel precisely the feature that matters. In the book’s counterphase grating example the simple and complex cell models share a temporal kernel. One rectifies its output, the other squares it. For a projection proportional to a sinusoid, squaring gives
+
+`sin²(ωt) = (1 − cos(2ωt))/2`.
+
+Both halves of the cycle now produce a positive peak. Frequency doubling provides a prediction that a nearly zero first-order estimate alone cannot give. The comparison isolates a change in the transformation of the filter output. It need not imply different temporal kernels.
 
 **Difference-of-Gaussians** filters describe center–surround organization in retina and LGN. **Gabor functions** combine an envelope with a sinusoidal structure to describe spatial-frequency, phase, and orientation selectivity. Space–time separability is a substantive assumption; nonseparable filters can express direction selectivity. Complex-cell **energy models** combine squared responses of phase-shifted filters to reduce phase sensitivity. These are computational descriptions; a matching receptive field does not uniquely identify its generating circuit.
 
@@ -63,6 +73,10 @@ For conditionally independent Poisson counts ni in a window T with tuning rates 
 
 Terms independent of s can be removed for optimization. Conditional independence must be checked or treated as a modeling assumption: when responses share variability, use an appropriate joint response distribution. Rates alone do not determine it.
 
+**How to score a direction estimate (§3.3, Figure 3.7 and Ch 3 exercise 2).** The cricket example compares estimated wind direction with the direction used to generate simulated responses. An average error across directions can conceal systematic dips where the tuning curves provide especially discriminating responses. The figure reports slightly lower average root-mean-squared error for the Bayesian estimate in that comparison. It offers no guarantee at every direction or for a different loss.
+
+The exercise changes the question by using a population vector and varying the length of the counting window. Longer windows change the number of spikes available to estimate the same direction. An error curve indexed by direction and window duration distinguishes limitations of a readout rule from loss of precision when observations are brief. This is an exercise design, with no claim of a reproduced simulation.
+
 **Fisher information** measures local sensitivity of the response distribution:
 
 `J(s)=E[(∂s log p(r|s))²]`.
@@ -86,7 +100,13 @@ Information is defined relative to a stimulus distribution, response representat
 
 **Entropy maximization** and **information maximization** offer interpretive principles for efficient representations. Response equalization, decorrelation or whitening, and noise-dependent filtering can follow under particular constraints. A transformation that removes correlations is not automatically maximally informative under every noise model. PCA and ICA also answer different questions: decorrelation does not guarantee statistical independence.
 
+**Which constraint is expensive?** At fixed resolution, a nonnegative rate restricted only to a bounded interval maximizes entropy with uniform occupancy. If the upper bound is removed and a finite mean is fixed instead, the continuous maximum-entropy density on the nonnegative half-line is exponential. High rates remain possible but are used less often. These two results in §4.2 and the Ch 4 exercises concern different feasible sets. Neither solves the full noisy-channel problem until the conditional variability is specified.
+
 **Spike-word method:** bin spikes at resolution Δt, define words of duration Ts, and estimate total and stimulus-conditioned word probabilities. Increasing Ts can capture longer dependencies but rapidly worsens sampling demands. Treating short successive words as independent can overestimate entropy rate; sparse empirical counts introduce an additional estimation problem. Examine stability across word length and available trials rather than interpreting every increase in estimated information as new coding structure. The H1 example extrapolates entropy rates in `1/Ts` only over a region supported by data; the breakdown at long words is part of the lesson.
+
+**Reconstructing the fly H1 estimate (§4.3, Figure 4.7).** The overall word frequencies describe the variability available in the response. Word frequencies across repetitions at the same time in the same stimulus sequence describe the part left unexplained by that input. Estimate the corresponding noise entropy at each time and average over time. Plot each entropy rate against reciprocal word duration. For long enough words, extrapolate each approximately linear segment toward zero on that axis. The intercepts estimate the rates in the long-word limit.
+
+At 3 ms resolution the quoted extrapolations are 157 and 79 bits per second. Their difference is **78 bits per second**. Subtracting the noise estimate is essential. A new source of variability could increase the first number and leave the difference unchanged. Changing the time bin is also a separate operation from increasing word duration. Leading resolution-dependent terms can cancel while the information estimate still changes at finer resolutions.
 
 ### Chapter 5 — Model Neurons I: neuroelectronics
 **Locator:** §§5.2–5.9.
@@ -100,6 +120,8 @@ A compact current-balance form is
 V is membrane voltage, C capacitance, gj conductance, and Ej reversal potential, using outward ionic current as positive in the sum. Use either total or area-specific capacitance and conductance consistently. The driving force `(V−Ej)` matters: changing conductance is not equivalent to adding a fixed current. An inhibitory conductance can shunt an input with little change in resting voltage.
 
 A passive compartment gives a membrane time constant `τm=Rm Cm`. **Leaky integrate-and-fire** combines subthreshold dynamics with an imposed threshold, spike event, reset, and possibly refractoriness. It does not derive the action-potential waveform. The **Hodgkin–Huxley model** describes voltage-dependent conductances using gating variables; a standard gate obeys `dx/dt=αx(V)(1−x)−βx(V)x`, or `(x∞(V)−x)/τx(V)`.
+
+**A conductance can matter when its current is initially zero (§5.2).** At a reversal potential equal to the resting voltage, the term `g(V−E)` vanishes at rest. For a small departure from rest, the same term contributes slope `g` to the current–voltage relation. In the passive, fixed-conductance approximation the voltage change for a constant test current is `ΔV = ΔI / g_total`, with time constant `C / g_total`. Increasing the conductance can therefore reduce the amplitude and duration of a response without first producing a large baseline shift. This is the distinction behind shunting.
 
 Channel-state models, stochastic opening, synaptic release variability, and synaptic conductance time courses supply different levels of detail. **Short-term facilitation and depression** describe history-dependent efficacy and must be distinguished from persistent learning-induced changes. Pick the simplest level that preserves the phenomenon and intervention contrast being studied.
 
@@ -116,6 +138,8 @@ where λ is the length constant; geometry and boundary conditions determine the 
 
 To approximate a branching dendrite by a single passive cable, add up each segment’s physical length divided by its own λ along each soma-to-tip path. Match the mean of those path lengths in electrotonic units for attenuation and match total surface area for membrane resistance and capacitance. Two branches of equal physical length can therefore count differently. This equivalent cylinder preserves aggregate properties at the cost of terminal-specific differences (Ch 6, Rall model).
 
+**Three distances on one tree (§6.3, Figure 6.13).** Physical length is the length in the anatomical drawing. An inward attenuation map instead uses the logarithm of the steady-state attenuation from a peripheral site to the soma. Logarithms turn successive multiplicative losses into additive distances. A delay map uses the difference between the centroids of the transient voltage responses at the two locations. For a positive waveform its temporal centroid is `∫t V(t)dt / ∫V(t)dt`, using voltage relative to baseline. This is distinct from the time of the peak. An anatomical distance alone specifies neither loss nor delay.
+
 **Multi-compartment models** discretize morphology into electrically coupled compartments with local membrane and axial currents. They can represent dendritic processing and propagating spikes, including effects of myelination. Compartment length, time step, parameter identifiability, and boundary conditions matter to a simulation. Morphological detail is useful when the question depends on location; it can otherwise add cost and poorly constrained parameters.
 
 ### Chapter 7 — Network models: dynamics before interpretation
@@ -129,6 +153,8 @@ For the linear model with symmetric M, each eigenmode satisfies
 
 For `λμ<1`, constant input produces `cμ*=hμ/(1−λμ)`, with effective time constant `τr/(1−λμ)`. A mode approaching one from below becomes both more amplified and slower. At one it acts as an ideal integrator in the linear model; above one it is unstable until some unmodeled or explicit nonlinearity constrains it. Negative modeled activity needs a stated interpretation, such as deviation from baseline; literal rates cannot be negative.
 
+**The exact integrator test (§7.4, Eq. 7.27).** With one eigenvalue equal to one and the others below one, resolve the input into its component along that eigenvector and the remaining components. A pulse orthogonal to the special direction leaves no persistent displacement once the other modes relax. A pulse with a nonzero projection changes the retained coefficient by the integral of that projection divided by the rate time constant. A sustained nonzero projection makes it ramp. Thus a finite period of persistent activity supports several stories. A very slow stable mode leaks, a neutral mode preserves the projected increment, and a bounded nonlinear attractor can pull different starting points toward the same state.
+
 Nonlinear models support **attractors**, **continuous attractors**, **winner-take-all competition**, **gain modulation**, and **content-addressable memory** under appropriate architecture and gain. Analyze fixed points and local stability; for a general continuous-time linearization stability depends on negative real parts of the Jacobian eigenvalues. A static connectivity picture does not establish a trajectory or stable memory state.
 
 Excitatory–inhibitory interactions can support oscillations; delays, time constants, coupling, and gain matter. The **Boltzmann machine** connects stochastic binary networks, energy functions, and probabilistic representations. An energy or Lyapunov argument relies on its connectivity and dynamics assumptions and must not be applied indiscriminately to asymmetric biological networks.
@@ -139,6 +165,8 @@ Excitatory–inhibitory interactions can support oscillations; delays, time cons
 With presynaptic activities u and postsynaptic activity v, the **basic Hebb rule** increases weights according to `dw/dt ∝ vu`. For slow learning and a linear steady-state neuron `v=w·u`, averaging gives growth governed by the input correlation matrix. Unconstrained positive feedback can make weights grow without bound; “cells that fire together” does not specify a stable learning system.
 
 **Covariance rules** subtract activity means; principal-component interpretations depend on centering and constraints. **Subtractive normalization** subtracts a shared amount from weight changes and needs appropriate bounds. **Multiplicative normalization**, including the **Oja rule** `τw dw/dt=vu−αv²w`, stabilizes the norm under its assumptions. Its theoretical utility is not evidence that a biological synapse implements that exact expression.
+
+**Why a bound on weights is not a complete account of what is learned (§8.3, Eqs. 8.19–8.20 and Figure 8.3).** In the unconstrained linear analysis each initial projection onto an eigenvector grows with its own exponential factor. The largest eigenvalue can dominate only if that projection is present and has time to outgrow its competitors. With independent hard bounds, both weights in the two-input example can saturate first. Their direction then reflects the bounds as well as the input statistics. In the Oja example a weight-dependent normalization limits length while allowing the leading direction to emerge. Centering still matters when identifying that direction with a principal component of the covariance.
 
 **BCM/sliding-threshold** rules change the sign of plasticity according to activity relative to an adapting threshold. **Spike-timing-dependent rules** introduce order and timing, supporting temporal associations that a time-averaged coactivation measure can miss. State the timing convention and model rather than treating one timing curve as universal.
 
@@ -157,6 +185,10 @@ For action choice, distinguish learning values from choosing actions, and a **di
 
 The **Bellman equation** decomposes current value into immediate reward and expected future value. **Policy iteration** alternates evaluation and improvement. Dopamine findings motivate prediction-error interpretations in the source; they do not prove that every dopamine signal, condition, or brain system implements a single scalar δ.
 
+**An exact critic can still produce errors on individual moves (§9.4, maze, Eq. 9.23).** For a fixed policy that chooses left and right equally, the downstream locations have values `V(B) = (0 + 5)/2 = 2.5` and `V(C) = (0 + 2)/2 = 1`. From A, either first step earns zero immediately. The finite-episode value is `V(A) = (2.5 + 1)/2 = 1.75`.
+
+A left move to B yields `δ = 2.5 − 1.75 = 0.75`. A right move to C yields `δ = 1 − 1.75 = −0.75`. The errors average to zero at A under that policy. Conditional on the chosen action, the signs consistently differ. The critic can therefore be correct for the current policy and still provide information for changing it. After the policy changes the old average at A need no longer be right.
+
 ### Chapter 10 — Representational learning
 **Locator:** §§10.1–10.5.
 
@@ -165,6 +197,10 @@ A **generative model** specifies a latent distribution and an observation proces
 **Maximum-likelihood density estimation** learns parameters of an observation distribution. **Expectation maximization (EM)** alternates posterior inference about hidden variables with parameter updates. With approximate recognition distributions, optimization can improve a variational lower bound without maximizing the exact likelihood; local optima and approximation quality remain consequential.
 
 **Mixtures of Gaussians** represent discrete latent classes; **k-means** is a restrictive clustering limit. **Factor analysis** includes latent factors and observation noise; **PCA** selects variance-preserving directions under its objective. **Sparse coding** favors representations with few active causes; **ICA** seeks statistically independent sources under its generative assumptions. **Helmholtz machines** combine generative and recognition pathways with approximate learning. Similar-looking basis functions can arise under different priors and objectives and are not, by resemblance alone, identified biological components.
+
+**What is being inferred in the E step?** In the mixture model of §10.3 a datum has a posterior probability of belonging to each component. Overlapping clusters can share responsibility for one point. The parameter update uses those fractional assignments. In the book’s small, common-variance limit with distinct nearest centers, one component takes essentially all the weight. Reassigning points and recomputing centers then gives the familiar hard clustering procedure. Applying that procedure at substantial overlap discards uncertainty that the mixture model retains.
+
+In factor analysis the latent quantity is a continuous vector. Several coordinates can contribute to the same observation through a weighted sum. This is a different generative assumption from picking one of several centers. In the invertible ICA example, a row of the recognition matrix describes how observations are combined to recover a source, while the associated column of the generative matrix describes how that source contributes to observations. A receptive field and a projective field answer opposite questions even when the transformations are inverses.
 
 ## Worked Example — blocking through the Rescorla–Wagner model
 **Reconstruction:** §9.2 and its conditioning table, using a unit reward and an idealized asymptotic state; this is an algebraic teaching case, not new data.

@@ -21,6 +21,8 @@ A percept can affect an action before it becomes available for deliberate compar
 
 **Simulation logic:** a brief input in the book's simplified thalamocortical network produces activity that dies out; a stronger or longer input can trigger sustained reentry. A first ignition can temporarily prevent a second one, offering a model of a central bottleneck. Spontaneous activity makes otherwise identical inputs succeed or fail on different trials. These simulations establish consequences under their assumptions, not that a toy network has feelings or that the model is the brain's actual implementation.
 
+Two circuit properties do different work in “Simulating a Conscious Ignition.” A higher region can feed excitation back to the sensory population that recruited it. This closes a loop through which the response can outlast the initial drive. Competing patterns inhibit one another at higher levels. That second property explains why an input reaching sensory cortex can still fail while an earlier pattern occupies the network. Persistence alone would leave the exclusion of a rival unexplained.
+
 **Task-directed prediction:** manipulate signal strength and attentional availability separately. Measure the early response, later amplification, persistence, and availability for a novel response or delayed use. Ask whether a competing local-recurrence or report-related account predicts the same contrast. A nonlinear curve alone is insufficient: sensory thresholds and decisions can also be nonlinear.
 
 ### Chapter 1 — Consciousness enters the lab: define the contrast
@@ -34,12 +36,16 @@ A percept can affect an action before it becomes available for deliberate compar
 
 **Subjective and objective measures:** a participant's “unseen” report and chance-level forced choice are distinct observations. Failure to reject chance is not proof of zero sensitivity. Use a task capable of detecting the information relevant to the purported unconscious effect, with adequate precision and comparable stimulus conditions. Delayed questioning risks forgetting; repeated questioning changes expectations. These are design tradeoffs, not reasons to discard either first-person report or performance.
 
+**What is the report evidence for?** In “Primacy of the Subjective,” a reader may experience a word as appearing all at once and infer that the visual system recognized its overall outline in one operation. The appearance is a datum. The proposed operation has to survive independent tests of letter processing. An observer can describe the first accurately and be wrong about the second.
+
 ### Chapter 2 — Fathoming unconscious depths: identify what was processed
 **Locator:** “Binding Without Consciousness,” “Unconscious Meaning?,” “The Great Unconscious Wars,” “Unconscious Arithmetic,” “Attentive but Unconscious,” “A Subliminal Bag of Tricks.”
 
 **Subliminal priming** occurs when a poorly perceived prime changes responses to a subsequent target. The informative question is which representation mediates the change: visual features, letter identity/order, lexical or semantic information, a practiced category, or a motor response. Cross-case repetition can constrain a purely pictorial explanation. Priming by a rearranged letter string differs from priming by the same ordered word, showing that some feature binding need not await consciousness.
 
 **Learned response mappings** can mimic semantic understanding. If each prime has repeatedly been associated with a response, faster congruent responses need not establish flexible access to its meaning. Novel items, changed mappings, and transfer can distinguish explanations. A positive effect should travel with its actual control conditions; a small average effect may otherwise reflect occasional visibility or a subgroup with residual sensitivity.
+
+**Why run more than one control?** In Ch 2, “Unconscious Arithmetic,” participants judge a visible number relative to five. A hidden number can transiently favor the hand appropriate to the prime. On its own, this is compatible with a practiced route from shape to response. Transfer from a printed word to a digit, and from a visual prime to a spoken target, weakens a picture-matching account. Priming by numbers never seen consciously in that experiment addresses another objection, learning a separate response for each visible item during testing. These controls support processing of numerical meaning within the task. The subject has yet to demonstrate voluntary use of the hidden operand in a new calculation.
 
 **Attention without awareness:** attentional selection can amplify an invisible stimulus or its priming effect. Therefore, “unconscious” does not mean attention-free, automatic under every condition, or immune to goals. Likewise, evidence for unconscious discrimination does not establish unconscious multistep planning, open-ended reasoning, or unlimited learning. The book's ambitious examples vary in evidential strength and do not license a single list of faculties proved unconscious.
 
@@ -52,6 +58,8 @@ A **compact conscious synthesis** of information can be held stable, routed to d
 
 **The human Turing machine:** conscious control can arrange otherwise specialized operations into novel serial sequences. In an unfamiliar calculation, maintaining an intermediate result and choosing the next rule differ from retrieving an overlearned answer. A bottleneck prediction should specify the operations competing for shared resources; “people cannot do two things” is too broad because peripheral processes and practiced routines can run concurrently.
 
+**A routing error (Ch 3).** First add two to a number, then compare the result with five. The comparison process sometimes gets ahead of the addition and begins to operate on the original number. When the two quantities fall on opposite sides of five, that early response competes with the correct answer. Success requires controlling *which result reaches the comparator when*, even if both elementary operations are individually easy.
+
 **Social sharing:** language and gesture make a compressed mental result available to others, allowing distributed problem solving and comparison of confidence. This is an evolutionary/functional proposal, not proof that language is necessary for experience or that social cooperation uniquely identifies conscious processing.
 
 ### Chapter 4 — The signatures of a conscious thought
@@ -60,6 +68,8 @@ A **compact conscious synthesis** of information can be held stable, routed to d
 **Four candidate signatures** in the 2014 account include late amplification across distributed association cortex, a late positive ERP often called P3/P3b, sustained high-frequency activity and long-distance synchronization or information exchange. The measurements can depend on one another. The roughly 200–400 ms transitions belong to particular tasks.
 
 **A missed target and a delayed target make different predictions** (Ch 1, Figure 5 and Ch 4, attentional blink). In the experiments discussed here, extended processing of the first target went with more failures to report the second. On some trials participants reported both, with the second P3 delayed. The workspace account allows a second item to wait before it becomes accessible. Compare report probability with the timing of successful second reports. A mean across missed and delayed trials can obscure that difference.
+
+**A predictor can be too early (Ch 4, “The Tipping Point and Its Precursors”).** Differences between seen and unseen trials can appear before the target is presented. At that point the system can be more or less ready to respond. It cannot already represent the visual details of the forthcoming, unpredictable target on the strength of that input. A slightly larger initial visual response could likewise bias later ignition. Sorting by eventual report pools preconditions, the transition of interest and consequences of reporting.
 
 **Measurement-to-mechanism chain:** a scalp positive wave is not a direct recording of a workspace. High-frequency power is not identical to phase synchronization. Correlated activity is not sufficient to establish directed broadcasting. Decoding content shows information detectable by an analyst, not necessarily flexible information use by the participant. Trial averaging can hide variable latencies or create an apparently smooth transition from discrete events.
 
@@ -89,10 +99,16 @@ Coma, wakeful unresponsiveness/vegetative-state presentations, minimally conscio
 
 **Perturb and observe:** TMS–EEG probes whether a perturbation evokes a differentiated, extended response rather than a short local one. This aims at the system's capacity for integrated activity without requiring an ordinary verbal response. An index of response complexity is not itself a report of experience, and impressive classification within a study does not supply universal sensitivity, specificity, or a bedside threshold. For an actual patient, retrieve current clinical evidence and involve the treating team.
 
+**Resting activity answers a different question (Ch 6, “Detecting Spontaneous Thought”).** The metabolic changes reviewed in the book vary by region. Preserved use of energy in an isolated sensory area can coexist with much lower activity in proposed long-range association systems. A regional comparison asks about the state of that system. It supplies neither the content of a thought nor a response to any particular command.
+
 ### Chapter 7 — The future of consciousness
 **Locator:** “Conscious Babies?,” “Conscious Animals?,” “Self-Conscious Monkeys?,” “Conscious Machines?”
 
 Use converging behavior, developmentally appropriate tasks, and neural evidence when verbal reports are unavailable. Similar masking/rivalry patterns and flexible nonverbal reports can strengthen cross-species comparisons. Anatomical homology or mirror recognition alone does not establish the full character of experience. Adult timing thresholds cannot simply be applied to infants.
+
+**Which feature of the adult comparison should travel?** In Ch 7, Figure 35, twelve- to fifteen-month-olds viewed briefly displayed, masked faces. An initial graded response was followed by a nonlinear change at durations that also supported orienting. The late effect began roughly a second after onset. Testing only within the adult latency window could miss it. The correspondence between a neural transition and the behavioral threshold does the inferential work here, subject to the assumption that orienting tracks detection.
+
+**What would make opting out informative?** A third key could simply be rewarded for particular hard stimuli. In “Self-Conscious Monkeys?” the animal can instead withdraw *after* choosing but before feedback. Even with the stimulus held fixed, the choices it abandons are less accurate than those it keeps. A rule tied to the external item alone has trouble explaining that sorting. The evidence bears on monitoring one’s own performance, a narrower claim than possession of a full human self-concept.
 
 Self-monitoring and confidence may extend accessible representations. In the proposed account, a sufficiently organized artificial system could in principle be conscious, but the book’s simulations fall short of such a system. Block's access/phenomenality distinction and Chalmers's explanatory challenge remain genuine disagreements. Explain what GNW claims to explain and what critics think is left out; do not present the book's response as a resolved philosophical theorem.
 

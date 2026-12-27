@@ -248,9 +248,15 @@ The library contains **23 source references**, grouped below by topic. Each sour
 
 ## Coverage and validation
 
-### Source review (2026-12-27)
+### Second source review (2026-12-27)
 
-A learner who remembers where the car is parked today may still have a poor strategy for finding a space tomorrow. The fourth-edition memory chapter uses that distinction to test what rapid learning preserves and what gets lost when each new case overwrites the last. The revised references give the task, the competing explanations and the comparison that can distinguish them. The demonstration guide makes the link to a model explicit. For instance, a reward received after the last recorded value estimate cannot tell us how the next estimate changed.
+A visual search experiment shows a larger negative voltage on the side opposite the target. Did the target receive more attention? A distractor on the other side can enlarge that same difference. Moving one object onto the midline helps isolate which object changed the signal. The [ERP handbook reference](references/reference-kappenman-luck-erp-components.md) now works through the geometry of that comparison.
+
+The [second review of all 23 works](fidelity-ledger/depth-review-2026-12-27.md) identifies what was missing, which chapters matter and where the evidence ends. The [updated allocation comparison](fidelity-ledger/depth-allocation-2026-12-27.md) reports the sizes of the revised references and the optional guide. The [latest local checks](fidelity-ledger/depth-2026-12-27/validation.md) cover numerical examples, links and the status of earlier evaluations. No new behavioral comparison was run.
+
+### First source review (2026-12-27, earlier revision)
+
+A learner who remembers where the car is parked today may still have a poor strategy for finding a space tomorrow. The fourth-edition memory chapter uses that distinction to test what rapid learning preserves and what gets lost when each new case overwrites the last. The first revision recorded the task, the competing explanations and the comparison that can distinguish them. The demonstration guide makes the link to a model explicit. For instance, a reward received after the last recorded value estimate cannot tell us how the next estimate changed.
 
 The [source review](fidelity-ledger/source-review-2026-12-27.md) traces the revisions to passages in 18 supplied texts and five original online works. The [allocation review](fidelity-ledger/allocation-2026-12-27.md) compares each reference with its proposed range and the chapter-based estimate where applicable. The 23 works support one expert and an optional demonstration guide.
 
@@ -325,7 +331,7 @@ Built with [`books-to-skill-refs`](https://github.com/ariel-lee-1023/Books-to-Sk
 
 Strong on perception and attention, memory systems, PFC/BG executive function, language, reinforcement learning, sequential-sampling decision models, network/connectome analysis, ERP/EEG temporal dynamics, computational psychiatry, fMRI methodology, mechanistic explanation standards, neural encoding/decoding and information theory, causal identification, ERP acquisition and measurement, neural resource tradeoffs, predictive regulation, and the relation between sustained performance, recovery, and participation.
 
-Coverage is thinner for MEG source modelling, naturalistic large-scale datasets and recent deep-learning models of cognition. The newest dated full volume is from 2024. Selected supplements extend through 2025, and online courses may change independently. For claims beyond that coverage, identify the missing evidence and check primary sources. State which findings alter the conclusion.
+Coverage is thinner for MEG source modelling, naturalistic large-scale datasets and recent deep-learning models of cognition. The newest dated full volume is from 2024. Selected supplements extend through 2025. The online scanner harmonization chapter draws on a 2026 course. Live course material may change independently. For claims beyond that coverage, identify the missing evidence and check primary sources. State which findings alter the conclusion.
 
 ## License
 

@@ -29,6 +29,8 @@ All learning rates receive the same [reward sequence](../demos/data/rewards.csv)
 
 Check the order of events with $\alpha=0.25$ and rewards $(1,0)$. The values are $0.5, 0.625, 0.46875$. The two reports have means $0.5$ and $0.625$. Changing the final reward to 1 changes the last value to $0.71875$ but leaves the likelihood of those reports unchanged at every candidate learning rate. Detecting that update would require another observation.
 
+**Read the recovery comparison carefully.** In the supplied run with seed 23, the informative condition (120 trials, noise SD 0.08) gave a mean absolute grid-estimation error of about 0.0101. The short and noisy condition (12 trials, SD 0.35) gave about 0.1363. Both sample length and noise changed, so this difference cannot measure the contribution of either change alone. In the constant condition the negative log likelihood had range zero. A grid routine returning its first minimum would still supply a number there.
+
 ### Evidence accumulation
 
 Question: how can drift, boundary, and starting point alter choices and RT distributions?
@@ -39,6 +41,8 @@ In [the simulation](../demos/models.py), the deadline applies to accumulation. A
 
 Unfinished trials receive choice 0 and missing RT. Histograms show fractions of **all** trials, with censoring reported; finished-only RT summaries are labelled. Compare steps 0.004, 0.002, and 0.001 s against continuous-time no-deadline results for $X_0=0$: $P(+)=[1+\exp(-2va/s^2)]^{-1}$ and $E[T]=a\tanh(av/s^2)/v$, with limit $a^2/s^2$ at $v=0$. Finite deadlines, sampled crossings, and Monte Carlo variation limit agreement. A reproduced pattern is not identification of a biological mechanism.
 
+**Check the denominator.** In the wider-boundary run (seed 17, 5 s horizon), 2,921 of 4,000 trials reached the upper boundary and 169 were unfinished. The upper share of all trials was 0.73025. Restricting the denominator to 3,831 finished trials gives about 0.76246. The second proportion is conditional on finishing. The separate resolution check uses 8,000 trials at each step and a 12 s horizon. Its Monte Carlo error bars concern sampling variability at a given step size. They do not correct the discretization error.
+
 ### Signal convolution and timing
 
 Question: does response overlap prevent estimating a particular contrast?
@@ -48,3 +52,5 @@ $x_j(t)=\int u_j(\tau)h(t-\tau)d\tau$ maps input $u_j$ through an assumed linear
 Fixed blocks and jittered events each supply 30 input-area units per condition, but their temporal structures differ; this is not an experiment isolating jitter. A deliberately confounded schedule duplicates the two condition columns. Examine both $c=(1,-1,0)$ and $c=(1,1,0)$. A contrast is estimable when $c$ lies in the row space of $X$; only then report $\operatorname{Var}(c^T\hat\beta)=\sigma^2\|c^TX^+\|^2$. Here $X^+$ is the Moore-Penrose pseudoinverse. Duplicate columns destroy A-B estimation but preserve A+B. A near-confounding series shows large finite variance before exact non-estimability. Numerical rank tolerance is not a threshold for scientifically useful precision. Real studies need appropriate HRFs, nuisance regressors, temporal filtering, noise covariance, and contrast-specific evaluation; jitter is not always superior.
 
 Try to distinguish two coefficient vectors, $(3,0,0)$ and $(0,3,0)$. With identical condition columns they predict the same response at every sample. Both sums are 3, yet the differences are $+3$ and $-3$. A pseudoinverse can return a particular split even though the observations cannot choose between these two accounts.
+
+**Approaching coincidence.** The [timing demonstration](../demos/run.py) replaces column B by A + ε(B − A). In the seeded jittered design, reducing ε from 1 to 0.01 changes the calculated variance of the difference from about 0.44 to about 17,989 even though rank remains three. At ε = 0 the rank drops to two and the output leaves that variance undefined. These are calculations under the demonstration’s known-noise model. They measure neither an experimental effect nor the quality of a behavioral explanation.

@@ -1,0 +1,839 @@
+{
+  "date": "2026-12-27",
+  "scope": "Editorial cross-checks of framing and attribution after the second source review. These windows include repeat readings of the same normalized documents. They are outside the source allocation calculation and are not a measure of additional coverage. Keys resolve in reading-ledger.json. Line ranges refer to individual documents and are inclusive. Character offsets are zero-based, end-exclusive within the normalized range.",
+  "screen": "Selected author, chapter and book lead-ins followed by reporting verbs. Manual inspection also included nearby overstatement, unsupported lists and ambiguous attribution. This targeted search does not certify all prose.",
+  "initial_reporting_phrases": 18,
+  "revised_reporting_phrases": 1,
+  "retained": {
+    "file": "references/reference-oreilly-comp-cog-neuro.md",
+    "line": 145,
+    "audit_record": "control-01",
+    "reason": "Exact audited statement of the Stroop and A-not-B implementations. The mechanisms are scoped to particular models."
+  },
+  "references_examined": 24,
+  "references_changed": 16,
+  "changes": [
+    {
+      "file": "references/reference-beilock-body-knows-mind.md",
+      "lines": [
+        97
+      ],
+      "prior_sha256": "914db813e28417d56dc9509e7cbbc2dd932023fb4ddcecd6c4c626b67f2593db",
+      "reviewed_sha256": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00"
+    },
+    {
+      "file": "references/reference-byrne-neuroscience-online.md",
+      "lines": [
+        59,
+        69,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        177
+      ],
+      "prior_sha256": "d6fa5540d25aa21f7474a9f550a74762e6fda87fbca31cf58d15f0cc928dd878",
+      "reviewed_sha256": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a"
+    },
+    {
+      "file": "references/reference-dayan-abbott-theoretical-neuroscience.md",
+      "lines": [
+        107
+      ],
+      "prior_sha256": "f2bca811a6f900f3f0c2030b08ce7c8dd462b07b020bc23e7f84d037eea2a133",
+      "reviewed_sha256": "3c7b42001353b1779982b8107cd7ab54bfc50a4094c7632ca6ef1bd50138ef94"
+    },
+    {
+      "file": "references/reference-dehaene-how-we-learn.md",
+      "lines": [
+        51,
+        82
+      ],
+      "prior_sha256": "546f776449949de823bdab4e714379d119b9ffed6646a694c8188b94ed8f3195",
+      "reviewed_sha256": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f"
+    },
+    {
+      "file": "references/reference-dehaene-number-sense.md",
+      "lines": [
+        20,
+        55
+      ],
+      "prior_sha256": "a8e8b5774869bcf7c7fb20c6dba75ae2c3ea7e995eded656b6120019975376b2",
+      "reviewed_sha256": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429"
+    },
+    {
+      "file": "references/reference-dehaene-reading-brain.md",
+      "lines": [
+        20,
+        52
+      ],
+      "prior_sha256": "b554060ccdff42808770419af89d3da6404709279caa00a53d2a5e57ecf17704",
+      "reviewed_sha256": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60"
+    },
+    {
+      "file": "references/reference-fornito-brain-network-analysis.md",
+      "lines": [
+        23,
+        127,
+        130,
+        135
+      ],
+      "prior_sha256": "72483281d4490d985043833aa84a2767c61b52068e7c28ca04785c9c8908b6c1",
+      "reviewed_sha256": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2"
+    },
+    {
+      "file": "references/reference-forstmann-model-based-cogneuro.md",
+      "lines": [
+        95,
+        130
+      ],
+      "prior_sha256": "9c69e2527c55a47706ee00440b5801a2615fb775ef651edeea4167f1056fd7f8",
+      "reviewed_sha256": "9cea0515823ed1a7114850d63c2391d90bbecde34b1f2f98e39c5a04345aafd8"
+    },
+    {
+      "file": "references/reference-hernan-robins-causal-inference.md",
+      "lines": [
+        144,
+        155
+      ],
+      "prior_sha256": "27690a4e68318bd3395a19b198d0ce388972b0d8c994e5a9a4d315b079936714",
+      "reviewed_sha256": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb"
+    },
+    {
+      "file": "references/reference-kappenman-luck-erp-components.md",
+      "lines": [
+        82,
+        86,
+        93,
+        95,
+        96,
+        98,
+        99,
+        101,
+        132,
+        133
+      ],
+      "prior_sha256": "df68775e9165e6e4cdfefb8d321be446f127de1206072c8bc96c1f3fb0c65ce2",
+      "reviewed_sha256": "f581a6c650fda9bddd1b1fb49e87a56a4f6110c8315db774aefb560d8a67c12f"
+    },
+    {
+      "file": "references/reference-klingberg-overflowing-brain.md",
+      "lines": [
+        75,
+        99
+      ],
+      "prior_sha256": "1f78272c1ac17d583631bc1b15fa6e73d07348bd8fcee445209c4f98bef8f3cb",
+      "reviewed_sha256": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3"
+    },
+    {
+      "file": "references/reference-luck-erp-technique.md",
+      "lines": [
+        39,
+        132,
+        162
+      ],
+      "prior_sha256": "a88d92d397637668fc45cd822996a41ba3b66a9763aac2e41cd02dd87d354474",
+      "reviewed_sha256": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231"
+    },
+    {
+      "file": "references/reference-oreilly-comp-cog-neuro.md",
+      "lines": [
+        129,
+        134,
+        138,
+        139,
+        146,
+        149,
+        153,
+        155
+      ],
+      "prior_sha256": "86cc1f0e87f9e203122b1ba9d832990e70e89df7aa03c9e0db7be51de7fa3148",
+      "reviewed_sha256": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13"
+    },
+    {
+      "file": "references/reference-series-computational-psychiatry.md",
+      "lines": [
+        21,
+        71,
+        80,
+        87,
+        98,
+        99,
+        104,
+        157
+      ],
+      "prior_sha256": "4e5811ee1f88e8e746e5f44aa43f4fd4965dcc30d69a143056e1895f8de427a4",
+      "reviewed_sha256": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746"
+    },
+    {
+      "file": "references/reference-sterling-laughlin-neural-design.md",
+      "lines": [
+        61,
+        66,
+        73,
+        105,
+        120,
+        122,
+        132,
+        163,
+        177,
+        180,
+        195
+      ],
+      "prior_sha256": "df0993272d31b6901f7a5cccaff75355616cfda92f2cbadf3fbf5de3f56c95a2",
+      "reviewed_sha256": "275e14e526714940a74fbe32ae811b07a14b99f915ef7d3a986577a351f2db08"
+    },
+    {
+      "file": "references/reference-stocco-explanatory-models.md",
+      "lines": [
+        108,
+        110
+      ],
+      "prior_sha256": "7f1299d0a9641ba318e79f341ba453e41e4eeb7cfebb089d342e4a2a17c94bef",
+      "reviewed_sha256": "502118b811fab18a409f829e3cc8c14076df309cbe7f373612d7b72d9b8e2974"
+    }
+  ],
+  "followup_windows": [
+    {
+      "key": "byrne9",
+      "first": 41,
+      "last": 41,
+      "offset": [
+        0,
+        574
+      ],
+      "sha256": "2015999a219ff49afefd584291f7d9c6bcce381c6c57bb65a6e6a16ffa48b10d",
+      "tokens": 143
+    },
+    {
+      "key": "byrne9",
+      "first": 50,
+      "last": 50,
+      "offset": [
+        288,
+        948
+      ],
+      "sha256": "3ce80e200b4352636a3c0a9e65cd844837e2191156fb679cb29370b377f789cd",
+      "tokens": 165
+    },
+    {
+      "key": "byrne9",
+      "first": 51,
+      "last": 51,
+      "offset": [
+        0,
+        540
+      ],
+      "sha256": "95a4f322b96df9f565badda4fd93fc5aabcfb5976af51b466610638f3cf7fef6",
+      "tokens": 135
+    },
+    {
+      "key": "byrne9",
+      "first": 54,
+      "last": 56,
+      "offset": [
+        0,
+        671
+      ],
+      "sha256": "9d77f3caeef3b131c355227aeacbb83d65a5490ab0b0a0e12690647eeb06b91c",
+      "tokens": 167
+    },
+    {
+      "key": "byrne_38",
+      "first": 94,
+      "last": 97,
+      "offset": [
+        0,
+        635
+      ],
+      "sha256": "7994a86e9564f1a50dceed040d1a2ee474d8967d10e35bcce7ea6b10dd3a9194",
+      "tokens": 158
+    },
+    {
+      "key": "byrne_42",
+      "first": 31,
+      "last": 33,
+      "offset": [
+        3,
+        753
+      ],
+      "sha256": "1c59948337b661afb2e01c9220836552de03924711f9ed6b5f27a67eb9ebfbfd",
+      "tokens": 187
+    },
+    {
+      "key": "number",
+      "first": 3262,
+      "last": 3278,
+      "offset": [
+        640,
+        1173
+      ],
+      "sha256": "af49e80f6bcbd9bfb99ce32f46ee54abb4a1ddca98e8b61f750dcc6207b77a96",
+      "tokens": 133
+    },
+    {
+      "key": "learn",
+      "first": 433,
+      "last": 437,
+      "offset": [
+        1720,
+        2540
+      ],
+      "sha256": "608d355874c22719e031d369c6f666cbb21927126b26eab4eabef9f51ccba618",
+      "tokens": 205
+    },
+    {
+      "key": "oreilly7",
+      "first": 147,
+      "last": 147,
+      "offset": [
+        397,
+        1126
+      ],
+      "sha256": "0643f5fbc0b34157b2a971f89ddf29f42c212a9024a723c1830c32bf4b9abb4c",
+      "tokens": 182
+    },
+    {
+      "key": "oreilly10",
+      "first": 173,
+      "last": 173,
+      "offset": [
+        49,
+        643
+      ],
+      "sha256": "01a170a72a6570a6feb71fd427f252ee3b23d21afa10b8645614c5b4e24ec5a9",
+      "tokens": 148
+    },
+    {
+      "key": "byrne9",
+      "first": 41,
+      "last": 42,
+      "offset": [
+        252,
+        802
+      ],
+      "sha256": "b84975ba96048e544b225adc21c2d3b97f42c8d562bd53e35e97a52dcb0c52df",
+      "tokens": 137
+    },
+    {
+      "key": "byrne9",
+      "first": 52,
+      "last": 52,
+      "offset": [
+        0,
+        277
+      ],
+      "sha256": "ed5a2f5a58b109b1666d00318f5bcac9dbdd39bb392879a2b203e13166a7d8d1",
+      "tokens": 69
+    },
+    {
+      "key": "kappenman",
+      "first": 9537,
+      "last": 9538,
+      "offset": [
+        947,
+        1477
+      ],
+      "sha256": "b265f7458ec304796917a221c5f980aba6146c624baff73bcff788419a0084af",
+      "tokens": 132
+    },
+    {
+      "key": "kappenman",
+      "first": 6980,
+      "last": 6983,
+      "offset": [
+        0,
+        672
+      ],
+      "sha256": "d94be8700ccba938c3ac08ee4090e2c175c774dd4122af220c6c73a667a09c9a",
+      "tokens": 168
+    },
+    {
+      "key": "design",
+      "first": 5696,
+      "last": 5714,
+      "offset": [
+        824,
+        1594
+      ],
+      "sha256": "61d07d06feb648d74bf71081416802c684584ab2cd54d88cc3ebe4f6c6b9ec43",
+      "tokens": 192
+    },
+    {
+      "key": "design",
+      "first": 8824,
+      "last": 8840,
+      "offset": [
+        0,
+        729
+      ],
+      "sha256": "316374a1fefcbad6409710108e4bcf7d4d793d2f697c24a538bad909d27646ec",
+      "tokens": 182
+    },
+    {
+      "key": "series",
+      "first": 1217,
+      "last": 1227,
+      "offset": [
+        989,
+        1759
+      ],
+      "sha256": "98cf075e446f67a6ec9f25149df86ed8fb65bcfec7cd6b0fe92c2b4625f8dd41",
+      "tokens": 192
+    },
+    {
+      "key": "series",
+      "first": 2122,
+      "last": 2141,
+      "offset": [
+        535,
+        1245
+      ],
+      "sha256": "0b5abaa14b3f7dbf52ab08873001ea81031f2235305a8b7ca411e26f6729dc8c",
+      "tokens": 177
+    },
+    {
+      "key": "fornito",
+      "first": 19108,
+      "last": 19117,
+      "offset": [
+        65,
+        716
+      ],
+      "sha256": "5b4c8c6c230d114c5dcb10b1613cff941b7a2405cf0bec6ead997bf30c8cd487",
+      "tokens": 162
+    },
+    {
+      "key": "series",
+      "first": 1794,
+      "last": 1809,
+      "offset": [
+        73,
+        1098
+      ],
+      "sha256": "f4c15d1eb0b4518cac4263f8355c2ed3f9889baf851af84785817d50fa956a2a",
+      "tokens": 256
+    },
+    {
+      "key": "series",
+      "first": 1807,
+      "last": 1811,
+      "offset": [
+        77,
+        651
+      ],
+      "sha256": "d067751427bfddbff51cdaabbd1307dda5dbd8ea4421cff2d293454af0343e2d",
+      "tokens": 143
+    },
+    {
+      "key": "series",
+      "first": 2131,
+      "last": 2146,
+      "offset": [
+        0,
+        400
+      ],
+      "sha256": "757b54bd9c9ebedd19f461ed8d4ea2b24ef60c88d0ce019347da9d0ec24b4be3",
+      "tokens": 100
+    },
+    {
+      "key": "series",
+      "first": 2131,
+      "last": 2157,
+      "offset": [
+        0,
+        1097
+      ],
+      "sha256": "e4fe26ec2cec093758acf544a78346bec430fa6ebe607560f42c5cecab18bedc",
+      "tokens": 274
+    },
+    {
+      "key": "series",
+      "first": 2158,
+      "last": 2168,
+      "offset": [
+        266,
+        1006
+      ],
+      "sha256": "4eb3d3543b590b2e020a5b1066a691c0e4100fd88ada899212272e68e15282f1",
+      "tokens": 185
+    },
+    {
+      "key": "kappenman",
+      "first": 10454,
+      "last": 10462,
+      "offset": [
+        3235,
+        4042
+      ],
+      "sha256": "7a7f03038091f358bf8e79c38662a39bca726eddba7c87a9411f4d80f38f337b",
+      "tokens": 201
+    },
+    {
+      "key": "kappenman",
+      "first": 10460,
+      "last": 10468,
+      "offset": [
+        4423,
+        5108
+      ],
+      "sha256": "3d3a824b8d9277fcad6f7524038cc44aa1ec3b57c0366a0f74134a3913665303",
+      "tokens": 171
+    },
+    {
+      "key": "kappenman",
+      "first": 9590,
+      "last": 9596,
+      "offset": [
+        463,
+        1106
+      ],
+      "sha256": "823fe5376f5a9c175287c068f97394287dfec0550580a98706233d5003bb84d1",
+      "tokens": 160
+    },
+    {
+      "key": "oreilly10",
+      "first": 69,
+      "last": 71,
+      "offset": [
+        0,
+        745
+      ],
+      "sha256": "1eb67be5db96b8c76480178aff9ea9961960a6e25f40665023091ea8078e465a",
+      "tokens": 186
+    },
+    {
+      "key": "oreilly10",
+      "first": 149,
+      "last": 205,
+      "offset": [
+        6212,
+        6814
+      ],
+      "sha256": "40f87f140019803c916d7d400e386f934bcaaf50f7766f1588e220c9edf28ad9",
+      "tokens": 150
+    },
+    {
+      "key": "design",
+      "first": 2106,
+      "last": 2127,
+      "offset": [
+        0,
+        1003
+      ],
+      "sha256": "992097626d7428fe8a4914e568f9384a792a21ef3be99ae7e9909e3ef7079104",
+      "tokens": 250
+    },
+    {
+      "key": "kappenman",
+      "first": 10422,
+      "last": 10429,
+      "offset": [
+        0,
+        694
+      ],
+      "sha256": "8065eff2ba935415da023c256a2f7219317a580fd0df04d45b227f640feb00b1",
+      "tokens": 173
+    },
+    {
+      "key": "oreilly10",
+      "first": 67,
+      "last": 67,
+      "offset": [
+        315,
+        1095
+      ],
+      "sha256": "44d67f1547886539529c59e2ff2ce9c474e50cc4ca01f2200c52337a456452b0",
+      "tokens": 195
+    },
+    {
+      "key": "oreilly10",
+      "first": 189,
+      "last": 194,
+      "offset": [
+        120,
+        856
+      ],
+      "sha256": "0e5bde1a10a534e6951f017b29e396a70aa763cae761a2114460f06d3309b85a",
+      "tokens": 184
+    },
+    {
+      "key": "oreilly10",
+      "first": 191,
+      "last": 217,
+      "offset": [
+        1385,
+        1965
+      ],
+      "sha256": "2071e31445a36fcf08f735c7257d4892ad0a93d7ffd14055a2fe37ad778752ed",
+      "tokens": 145
+    },
+    {
+      "key": "design",
+      "first": 2112,
+      "last": 2134,
+      "offset": [
+        33,
+        777
+      ],
+      "sha256": "f19d59278ecb0066655a703bb6a8f97985e529f9d1e87e2d2ab9a2f982f9f990",
+      "tokens": 186
+    },
+    {
+      "key": "oreilly10",
+      "first": 3,
+      "last": 8,
+      "offset": [
+        2511,
+        3281
+      ],
+      "sha256": "346ecfb5119b05e1dfe2d515b5e41d8e86a8902664653152f10d29b766183097",
+      "tokens": 192
+    },
+    {
+      "key": "oreilly10",
+      "first": 95,
+      "last": 95,
+      "offset": [
+        324,
+        1162
+      ],
+      "sha256": "2e0b2be72bd95e57b2e55518fe258e1071b2a70c6bc287a5dd13c65fc3ca9eaf",
+      "tokens": 209
+    },
+    {
+      "key": "oreilly10",
+      "first": 161,
+      "last": 163,
+      "offset": [
+        598,
+        1205
+      ],
+      "sha256": "b2487d11f007e7ca7fbe33fc73acfff902ab7dec7509f4057eb610d2d18e35bc",
+      "tokens": 151
+    },
+    {
+      "key": "byrne9",
+      "first": 40,
+      "last": 40,
+      "offset": [
+        0,
+        796
+      ],
+      "sha256": "116327c30d4f2d1a37bb360d46d1e762c57d7e4005ef60d98ce54fc9da6be26a",
+      "tokens": 199
+    },
+    {
+      "key": "byrne9",
+      "first": 43,
+      "last": 50,
+      "offset": [
+        0,
+        521
+      ],
+      "sha256": "1e4aeb1672e03f5d82e6740512e07219365d980b4ecc5319fbf01108f3a77d5e",
+      "tokens": 130
+    },
+    {
+      "key": "series",
+      "first": 1761,
+      "last": 1778,
+      "offset": [
+        1080,
+        1755
+      ],
+      "sha256": "4bb313ed466ae7c3faac4e66ce8291a975cd1e3a288afdfdf4aff500ce854238",
+      "tokens": 168
+    },
+    {
+      "key": "fornito",
+      "first": 18614,
+      "last": 18648,
+      "offset": [
+        1117,
+        2060
+      ],
+      "sha256": "a250fb8729e65f08d51826267f0ccf89557da15012622d57cb5a4d6d0fa2a1d6",
+      "tokens": 235
+    },
+    {
+      "key": "fornito",
+      "first": 18710,
+      "last": 18722,
+      "offset": [
+        271,
+        921
+      ],
+      "sha256": "89540c575621867dd8374664cf380b500fad2bc37426784eef81da520d2b1afb",
+      "tokens": 162
+    },
+    {
+      "key": "series",
+      "first": 1737,
+      "last": 1741,
+      "offset": [
+        711,
+        1908
+      ],
+      "sha256": "bc3877723874fb1dc405a44a36711faade4ffee509afba6fa714a102a6836cc4",
+      "tokens": 299
+    },
+    {
+      "key": "series",
+      "first": 2131,
+      "last": 2149,
+      "offset": [
+        72,
+        802
+      ],
+      "sha256": "c33d066f9653e920cedc624d95c3fff1d948d66fdb5b77a6931e1c689bd45bcb",
+      "tokens": 182
+    },
+    {
+      "key": "oreilly10",
+      "first": 191,
+      "last": 194,
+      "offset": [
+        256,
+        841
+      ],
+      "sha256": "3baf35f815879089f8a1f4969cb72a2b3a62151364a573f0bde32233ca33802f",
+      "tokens": 146
+    },
+    {
+      "key": "overflow",
+      "first": 691,
+      "last": 694,
+      "offset": [
+        576,
+        1114
+      ],
+      "sha256": "9a7c13e50f8e7fcf94e3a07071ec69d51457ee47393642194962af14b5426720",
+      "tokens": 134
+    },
+    {
+      "key": "series",
+      "first": 1583,
+      "last": 1596,
+      "offset": [
+        216,
+        907
+      ],
+      "sha256": "abdd60fe1291b4dffe52ea80465c59406f1b7e66eb71387d15ea0ab996018bda",
+      "tokens": 172
+    },
+    {
+      "key": "design",
+      "first": 6250,
+      "last": 6256,
+      "offset": [
+        281,
+        804
+      ],
+      "sha256": "012cc8d4dcc63ceb8fd0518fe3b1ce21459a76912271d5d79400d514b82d5a70",
+      "tokens": 130
+    },
+    {
+      "key": "number",
+      "first": 3516,
+      "last": 3525,
+      "offset": [
+        127,
+        531
+      ],
+      "sha256": "99a1cca36e1bc5edd84de5b46a4827ff5ec158c0483bc72d5cb0cd6b3e1becf0",
+      "tokens": 101
+    },
+    {
+      "key": "luck",
+      "first": 4446,
+      "last": 4462,
+      "offset": [
+        0,
+        582
+      ],
+      "sha256": "68b325d4ef8e3950c3cb332cf6e1d7932e388524497049a2539e93eaca1c1ab0",
+      "tokens": 145
+    },
+    {
+      "key": "reading",
+      "first": 743,
+      "last": 751,
+      "offset": [
+        0,
+        730
+      ],
+      "sha256": "f81583a7e5e6c65ae394a32b59360ec865b10d484c4d5843a9ba16a04dd1fdb2",
+      "tokens": 182
+    },
+    {
+      "key": "body",
+      "first": 1270,
+      "last": 1278,
+      "offset": [
+        0,
+        477
+      ],
+      "sha256": "c4d78a00a8d15fc14def087264954ebef5beb31302b202053b0a66cebeb2caa0",
+      "tokens": 119
+    },
+    {
+      "key": "fornito",
+      "first": 18714,
+      "last": 18720,
+      "offset": [
+        88,
+        575
+      ],
+      "sha256": "d5b3d9d1118d9e4deb4e1fa6dabd9c8643057ba774d5718650a99bf4eef7661b",
+      "tokens": 121
+    },
+    {
+      "key": "series",
+      "first": 2132,
+      "last": 2132,
+      "offset": [
+        0,
+        747
+      ],
+      "sha256": "501f4b6235d718331a9b511e27a34d4f363a7c35f8831f8cc8f0c832c789c0ca",
+      "tokens": 186
+    },
+    {
+      "key": "series",
+      "first": 2116,
+      "last": 2116,
+      "offset": [
+        0,
+        395
+      ],
+      "sha256": "806a490428e779ccf3b6d28e41da1639a7d50f60aea54e6be4710148ba552f70",
+      "tokens": 98
+    },
+    {
+      "key": "series",
+      "first": 1610,
+      "last": 1610,
+      "offset": [
+        0,
+        698
+      ],
+      "sha256": "23489f8280302331955cd077f1ab6c10498adfc29c2b606460fdd8b0d69db149",
+      "tokens": 174
+    },
+    {
+      "key": "series",
+      "first": 2090,
+      "last": 2095,
+      "offset": [
+        0,
+        978
+      ],
+      "sha256": "3c22dca26a881c93ffef1909f14df96254533d41fefbde20781b859110d8e04b",
+      "tokens": 244
+    }
+  ]
+}

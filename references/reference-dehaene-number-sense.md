@@ -17,7 +17,7 @@ The **accumulator metaphor** models an event sequence by incrementing a continuo
 
 **Numerical distance effect:** nearby magnitudes are generally harder to discriminate than widely separated magnitudes under comparable conditions. **Numerical size effect:** for a fixed absolute difference, discrimination tends to become harder as the magnitudes increase. A **ratio effect** captures the interaction: 8 versus 9 is harder to separate than 1 versus 2, despite the same absolute difference. These behavioral patterns constrain representation and decision together; they do not uniquely identify a neural code.
 
-**Mental compression / logarithmic number line:** the book interprets these effects through a compressed representation of larger quantities. In an explicitly illustrative logarithmic code, x(n)=log(n), equal ratios have equal separations: log(2)-log(1)=log(8)-log(4). This mathematical identity shows the prediction of that code. It does not prove that every number task uses a logarithmic axis. A linear code with noise increasing with magnitude can produce related ratio-dependent behavior; model comparison needs predictions that distinguish such alternatives, not the label “Weber's law” alone.
+**Compression of large numbers (Ch 3).** One account places large quantities closer together on a mental scale. A logarithmic code makes this idea precise. If x(n) = log(n), then log(2) − log(1) = log(8) − log(4). Equal ratios occupy equal distances, so doubling a quantity spans the same interval at either end. A linear scale with noise increasing in proportion to magnitude can also produce ratio-dependent performance. The comparison of 8 with 9 therefore leaves open whether the scale compresses or the estimates grow more variable.
 
 **How to test numerosity:** vary numerical ratio while balancing or varying dot size, total occupied area, density, contour, and display duration. In sequential displays, also consider event rate and total duration. Some visual quantities are mathematically related, so a single matched pair does not eliminate every cue; use multiple stimulus sets and examine cue congruency. Limit counting where approximate discrimination is the target. Analyze accuracy and response time alongside sensory, attentional, and response-selection demands.
 
@@ -30,6 +30,8 @@ The **accumulator metaphor** models an event sequence by incrementing a continuo
 
 Animal quantity behavior undermines equating every numerical operation with human language. It does not show command of exact integers, place value, algebra, or human-like subjective concepts. A conditioned choice of the larger food set can be useful evidence, but quantity, volume, reward expectation, and learned associations remain alternatives to isolate.
 
+**Look at the whole distribution (Ch 1, Figure 1.3).** In Mechner’s lever task, the rat makes a series of responses on one lever before switching to another. The distribution moves with the number required for a successful switch. It also spreads out as that number increases. The first observation suggests sensitivity to the requirement. The second constrains the precision of whatever guides the switch. A single success at four leaves both the degree of variability and the possible contribution of elapsed time unresolved.
+
 **Number-selective responses** can support a candidate representation when selectivity generalizes over relevant stimulus changes. The original book's early neural reports and models are historical evidence, not a complete account of modern single-neuron numerosity research. A response tuned to a stimulus set is not sufficient evidence that the animal uses that code for its decision.
 
 ### Chapter 2 — Babies who count: early competence and inference limits
@@ -38,6 +40,8 @@ Animal quantity behavior undermines equating every numerical operation with huma
 **Competence versus task performance:** failure in a verbal conservation question may depend on language, response interpretation, memory, or inhibition as well as quantity knowledge. These findings challenge an interpretation of Piaget that makes young children devoid of numerical competence. Rejecting a demanding task as a pure measure does not establish an adult-like concept in the infant.
 
 **Habituation/dishabituation:** reduced looking at repeated displays and renewed looking after a change can indicate discrimination. **Violation of expectation:** longer looking at an outcome after hidden additions/removals can constrain expectations about objects or quantities. Neither measure is a spoken assertion of an arithmetic equation. Alternative interpretations include novelty, continuous visual properties, object identity, attention, and memory for individual objects.
+
+The two-to-three change in “Younger and Younger” illustrates why a single display pair is weak evidence. A fixed arrangement makes a change in the outline as reliable as a change in number. With different objects photographed at different distances, or moving shapes that briefly occlude one another, no single familiar picture supplies the answer. Detecting the change across displays strengthens the abstraction claim. Small sets can still be tracked by following individuals, quite apart from estimating a large collection.
 
 The original edition concentrates on small sets and explicitly warns against turning infant evidence into claims about reading digits or early symbolic arithmetic lessons. It also raises larger-ratio discrimination as a then-unresolved possibility. Do not repeat its period-specific “not yet tested” statement as a current fact; see the later check below.
 
@@ -48,7 +52,9 @@ The original edition concentrates on small sets and explicitly warns against tur
 
 The **SNARC effect — Spatial-Numerical Association of Response Codes** is a relation between numerical magnitude and response side, classically faster left responses for relatively small numbers and right responses for relatively large numbers in some tasks/populations. Reported effects occur even when magnitude is not the explicit task, such as parity classification.
 
-**Relative magnitude matters:** the same digit can act as relatively large in one stimulus range and relatively small in another. **Response location matters:** crossing hands can distinguish a spatial response code from hand identity. **Cultural experience matters:** the book's right-to-left-reading comparison cautions against treating a left-to-right number line as a universal biological constant. The book supports a spatial metaphor; the effect does not locate a literal line of neurons or uniquely settle the source of spatial associations.
+**What carries the spatial association?** Changing the stimulus range can turn the same digit from a relatively large value into a relatively small one. Crossing the hands separates response location from hand identity. Comparison with right-to-left readers raises a third possibility, that reading habits shape the direction of the association. A spatial response pattern supports a spatial description of behavior while leaving its origin and neural organization open.
+
+**Numerical interference without a numerical instruction (Ch 3, “Reflexive Access to Number Meaning”).** Henik and Tzelgov ask which of two digits is printed in larger type. The response is easier when the physically larger character is also the numerically larger one than when the two orders conflict. A measure of numerical access is thus available even when computing numerical order can only hinder the assigned task. This comparison crosses physical and numerical size. SNARC crosses relative magnitude and response side.
 
 **Numerical synesthesia** illustrates individual experiential associations; it does not establish that all people share a consciously visualized number line. **Intuition and formal probability** can diverge. An apparently even or random set can fit a person's compressed magnitude intuition while differing from a specified statistical sampling process. Define the distribution and scale before judging randomness.
 
@@ -58,6 +64,8 @@ The **SNARC effect — Spatial-Numerical Association of Response Codes** is a re
 **Place value** assigns a digit's contribution according to its position and the base. Reconstructed notation: for digits d_k in base b, n=Σ_k d_k b^k; for example, 328=3×100+2×10+8. Zero can mark an empty position. The notation changes what algorithms are convenient; knowing a digit's name does not establish understanding of its positional value.
 
 **Number-word syntax** varies across languages in transparency, length, and ordering. These differences can affect learning and working-memory demands. They do not establish an intrinsic intelligence hierarchy between language communities. Compare instructional history and task demands before attributing a population difference to grammar.
+
+**Why an empty place matters.** In “The Place-Value Principle,” the zero in 503 keeps five in the hundreds position while declaring that there are no tens. A blank can lose precisely the information that the two surviving signs leave undetermined. The later comparison using 25 takes the logic a step further. Twenty-five unit cubes and two bars of ten plus five units are equally valid quantities. Choosing to exploit the bars shows something that counting out the right total can hide. The number-language comparison concerns the accessibility of this organization. It cannot isolate language from every feature of schooling.
 
 **Labeling and exactness:** a learner must connect a stable verbal count sequence, one-to-one assignment of labels to objects, and the cardinal value of a completed count. Reciting number words is not sufficient evidence of cardinal understanding. Check transfer across arrangements and requests to produce a set, while taking language comprehension into account.
 
@@ -72,6 +80,8 @@ The **SNARC effect — Spatial-Numerical Association of Response Codes** is a re
 
 **Procedural bugs:** carrying, borrowing, alignment, and operation order can fail systematically. Identify the repeated transformation in worked solutions and test a contrasting problem. A numerical error is more informative when linked to the stage that generated it than when merely labeled “careless.” Source diagrams of subtraction are damaged in this transcription; exact illustrated bug patterns are not reproduced.
 
+For $7\times6$, Dehaene names two competitors, $7+6$ and $7\times5$. The first retains the operands but changes the operation. The second retains the table but substitutes a neighbor. Attributing both errors to weak multiplication knowledge loses the structure of the mistaken response. Repeated intrusion of the same neighbor would support a more specific account than an isolated wrong answer.
+
 **Meaningful fluency:** Dehaene favors connections among quantities, words, digits, and algorithms. Finger counting and derived-fact strategies can support these links rather than being dismissed as inherently immature. Practicing accurate retrieval can be useful, but mechanically suppressing all alternative strategies can sever computation from meaning.
 
 **Calculator use:** decide what the task is teaching. If the target is interpretation, modeling, or checking a result, a calculator can remove an irrelevant computation burden. If the target is understanding a particular algorithm or building a selected fluent operation, specify what practice must remain. Inherited drill routines should not be treated as sacred; this position does not establish that all fluency practice is harmful or that calculator use has no tradeoffs.
@@ -80,6 +90,8 @@ The **SNARC effect — Spatial-Numerical Association of Response Codes** is a re
 **Locator:** “Is Mathematical Talent a Biological Gift?,” “When Passion Produces Talent,” “Ordinary Parameters for Extraordinary Calculators,” “Recipes for Lightning Calculation,” “Talent and Mathematical Invention.”
 
 Calculating prodigies motivate a distinction between specialized knowledge/strategies and a globally faster mind. A familiar number structure, stored intermediate result, or efficient decomposition can reduce the work a problem requires. Performance may still scale with operation count and memory load. Extraordinary calculation does not entail extraordinary performance on unrelated tasks or mathematical creativity.
+
+**A calendar can reveal the route to an answer (Ch 6, p. 170).** In the reported comparisons, responses tend to slow as the requested date moves farther from the present. This is what one would expect if a calculator starts with a familiar date and steps through regularities to reach the requested one. Accuracy alone would be consistent with direct retrieval of a stored calendar page. The distance cost gives a reason to consider reconstruction, without fixing the exact sequence used by a given calculator.
 
 Sustained engagement and practice matter in this account, but no randomized decomposition of every person's talent is supplied. Biographical anecdotes cannot settle genetic contribution or promise that an identical regimen produces the same outcome in everyone. Distinguish fast calculation, deep mathematical insight, motivation, and opportunity.
 
@@ -90,11 +102,15 @@ Sustained engagement and practice matter in this account, but no randomized deco
 
 **Acalculia** can involve several different losses. Mr. N could compare quantities while exact verbal or numerical responses failed. Other cases show retained rote facts with disrupted quantitative understanding. Large lesions, comprehension demands and compensatory strategies complicate anatomical attribution.
 
+Mr. M’s difficulty with a small subtraction coexists with fluent production of many multiplication facts. Mrs. B’s losses, in contrast, include a familiar product, the alphabet and a learned prayer (Ch 8’s return to the Ch 7 cases). A vulnerability shared with other overlearned verbal sequences would have been invisible in an assessment restricted to arithmetic. The cases motivate comparisons across both operation and response format.
+
 **Test communication separately from recognition** (Ch 7, split-brain example, p. 182 and following). With a brief presentation, two digits shown in one visual half-field could be judged alike or different accurately. Splitting them between half-fields disrupted the comparison. Within a half-field a digit could even be matched to a set of dots. Failure on the split display therefore leaves room for intact recognition and quantity matching on each side. What changed was the need to combine information across sides.
 
 **Numbers have several meanings:** a year, telephone identifier, familiar date, and pure quantity may activate different knowledge. A patient may handle concrete time relations better than formally equivalent abstract arithmetic. Thus “semantic number knowledge” needs a specified sense, not an omnibus test.
 
 **Imaging contrasts:** multiplication can recruit verbal retrieval more than comparison, but a difficult multiplication may be solved by quantity-based derivation. Compare strategies and difficulty before interpreting a regional difference as operation specificity. PET/fMRI localization and electrophysiological timing constrain different parts of a processing account. The book's PET technical discussion is historical, not current acquisition guidance.
+
+**The author’s weak comparison signal (Ch 8).** Choosing the larger of digits from one to nine may have been too easy, and ample response time could dilute the measured activation. Interpreting a small parietal effect as evidence against quantity processing would overlook those possibilities. Contrasting multiplication directly with comparison reveals relative differences in lateralization. The contrast also differs in difficulty and opportunities for verbal retrieval, so it cannot assign an entire operation to one hemisphere.
 
 **Assessment logic, not diagnosis:** compare symbol recognition, spoken/written transcoding, nonsymbolic magnitude, exact fact retrieval, and procedural calculation with matched sensory and response demands. Look for within-person dissociations and trial-level errors. A profile guides further assessment; it does not by itself locate damage or diagnose developmental dyscalculia.
 
@@ -102,6 +118,8 @@ Sustained engagement and practice matter in this account, but no randomized deco
 **Locator:** “Is the Brain a Logical Machine?,” “Analog Computations in the Brain,” “When Intuition Outruns Axioms,” “Platonists, Formalists, and Intuitionists,” “The Construction and Selection of Mathematics.”
 
 Dehaene favors an account in which evolved intuitions and cultural construction help explain mathematical thought. He challenges a literal serial-computer picture of the brain and a naive inference from the felt reality of mathematical objects to their independent existence. This is his explanatory/philosophical position, not a neuroscientific disproof of Platonism.
+
+Ch 9 illustrates the distinction with the successor structure of the positive integers and the history of notation. A formal account specifies relations a number system must satisfy and how a proof can extend to every successor. A history of numerals asks why some representations were easier to read, abbreviate or extend. Replacing a cumbersome notation can transform the work of calculating without altering the validity of a result.
 
 Formal proof and psychological plausibility answer different questions. Explaining why an intuition feels compelling does not establish a theorem, and an intuitive error does not invalidate formal mathematics. Translate between informal quantity models and symbolic rules while preserving the domain and assumptions of each.
 
