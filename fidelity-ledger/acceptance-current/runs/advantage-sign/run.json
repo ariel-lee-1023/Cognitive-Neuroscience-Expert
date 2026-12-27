@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-stocco-explanatory-models.md"],
+  "read_scope": "Read the task and skill, then searched the supplied Stocco reference for reinforcement learning and reviewed the actor–critic passage in Part I, Chapter 1. Used its editorial mathematical clarification for the update rules.",
+  "calculations": "Computed 6 - 4 = 2 and checked in Python that three illustrative errors of 2 give cumulative sums 2, 4, 6 and running means 2, 2, 2.",
+  "unavailable": "The suggested Dayan–Abbott reference was absent from the supplied directory."
+}

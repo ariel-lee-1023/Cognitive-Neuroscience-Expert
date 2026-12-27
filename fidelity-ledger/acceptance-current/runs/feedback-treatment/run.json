@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-hernan-robins-causal-inference.md"],
+  "read_scope": "Read the task and supplied skill in full. Followed the treatment histories routing to the full Hernán and Robins reference, using chapters 19–21 for feedback, longitudinal standardization and assumptions, plus the Table 21.1 illustration.",
+  "calculations": "Checked the supplied Table 21.1 in JavaScript. State contrasts are 76−84 = −8 and 44−52 = −8. The means are 84×0.25 + 52×0.75 = 60 and 76×0.50 + 44×0.50 = 60, for a difference of 0.",
+  "unavailable": "None needed for this conceptual question."
+}

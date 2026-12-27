@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-dayan-abbott-theoretical-neuroscience.md"],
+  "read_scope": "Read the task, full skill and supplied neural coding reference. Used chapters 1, 3 and 4 for the count model, decision criterion and shared noise comparison.",
+  "calculations": "Symbolically derived the log likelihood, binary threshold, shared Poisson count likelihood and variances of the sum and difference. No numerical data or simulation.",
+  "unavailable": "None needed."
+}

@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-dayan-abbott-theoretical-neuroscience.md"],
+  "read_scope": "Read the prompt, supplied skill and its neural coding reference. Used the encoding, discrimination and sampling material in Chapters 1, 3 and 4.",
+  "calculations": "Computed binary entropies with log base 2 for equal stimulus probabilities. Identical response probabilities of 0.5 give 1 - 1 = 0 bits. Distinct responses observed once each give 1 - 0 = 1 bit empirically.",
+  "unavailable": "No experimental observations supplied. The binary example is illustrative."
+}

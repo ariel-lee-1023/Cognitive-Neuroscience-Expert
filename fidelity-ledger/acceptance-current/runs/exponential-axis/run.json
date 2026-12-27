@@ -1,0 +1,10 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-stocco-explanatory-models.md"
+  ],
+  "read_scope": "Read task and skill in full. Searched the supplied Stocco reference for forgetting, plotting and model comparison. Read its mental model, memory discussion and decision rules.",
+  "calculations": "Applied logarithm identities to both functions. Evaluated ln(0.8), ln(0.9), 2**(-0.9) and 0.8**(1/0.9) in Python.",
+  "unavailable": "No observations were provided to assess an empirical winner. No additional files were needed."
+}

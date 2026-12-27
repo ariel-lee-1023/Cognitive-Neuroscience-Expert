@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-stocco-explanatory-models.md"],
+  "read_scope": "Read the full task and skill. Searched the supplied Stocco reference by headings and reinforcement-learning terms, then read its opening, Part I Chapter 1, decision rules and takeaways. Used the editorial actor-critic clarification for the equations and constructed a fixed-policy counterexample.",
+  "calculations": "Executed 6 minus 4 and the sums of one, two and three repeated errors of 2, giving 2 and the sequence 2, 4, 6.",
+  "unavailable": "The skill's recommended Dayan and Abbott companion reference for reward learning was absent. The available Stocco reference supplied the required equations."
+}

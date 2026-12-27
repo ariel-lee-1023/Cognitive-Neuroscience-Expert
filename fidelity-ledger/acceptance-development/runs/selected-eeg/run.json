@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-hernan-robins-causal-inference.md"],
+  "read_scope": "Read the question and supplied skill, then the full causal inference reference selected for post-assignment selection. Applied the sections on randomized assignment, conditioning on colliders, censoring weights and positivity. The sensory sensitivity example is hypothetical.",
+  "calculations": "None.",
+  "unavailable": "None needed for this causal identification question."
+}

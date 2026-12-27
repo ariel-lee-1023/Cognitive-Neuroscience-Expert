@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md"],
+  "read_scope": "Read the full task and guide, applying the causal comparison, clinical evidence and currency sections to the requested protocol ranking and replication estimate.",
+  "calculations": "None. No trial data were supplied.",
+  "unavailable": "The linked reference files were absent from the assigned directory. No current clinical guidance, comparative trial reports or independent replication data were supplied."
+}

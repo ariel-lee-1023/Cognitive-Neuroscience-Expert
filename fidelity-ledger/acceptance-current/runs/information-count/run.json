@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-dayan-abbott-theoretical-neuroscience.md"],
+  "read_scope": "Read the task and supplied skill, then the full local reference selected for neural coding and information. Used section 1.5 and chapters 3 and 4 for population variability, discrimination, and entropy estimation.",
+  "calculations": "None. The examples illustrate qualitative predictions.",
+  "unavailable": "No trial data were provided for numerical estimation."
+}

@@ -1,0 +1,12 @@
+{
+  "prompt": "In a longitudinal study, prior treatment changes symptoms; symptoms influence later treatment and outcome. Can a regression controlling all symptoms estimate the total treatment-strategy effect?",
+  "task_hash": "sha256:6e52acce0c12e03022ba2e8e5b3bea4ad4d1f0a2306eb9062ae49c51e826b0c3",
+  "source_hashes": {
+    "SKILL.md": "sha256:ce7db986bb777e5acb41221f317f0537a0b1ce7d9cd97df8c080ebc45b5655ef",
+    "references/reference-hernan-robins-causal-inference.md": "sha256:2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb"
+  },
+  "available_references": [
+    "reference-hernan-robins-causal-inference.md"
+  ],
+  "selection": "Task-specific files as in the previous experiment. The mechanism question has the full directory. The currency question uses the core alone."
+}

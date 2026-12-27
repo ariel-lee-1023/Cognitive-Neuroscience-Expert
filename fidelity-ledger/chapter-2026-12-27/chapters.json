@@ -1,0 +1,883 @@
+{
+  "previous_commit": "aed0e3c2c047d0c769dccfa854d77c1feb7dd906",
+  "works": {
+    "63": {
+      "title": "The Nipraxis team — Practice and theory of brain imaging (online teaching text)",
+      "reference": "references/reference-brett-nipraxis.md",
+      "length": {
+        "previous": [
+          5698,
+          5895
+        ],
+        "revised": [
+          17054,
+          17454
+        ],
+        "sections": 67,
+        "depth": "study",
+        "type": "technical",
+        "estimate": 21576,
+        "comparison": [
+          19418,
+          23733
+        ],
+        "position": "below",
+        "previous_sha256": "c1036d8a03b814bc3420fda5da34648ed715707e5fb6514c6d6283ba58d6e322",
+        "revised_sha256": "a471a93273945761fe241e34ca4803ec247e39167586234a8b083b8a77d2b52d"
+      },
+      "scope": "Practice and theory of brain imaging, The Nipraxis team, English online textbook, site copyright 2022. The earlier Brett entry identifies the same course. The 27 December 2026 snapshot agrees with all 17 earlier HTML originals available for comparison. Every navigation list gives the introduction plus 67 lessons in seven groups of 1, 7, 14, 7, 15, 12 and 11. Row 00 covers the introduction. The ordinals follow navigation order. The 11 closing notes count as separate lessons. The public page title and team credit replace the descriptive catalog title in the reference.",
+      "gap": "The earlier account concentrated on a few procedures. It gave insufficient evidence for following a trial and a voxel from storage and timing through array operations, a design matrix and a family of tests. The separate effects of notebook state, imports, tests, slice timing, image coordinates, optimization and local anatomy were hard to recover. Most of the short array notes had no usable treatment.",
+      "result": "Checked the introduction and each lesson against the earlier reference. Combined related operations by task and linked all 68 pages where they matter. The revised reasoning distinguishes event clocks and response codes, one versus four dropped observations, masked arrays, residual and contrast scales, tail choice, multiplicity, optimization and anatomical correspondence. Reconstructed the local area 24 exercise using all three linked Vogt figures. Checked numerical examples and resolved conflicting statements against their worked operations. The evidence includes the limits of the anatomical prediction and the code and timing discrepancies recorded by lesson.",
+      "limits": "Bounded article passages from all 68 pages, including notebook output and equations, plus the three linked Vogt figures. Navigation, metadata and heading checks do not establish a reading of every line. No separate review of every external plot, interface screenshot, linked background text, data file or cited paper. Numerical checks reconstruct selected operations from the published values. No acquisition, full image analysis, registration rerun, anatomical tracing, installation test or current software validation. The 2022 date is the site copyright.",
+      "plan": [
+        14500,
+        18700
+      ],
+      "why": "Pre-draft plan from the verified seven-part contents, the first ten pages, and technical structure of the others. Allow about 1,650–2,200 body tokens for the practical argument and notebook state, 3,000–3,800 for image, mask and array semantics including the closing notes, 1,200–1,600 for imports, tests and documentation, 4,700–6,000 for hemodynamics, regression, contrasts and multiplicity, 3,100–4,000 for temporal and spatial alignment, and 850–1,100 for the local anatomy example and decisions. The prior runtime concentrated on a few lessons. The larger allocation restores missing mechanisms and failure conditions. The 19,418–23,733 whole-file guide treats many short demonstrations of the same operation as independent sections. Keep distinct operations together without the syntax drills, listings and old installation steps. Use bookrefs.tokens script density, separating headings and source indexes from body.",
+      "direct_review": "Reviewed the expository body of references/reference-brett-nipraxis.md against the lesson ranges below. Retained direct claims, named attributions, calculation-specific conditions and alternatives. The worked example ends with a comparison to make, since the lesson gives an exercise without a demonstrated anatomical verdict. The conditions and implementation discrepancies are recorded by lesson. The reference contains a linked discussion for each source page.",
+      "independent_checks": "Reconstructed representative calculations locally with NumPy 1.26.4 and SciPy 1.13.1. Checks included tip arithmetic and trial timing, reshapes and mask results, reductions, row centering, matrix products, seeded draws, shift-and-add convolution, HRF sampling, regression and residuals, group and paired contrasts, the nested F test, voxel standard error and tail, thresholds, staggered slice times, point transforms and inversion order. Image-derived outcomes and registration parameters are from the displayed notebook results.",
+      "chapters": [
+        {
+          "unit": "00 Practice and theory of brain imaging",
+          "where": "Introduction · intro.html · article blocks 1–4",
+          "ids": [
+            "N0001"
+          ],
+          "finding": "The introduction sets two linked aims, reasoning about how fMRI methods fail and organizing the analysis so that collaborators can examine it. The footer credits the Nipraxis team. The number of web pages comes from the navigation.",
+          "action": "retained",
+          "destination": "Challenging an imaging result"
+        },
+        {
+          "unit": "01 The problem and the plan",
+          "where": "The neuroimaging problem · the_problem.html · article blocks 3–22, 24–42, 44–93",
+          "ids": [
+            "N0002",
+            "N0003",
+            "N0004",
+            "N0005",
+            "N0030",
+            "N0031"
+          ],
+          "finding": "The familiarity of a lab convention differs from understanding how to rebuild the analysis. Hickey’s distinction, Feynman’s disclosure principle and the computational re-creation criterion of Buckheit and Donoho play different roles. No particular scanner change was established.",
+          "action": "expanded",
+          "destination": "Challenging an imaging result"
+        },
+        {
+          "unit": "02 Ode to code",
+          "where": "The tools · to_code.html · article blocks 2–13",
+          "ids": [
+            "N0006"
+          ],
+          "finding": "Repeated operations, conditional changes and moving heterogeneous inputs into a usable form motivate expressing the procedure in code. A sequence of unrecorded choices obscures that logic.",
+          "action": "expanded",
+          "destination": "Challenging an imaging result"
+        },
+        {
+          "unit": "03 Surviving the computer",
+          "where": "The tools · surviving_computers.html · article blocks 2–16",
+          "ids": [
+            "N0007"
+          ],
+          "finding": "Dividing keyboard control and observation and then exchanging roles can free attention for reasoning. The lecture note-taking comparison supplies an analogy, not evidence of a quantitative effect on programming accuracy.",
+          "action": "expanded",
+          "destination": "Challenging an imaging result"
+        },
+        {
+          "unit": "04 Our tools",
+          "where": "The tools · the_software.html · article blocks 2–26",
+          "ids": [
+            "N0008"
+          ],
+          "finding": "The notebook client sends work to a Python kernel. An interactive display, a code editor and an installation solve different problems. The distribution was a teaching choice conditioned by platform and colleagues.",
+          "action": "expanded",
+          "destination": "Tracking the computation behind a displayed value"
+        },
+        {
+          "unit": "05 Using Jupyter notebooks",
+          "where": "The tools · using_jupyter.html · article blocks 2–6, 17–51",
+          "ids": [
+            "N0009",
+            "N0010"
+          ],
+          "finding": "The 15% calculation concerns a tip alone. On the two prices the ungrouped expression returns 11.8875 and the grouped one 2.9625. The earlier description as a plausible bill obscured the check against a rough £3 estimate.",
+          "action": "corrected",
+          "destination": "Tracking the computation behind a displayed value"
+        },
+        {
+          "unit": "06 More on the Jupyter notebook",
+          "where": "The tools · more_on_jupyter.html · article blocks 2–10, 14–34",
+          "ids": [
+            "N0011",
+            "N0012"
+          ],
+          "finding": "Input and output indices pair executions. A busy kernel may allow interruption. Restarting discards variables and requires rebuilding the state.",
+          "action": "expanded",
+          "destination": "Tracking the computation behind a displayed value"
+        },
+        {
+          "unit": "07 Brisk introduction to Python",
+          "where": "The tools · brisk_python.html · article blocks 53–70, 89–107, 157–179, 205–218, 245–251, 336–346, 387–402, 422–458, 486–501, 509–528",
+          "ids": [
+            "N0013",
+            "N0014",
+            "N0015",
+            "N0016",
+            "N0017",
+            "N0018",
+            "N0019",
+            "N0020",
+            "N0021",
+            "N0022"
+          ],
+          "finding": "Assignment may alias a mutable list. A list slice creates a new outer list. The exclusive stop, branch control, return value and defaults determine which operation ran. Retain these analysis-relevant distinctions and omit the separate language survey and redundant syntax drills.",
+          "action": "expanded",
+          "destination": "Tracking the computation behind a displayed value"
+        },
+        {
+          "unit": "08 Installing on your computer",
+          "where": "The tools · installation.html · article blocks 2–17, 28–34, 44–64",
+          "ids": [
+            "N0023",
+            "N0024",
+            "N0025"
+          ],
+          "finding": "Keep the roles of NumPy, SciPy, Matplotlib, NiBabel and Git and the independent checks on interpreter, directory and environment. Omit platform-specific installation sequences and versions, which illustrate one course setup.",
+          "action": "compressed",
+          "destination": "Tracking the computation behind a displayed value"
+        },
+        {
+          "unit": "09 Using the pathlib module",
+          "where": "Images and code and images · pathlib.html · article blocks 2–19, 28–41, 45–62, 70–85",
+          "ids": [
+            "N0026",
+            "N0027",
+            "N0028",
+            "N0029"
+          ],
+          "finding": "A relative path depends on the current directory. Suffix replacement, raw bytes versus text, and materializing glob results affect what can be inspected. The directory listing and deletion example add no imaging mechanism.",
+          "action": "expanded",
+          "destination": "Paths, bytes and the image header"
+        },
+        {
+          "unit": "10 What is an image?",
+          "where": "Images and code and images · what_is_an_image.html · article blocks 2–19, 36–59, 63–91",
+          "ids": [
+            "N0032",
+            "N0033",
+            "N0034"
+          ],
+          "finding": "The uncompressed example inspects 352 bytes, reports sizeof_hdr 348 and decodes bytes 70–71 as a short with value 16. The loaded header shows float32, distinct from the empty data_type field. An arbitrary file offset cannot be inferred from the inspected prefix.",
+          "action": "expanded",
+          "destination": "Paths, bytes and the image header"
+        },
+        {
+          "unit": "11 Introduction to Numpy",
+          "where": "Images and code and images · numpy_intro.html · article blocks 20–31, 42–55, 74–103, 112–137",
+          "ids": [
+            "N0035",
+            "N0036",
+            "N0037",
+            "N0038"
+          ],
+          "finding": "Adding 4,000 ms to cumulative interstimulus times before dividing by the 2,000 ms scan interval recovers 3, 3.5, 4.75 and 5.5 scans. Use the printed array outputs, which show int64 for intervals despite a float64 gloss and an unrelated NameError.",
+          "action": "expanded",
+          "destination": "From trial intervals to events on the scanner clock"
+        },
+        {
+          "unit": "12 Boolean arrays",
+          "where": "Images and code and images · boolean_arrays.html · article blocks 2–8, 21–54",
+          "ids": [
+            "N0039",
+            "N0040"
+          ],
+          "finding": "The positive-latency mask singles out 427 and 369 ms among the first fifteen entries. Zero means no response in this file, so adding latency to every stimulus would create spurious response events.",
+          "action": "expanded",
+          "destination": "From trial intervals to events on the scanner clock"
+        },
+        {
+          "unit": "13 Two-dimensions, reshaping",
+          "where": "Images and code and images · reshape_and_2d.html · article blocks 11–23, 29–43, 52–81",
+          "ids": [
+            "N0041",
+            "N0042",
+            "N0043"
+          ],
+          "finding": "Column stacking pairs trials, while ordinary flattening of the first fifteen pairs interleaves their thirty entries. A single inferred length preserves the element count.",
+          "action": "expanded",
+          "destination": "Reading dimensions and displays"
+        },
+        {
+          "unit": "14 Arrays as images, images as arrays",
+          "where": "Images and code and images · arrays_and_images.html · article blocks 4–14, 22–39, 48–62, 67–72, 74–79",
+          "ids": [
+            "N0044",
+            "N0045",
+            "N0046",
+            "N0047",
+            "N0048"
+          ],
+          "finding": "Check row 8 of the printed 15 × 8 matrix and the dot of the letter against the indexing. The colormap changes a display, thresholding changes the values, and a histogram loses the spatial layout. Avoid an inconsistent bin-count gloss.",
+          "action": "expanded",
+          "destination": "Reading dimensions and displays"
+        },
+        {
+          "unit": "15 Three-dimensional arrays",
+          "where": "Images and code and images · arrays_3d.html · article blocks 9–16, 27–42, 49–63",
+          "ids": [
+            "N0049",
+            "N0050",
+            "N0051"
+          ],
+          "finding": "The two 4 × 3 input planes are recovered by fixing axis 2. The default display groups along axis 0. Distinguish printed blocks from the original stack.",
+          "action": "expanded",
+          "destination": "Reading dimensions and displays"
+        },
+        {
+          "unit": "16 Three-dimensional images, NIfTI",
+          "where": "Images and code and images · images_3d.html · article blocks 4–26, 32–48, 54–65",
+          "ids": [
+            "N0052",
+            "N0053",
+            "N0054"
+          ],
+          "finding": "The loaded 256 × 156 × 256 structural image has float32 storage and float64 computation. Slice shapes and the vertical flip concern this image. The 0–1,000 range limits an illustrative histogram only.",
+          "action": "expanded",
+          "destination": "Paths, bytes and the image header"
+        },
+        {
+          "unit": "17 Reshaping and three-dimensional arrays",
+          "where": "Images and code and images · reshape_and_3d.html · article blocks 7–19, 25–36, 40–50",
+          "ids": [
+            "N0055",
+            "N0056",
+            "N0057"
+          ],
+          "finding": "A 2 × 3 × 4 reshape of 0 through 23 leaves every fourth input in plane zero. The resulting six values were checked by calculation.",
+          "action": "expanded",
+          "destination": "Reading dimensions and displays"
+        },
+        {
+          "unit": "18 Indexing with Boolean arrays",
+          "where": "Images and code and images · boolean_indexing.html · article blocks 6–17, 28–38, 42–58",
+          "ids": [
+            "N0058",
+            "N0059",
+            "N0060"
+          ],
+          "finding": "Four of the six average scores exceed three. The same selector can recover labels from a positionally aligned array or specify the elements to replace in an assignment.",
+          "action": "expanded",
+          "destination": "Matching masks to axes"
+        },
+        {
+          "unit": "19 Boolean indexing with more than one dimension",
+          "where": "Images and code and images · boolean_indexing_nd.html · article blocks 13–24, 35–43, 54–60, 66–74, 79–97",
+          "ids": [
+            "N0061",
+            "N0062",
+            "N0063",
+            "N0064",
+            "N0065"
+          ],
+          "finding": "The opening symbolic rule starts the retained axes at N minus P, contradicting the later examples. The examples and independent NumPy check preserve the axes after the P matched ones. Results for the three masks are (2,3,2), (5,2), and (10,). Keep the demonstrated rule.",
+          "action": "corrected",
+          "destination": "Matching masks to axes"
+        },
+        {
+          "unit": "20 Working with four dimensional images, masks and functions",
+          "where": "Images and code and images · intro_to_4d.html · article blocks 3–39, 43–62",
+          "ids": [
+            "N0066",
+            "N0067"
+          ],
+          "finding": "Delayed array access, fixing time versus space, and averaging across the last axis lead to different objects. The code uses (42,32,19) consistently despite one prose reference to 43.",
+          "action": "expanded",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "21 Reshaping, 4D to 2D",
+          "where": "Images and code and images · reshape_and_4d.html · article blocks 19–40",
+          "ids": [
+            "N0068"
+          ],
+          "finding": "The spatial product 122,880 collapses the leading three axes, retaining all 173 entries per voxel when adjacency is irrelevant. Retain the actual data shape and order.",
+          "action": "expanded",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "22 Voxels and time",
+          "where": "Images and code and images · voxels_by_time.html · article blocks 2–20",
+          "ids": [
+            "N0069"
+          ],
+          "finding": "The first spatial average is about 414.4011. The loop and vectorized estimates of all 173 volume means agree within tolerance. This checks a reduction, with no claim about spatial correspondence.",
+          "action": "retained",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "23 Modules and scripts",
+          "where": "Working reproducibly · on_modules.html · article blocks 4–40, 43–62, 68–79, 85–121, 129–134",
+          "ids": [
+            "N0091",
+            "N0092",
+            "N0093",
+            "N0094",
+            "N0095",
+            "N0096",
+            "N0097",
+            "N0112",
+            "N0113",
+            "N0114"
+          ],
+          "finding": "The lower-tail rule flags five volume means. Taking absolute deviations adds index 165. Using one shared module, reloading edited definitions, guarding script actions and passing an image argument each address a separate source of inconsistent execution.",
+          "action": "expanded",
+          "destination": "Which code ran and from where?"
+        },
+        {
+          "unit": "24 Where does Python look for modules?",
+          "where": "Working reproducibly · sys_path.html · article blocks 4–15, 24–48, 50–58, 65–76",
+          "ids": [
+            "N0098",
+            "N0099",
+            "N0100",
+            "N0101",
+            "N0102",
+            "N0115"
+          ],
+          "finding": "A path change in the notebook does not transfer into a separate terminal interpreter. A working-directory-relative addition fails on a second launch. The script-relative directory resolves in both demonstrated locations.",
+          "action": "expanded",
+          "destination": "Which code ran and from where?"
+        },
+        {
+          "unit": "25 Using assert for testing",
+          "where": "Working reproducibly · assert.html · article blocks 2–25",
+          "ids": [
+            "N0103"
+          ],
+          "finding": "An assertion tests truthiness. Optimization may remove it. An expected runtime check that must execute needs an explicit exception.",
+          "action": "retained",
+          "destination": "What the tests must distinguish"
+        },
+        {
+          "unit": "26 Python coding style",
+          "where": "Working reproducibly · coding_style.html · article blocks 2–12",
+          "ids": [
+            "N0104"
+          ],
+          "finding": "A consistent style leaves attention for the algorithm and design. Pylint checks only some PEP 8 conventions. Replace the earlier quotation with the reasoning.",
+          "action": "retained",
+          "destination": "Which code ran and from where?"
+        },
+        {
+          "unit": "27 Docstrings",
+          "where": "Working reproducibly · docstrings.html · article blocks 2–19",
+          "ids": [
+            "N0105"
+          ],
+          "finding": "A first string literal documents a function, class or module and exposes intent during design. Preserve the separate uses for callers, interactive retrieval and generated documentation.",
+          "action": "expanded",
+          "destination": "Which code ran and from where?"
+        },
+        {
+          "unit": "28 Module directories",
+          "where": "Working reproducibly · module_directories.html · article blocks 2–14, 21–28, 32–46",
+          "ids": [
+            "N0106",
+            "N0107",
+            "N0108"
+          ],
+          "finding": "The relative import in the package initializer changes the visible function path. Reloading is required in the demonstrated session. A lookup that initially fails later gives 90 for input nine.",
+          "action": "expanded",
+          "destination": "Which code ran and from where?"
+        },
+        {
+          "unit": "29 On testing",
+          "where": "Working reproducibly · on_testing.html · article blocks 2–28, 35–58, 60–88",
+          "ids": [
+            "N0109",
+            "N0110",
+            "N0111"
+          ],
+          "finding": "The actual failing test uses (3,3), with one expected third and one returned. Do not follow the conflicting earlier interactive comment for a (3,2) call. Keep the passing repair and a separate pytest module.",
+          "action": "retained",
+          "destination": "What the tests must distinguish"
+        },
+        {
+          "unit": "30 Correlating with voxel time courses",
+          "where": "Detecting activation · voxel_time_courses.html · article blocks 5–22, 28–63",
+          "ids": [
+            "N0116",
+            "N0117"
+          ],
+          "finding": "Removing one initial volume and the matching indicator leaves 172 pairs. The product of z-scores averaged with the demonstrated divisor gives r about 0.54285. Keep this separate from the convolved four-volume exclusion.",
+          "action": "expanded",
+          "destination": "Correlation with an on-off prediction"
+        },
+        {
+          "unit": "31 Convolution",
+          "where": "Detecting activation · on_convolution.html · article blocks 3–19, 21–34, 37–49, 52–67",
+          "ids": [
+            "N0118",
+            "N0119",
+            "N0120",
+            "N0121"
+          ],
+          "finding": "A sustained and a brief event imply different inputs. A fixed impulse response, amplitude scaling and addition imply convolution, including the tail from the final event. Reconstructed the 0.1-second shift-and-add calculation independently.",
+          "action": "expanded",
+          "destination": "Building and sampling a hemodynamic predictor"
+        },
+        {
+          "unit": "32 Convolving with the hemodyamic response function",
+          "where": "Detecting activation · convolution_background.html · article blocks 5–16, 22–52",
+          "ids": [
+            "N0122",
+            "N0123",
+            "N0124",
+            "N0125"
+          ],
+          "finding": "The explicit function subtracts 0.35 times a later gamma density and normalizes the sampled peak to 0.6. The 12 samples act on 173 inputs. Trim 11 values after index 172, at 430 seconds.",
+          "action": "expanded",
+          "destination": "Building and sampling a hemodynamic predictor"
+        },
+        {
+          "unit": "33 Introducing regression",
+          "where": "Detecting activation · on_regression.html · article blocks 4–13, 23–28, 37–46, 49–58, 63–72, 78–88, 98–109, 121–159, 167–175, 180–198",
+          "ids": [
+            "N0130",
+            "N0131",
+            "N0132",
+            "N0133",
+            "N0134",
+            "N0135",
+            "N0136",
+            "N0137",
+            "N0138",
+            "N0139",
+            "N0140",
+            "N0146"
+          ],
+          "finding": "Opposing slopes with compensating intercepts yield the same signed sum but different absolute and squared losses. Verified a slope of 0.999257, intercept 10.071286 and correlation 0.517878 from the printed data. The 0.001 grid gives 0.518 in standardized units.",
+          "action": "expanded",
+          "destination": "Fitting a line to a predictor and an outcome"
+        },
+        {
+          "unit": "34 Regression for a single voxel",
+          "where": "Detecting activation · regress_one_voxel.html · article blocks 2–34",
+          "ids": [
+            "N0127"
+          ],
+          "finding": "The saved hemodynamic prediction and observations both lose four initial entries. The remaining r ≈ 0.70446, slope 31.18551 and intercept 2029.36769 concern a different comparison from the one-volume exclusion with a binary predictor.",
+          "action": "expanded",
+          "destination": "Reconciling one voxel with a whole-image fit"
+        },
+        {
+          "unit": "35 Notation for regression models",
+          "where": "Detecting activation · regression_notation.html · article blocks 5–18, 25–41, 48–52, 59–70, 79–89",
+          "ids": [
+            "N0141",
+            "N0142",
+            "N0143",
+            "N0144",
+            "N0145"
+          ],
+          "finding": "The fitted line predicts each observation approximately. Adding the signed residual to the prediction recovers the observation by construction. Distinguish this identity from evidence of fit.",
+          "action": "expanded",
+          "destination": "Fitting a line to a predictor and an outcome"
+        },
+        {
+          "unit": "36 Introduction to the general linear model",
+          "where": "Detecting activation · glm_intro.html · article blocks 3–13, 25–39, 58–68, 78–94, 99–107, 112–208",
+          "ids": [
+            "N0147",
+            "N0148",
+            "N0149",
+            "N0150",
+            "N0151",
+            "N0152",
+            "N0153",
+            "N0154",
+            "N0155",
+            "N0156"
+          ],
+          "finding": "Orthogonal residuals yield the normal equations. A pseudoinverse supplies one choice in a nonunique fit. Recalculated group means, the contrast with the first two groups and the adjusted slope statistic of −0.010661. The slope-only upper tail 0.042295 and two-sided 0.084590 test different alternatives.",
+          "action": "expanded",
+          "destination": "Reading a general linear model from its design"
+        },
+        {
+          "unit": "37 A worked example of the general linear model",
+          "where": "Detecting activation · mean_test_example.html · article blocks 4–36, 40–53, 57–69, 74–100, 105–121",
+          "ids": [
+            "N0157",
+            "N0158",
+            "N0159",
+            "N0160",
+            "N0161",
+            "N0162",
+            "N0167"
+          ],
+          "finding": "Within-pair differences produce ten observations. Recalculated mean 0.70314, standard error 0.372259, t 1.888846 and nine residual degrees of freedom. Apply the unbiasedness claim to the corrected variance, avoiding the stronger claim for its square root.",
+          "action": "corrected",
+          "destination": "From residuals to uncertainty in a contrast"
+        },
+        {
+          "unit": "38 Modeling a single voxel",
+          "where": "Detecting activation · model_one_voxel.html · article blocks 2–37",
+          "ids": [
+            "N0128"
+          ],
+          "finding": "The predictor-first 2 × 169 pseudoinverse yields the same ordered slope and intercept as simple regression. The reported 245.0034 averages squared errors over 169, distinct from the estimate using 167 residual degrees of freedom.",
+          "action": "expanded",
+          "destination": "Reconciling one voxel with a whole-image fit"
+        },
+        {
+          "unit": "39 Estimation for many voxels at the same time",
+          "where": "Detecting activation · multi_multiply.html · article blocks 3–38",
+          "ids": [
+            "N0129"
+          ],
+          "finding": "One 2 × 12 pseudoinverse can fit three columns of observations in one operation. Each fit must share its design. Parameter and data axes are identified separately.",
+          "action": "expanded",
+          "destination": "Reconciling one voxel with a whole-image fit"
+        },
+        {
+          "unit": "40 Hypothesis testing with the general linear model",
+          "where": "Detecting activation · hypothesis_tests.html · article blocks 4–22, 28–80",
+          "ids": [
+            "N0163",
+            "N0164"
+          ],
+          "finding": "Use squared residuals with the rank-adjusted divisor, despite a missing square in one preliminary expression. Recalculated the nested comparison F(1,10) ≈ 3.664886 equal to t squared. The reduced model retains the shared terms.",
+          "action": "expanded",
+          "destination": "From residuals to uncertainty in a contrast"
+        },
+        {
+          "unit": "41 Testing a single voxel",
+          "where": "Detecting activation · test_one_voxel.html · article blocks 5–47",
+          "ids": [
+            "N0165",
+            "N0166",
+            "N0168"
+          ],
+          "finding": "Reproduced t ≈ 12.82678 from the reported slope, residual variance and design factor. Subtraction from one of a rounded CDF returns zero. A direct tail computation gives about 5.9163 × 10^−27, consistent with the regression output for two tails. Distinguish the printed zero from a literal null probability.",
+          "action": "corrected",
+          "destination": "Reconciling one voxel with a whole-image fit"
+        },
+        {
+          "unit": "42 Using onsets that do not start on a TR",
+          "where": "Detecting activation · non_tr_onsets.html · article blocks 2–52",
+          "ids": [
+            "N0126"
+          ],
+          "finding": "The intended high-resolution grid and subsampling are clear. The printed neural grid advances 2.5/100 = 0.025 s and the printed HRF argument advances 1/100 = 0.01 directly into the gamma densities. They differ if both use seconds. Preserve the intended common spacing, without endorsing the displayed kernel timing. This implementation discrepancy belongs in the maintainer record.",
+          "action": "corrected",
+          "destination": "Building and sampling a hemodynamic predictor"
+        },
+        {
+          "unit": "43 Whole-brain t tests and p values",
+          "where": "Detecting activation · whole_image_statistics.html · article blocks 4–44, 47–72, 74–110",
+          "ids": [
+            "N0169",
+            "N0170",
+            "N0171"
+          ],
+          "finding": "The all-zero voxel gives 0/0 before masking. The Otsu cut around 849.709 gives 21,604 included locations. The masked output uses zeros for untested background. At the second white border, the displayed zeros designate untested positions.",
+          "action": "expanded",
+          "destination": "Defining the tested family and interpreting a map"
+        },
+        {
+          "unit": "44 Notes on the Bonferroni threshold",
+          "where": "Detecting activation · bonferroni_correction.html · article blocks 2–43",
+          "ids": [
+            "N0172"
+          ],
+          "finding": "Boole’s bound uses no independence. The displayed intermediate inequality is reversed. Follow the union bound and the actual code with threshold α/m. The two thresholds agree for m = 1 and differ for ten tests. Recomputed both and the masked threshold.",
+          "action": "corrected",
+          "destination": "Defining the tested family and interpreting a map"
+        },
+        {
+          "unit": "45 Slice timing correction",
+          "where": "Spatial processing · slice_timing.html · article blocks 4–34, 37–56, 60–85",
+          "ids": [
+            "N0173",
+            "N0174",
+            "N0175",
+            "N0176",
+            "N0177",
+            "N0188",
+            "N0189"
+          ],
+          "finding": "This 192-volume series has a 2 s TR and study-specific ascending-interleaved order attributed to Tor Wager. Equal increments put slices 0 and 1 a second apart. Only an interior target has observations on both sides. Keep the alternative of sampling the predictor at each slice time.",
+          "action": "expanded",
+          "destination": "Estimating simultaneous slices from staggered acquisitions"
+        },
+        {
+          "unit": "46 Calculating transformations between images",
+          "where": "Spatial processing · optimizing_space.html · article blocks 5–12, 19–24, 26–48, 51–64, 66–76, 79–93, 96–109, 114–123, 128–144, 149–180",
+          "ids": [
+            "N0178",
+            "N0179",
+            "N0180",
+            "N0181",
+            "N0182",
+            "N0183",
+            "N0184",
+            "N0185",
+            "N0186",
+            "N0187",
+            "N0190",
+            "N0191",
+            "N0192"
+          ],
+          "finding": "Compare mean absolute difference and negative correlation. With a known eight-voxel shift, Powell from zero finds −7.996 but from 35 returns 43 with a worse cost. The full-volume fit actually estimates three translations, despite discussion of all six rigid parameters.",
+          "action": "expanded",
+          "destination": "Recovering a displacement and recognizing a false minimum"
+        },
+        {
+          "unit": "47 Encoding zooms (scaling) with a diagonal matrix",
+          "where": "Spatial processing · diagonal_zooms.html · article blocks 2–10",
+          "ids": [
+            "N0193"
+          ],
+          "finding": "A diagonal matrix multiplies each component separately. The (3,4,5) example also supplies the scaling part of the point-transform check.",
+          "action": "expanded",
+          "destination": "Reading and composing image affines"
+        },
+        {
+          "unit": "48 The nibabel.affines module",
+          "where": "Spatial processing · nibabel_affines.html · article blocks 2–17",
+          "ids": [
+            "N0194"
+          ],
+          "finding": "The 3 × 3 rotation occupies the linear block and the optional translations occupy the last column. The reverse routine decomposes these components, separate from inversion.",
+          "action": "expanded",
+          "destination": "Reading and composing image affines"
+        },
+        {
+          "unit": "49 Applying coordinate transforms with nibabel.affines.apply_affine",
+          "where": "Spatial processing · nibabel_apply_affine.html · article blocks 2–16",
+          "ids": [
+            "N0195"
+          ],
+          "finding": "Recomputed all four point transforms. The batch uses coordinate triples on the last axis, including multidimensional grids. This differs from the component-first sampling interface.",
+          "action": "expanded",
+          "destination": "Reading and composing image affines"
+        },
+        {
+          "unit": "50 General resampling between images with scipy.ndimage.map_coordinates",
+          "where": "Spatial processing · map_coordinates.html · article blocks 3–24, 27–47",
+          "ids": [
+            "N0196",
+            "N0197",
+            "N0213"
+          ],
+          "finding": "The opening description reverses the direction used by the example. The code samples mean functional values on the structural grid using inverse functional affine times structural affine. Verify the transpositions into and out of the last-axis coordinate convention.",
+          "action": "corrected",
+          "destination": "Resampling onto another image’s grid"
+        },
+        {
+          "unit": "51 The image header and affine",
+          "where": "Spatial processing · image_header_and_affine.html · article blocks 2, 4–34",
+          "ids": [
+            "N0198",
+            "N0199",
+            "N0205",
+            "N0214"
+          ],
+          "finding": "The displayed three srow fields match the affine of this scanner-space structural image. A paired image stores data and metadata separately, and the printed extraction is not a universal header rule.",
+          "action": "expanded",
+          "destination": "Reading and composing image affines"
+        },
+        {
+          "unit": "52 Images and affines",
+          "where": "Spatial processing · images_and_affines.html · article blocks 2, 4–59",
+          "ids": [
+            "N0200",
+            "N0215"
+          ],
+          "finding": "Recomputed the combined rotations and translation in right-to-left order and recovered the first and remaining transformations by inverse multiplication on opposite sides.",
+          "action": "expanded",
+          "destination": "Reading and composing image affines"
+        },
+        {
+          "unit": "53 Rotations and rotation matrices",
+          "where": "Spatial processing · rotation_2d_3d.html · article blocks 3–32",
+          "ids": [
+            "N0201"
+          ],
+          "finding": "The ordered planes are xy, yz and zx for rotations around z, x and y. Preserving the pair order fixes the sign for the y-axis rotation. Checked the matrices used in the composition.",
+          "action": "expanded",
+          "destination": "Reading and composing image affines"
+        },
+        {
+          "unit": "54 Resampling with scipy.ndimage",
+          "where": "Spatial processing · resampling_with_ndimage.html · article blocks 3–61",
+          "ids": [
+            "N0202",
+            "N0203",
+            "N0204",
+            "N0210",
+            "N0211"
+          ],
+          "finding": "To move J onto I, look up a coordinate in J for each output index in I. The explicit output shape changes the indices supplied to the map. A transform already in lookup direction needs no inversion.",
+          "action": "expanded",
+          "destination": "Resampling onto another image’s grid"
+        },
+        {
+          "unit": "55 Registration with dipy",
+          "where": "Spatial processing · dipy_registration.html · article blocks 2–66",
+          "ids": [
+            "N0206",
+            "N0207",
+            "N0208",
+            "N0212",
+            "N0216"
+          ],
+          "finding": "The brain-masked demonstration starts from the image affines. A translation initializes the rigid fit and then a full affine initializes the nonlinear mapping. Keep mutual information, parameter schedules and the changed metric specific to these examples. No independent rerun of the registrations.",
+          "action": "expanded",
+          "destination": "From an initial alignment to a nonlinear registration"
+        },
+        {
+          "unit": "56 Anterior cingulate",
+          "where": "Spatial processing · anterior_cingulate.html · article blocks 2–41 · Vogt et al. (1995), figures 1–3",
+          "ids": [
+            "N0209"
+          ],
+          "finding": "Inspected Vogt figures 1–3 linked on the page. A segmented single sulcus and a double pattern differ. The drawings show different distributions of 24a–c and 32′. The exercise asks for a bilateral prediction over five adjacent slices and comparison after warping. No demonstrated final anatomical match. Avoid the inconsistent subject number in the last output filename (002 versus 009 in the inputs).",
+          "action": "corrected",
+          "destination": "Worked Example — Where should area 24 land?"
+        },
+        {
+          "unit": "57 Methods vs functions in NumPy",
+          "where": "Notes on arrays and plots · methods_vs_functions.html · article blocks 2–11",
+          "ids": [
+            "N0070"
+          ],
+          "finding": "Function and method forms of sum give the same scalar here. Retain their equivalence alongside reductions and omit a duplicate API list.",
+          "action": "compressed",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "58 Testing for near equality with “allclose”",
+          "where": "Notes on arrays and plots · allclose.html · article blocks 2–13",
+          "ids": [
+            "N0071"
+          ],
+          "finding": "The decimal approximation of pi differs under exact comparison but passes a numerical closeness check. Avoid converting a default tolerance into a scientific criterion.",
+          "action": "expanded",
+          "destination": "What the tests must distinguish"
+        },
+        {
+          "unit": "59 NumPy arange",
+          "where": "Notes on arrays and plots · arange.html · article blocks 2–12",
+          "ids": [
+            "N0072"
+          ],
+          "finding": "The ten positions at half-unit intervals starting from four illustrate separating sample count, shift and spacing. This differs from a Python range object.",
+          "action": "expanded",
+          "destination": "From trial intervals to events on the scanner clock"
+        },
+        {
+          "unit": "60 Logical operations on Boolean arrays",
+          "where": "Notes on arrays and plots · numpy_logical.html · article blocks 4–17, 23–32, 37–42, 52–63",
+          "ids": [
+            "N0073",
+            "N0074",
+            "N0075",
+            "N0076"
+          ],
+          "finding": "Elementwise Boolean operations avoid ambiguous whole-array truth. Parenthesized comparisons prevent a bitwise operator from binding before a comparison and creating an unintended chain.",
+          "action": "expanded",
+          "destination": "Matching masks to axes"
+        },
+        {
+          "unit": "61 Vector and matrix dot products, “np.outer”",
+          "where": "Notes on arrays and plots · dot_outer.html · article blocks 4–17, 21–31, 37–47, 53–66",
+          "ids": [
+            "N0077",
+            "N0078",
+            "N0079",
+            "N0080"
+          ],
+          "finding": "A dot product sums matched products. Reversing the order of an explicit row and column gives an outer product. Losing a singleton dimension affects the shape returned by matrix multiplication.",
+          "action": "expanded",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "62 Adding length 1 dimensions with newaxis",
+          "where": "Notes on arrays and plots · newaxis.html · article blocks 2–18",
+          "ids": [
+            "N0081"
+          ],
+          "finding": "A singleton axis inserted at the beginning or end creates a row or a column. Use this in the centering calculation rather than duplicating the syntax drill.",
+          "action": "expanded",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "63 Array reduction operations",
+          "where": "Notes on arrays and plots · array_reductions.html · article blocks 2–16, 23–41, 45–54",
+          "ids": [
+            "N0082",
+            "N0083",
+            "N0084"
+          ],
+          "finding": "The specified axis supplies each one-dimensional slice and disappears in the default reduction. A 2 × 3 × 4 array summed on the third axis gives 2 × 3 totals.",
+          "action": "expanded",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "64 Numpy random number generators",
+          "where": "Notes on arrays and plots · numpy_random.html · article blocks 2–14, 18–30",
+          "ids": [
+            "N0085",
+            "N0086"
+          ],
+          "finding": "Successive arrays from a seeded generator differ but a fresh generator with the same seed reproduces their sequence. Verified the starts of both seed-42 draws. The generator’s documentation identifies the second normal argument as standard deviation. Omit the inconsistent parameter labels.",
+          "action": "expanded",
+          "destination": "What the tests must distinguish"
+        },
+        {
+          "unit": "65 Subtracting the mean from columns or rows",
+          "where": "Notes on arrays and plots · subtract_means.html · article blocks 4–11, 15–37",
+          "ids": [
+            "N0087",
+            "N0088"
+          ],
+          "finding": "The outer-product and broadcast routes both subtract each row mean. Follow the actual 4 × 3 output, despite a transposed shape in one description. The latter route avoids a full temporary array.",
+          "action": "expanded",
+          "destination": "Voxel histories and reduction axes"
+        },
+        {
+          "unit": "66 Plotting lines in matplotlib",
+          "where": "Notes on arrays and plots · plot_lines.html · article blocks 2–7",
+          "ids": [
+            "N0089"
+          ],
+          "finding": "Horizontal positions and vertical values must correspond. Preserve that role beside coordinate generation and omit unrelated endpoints of the two line drawings.",
+          "action": "compressed",
+          "destination": "From trial intervals to events on the scanner clock"
+        },
+        {
+          "unit": "67 Subplots and axes in matplotlib",
+          "where": "Notes on arrays and plots · subplots.html · article blocks 2–8",
+          "ids": [
+            "N0090"
+          ],
+          "finding": "A two-row grid of separate axes shares one figure. Plotting methods act on their selected axes. Omit the trigonometric decoration.",
+          "action": "compressed",
+          "destination": "Reading dimensions and displays"
+        }
+      ],
+      "allocation_review": "The web contents count navigation pages, code examples, individual exercises and long conceptual lessons equally. Several short pages establish one condition for the same workflow. Grouping them preserves that dependency without reproducing a notebook.",
+      "report": "brett-nipraxis.md",
+      "source_keys": [
+        "brett"
+      ]
+    }
+  },
+  "edition_ids": [],
+  "decisions": {
+    "retained": 5,
+    "expanded": 51,
+    "corrected": 8,
+    "compressed": 4
+  }
+}

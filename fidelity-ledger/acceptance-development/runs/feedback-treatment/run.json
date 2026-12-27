@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-hernan-robins-causal-inference.md"],
+  "read_scope": "Used the skill's treatment-history guidance to select Hernán and Robins. Relied on chapters 19–21 for treatment–confounder feedback, Table 21.1 and longitudinal g-methods, with the identification and selection sections for assumptions and dropout.",
+  "calculations": "Verified the reference example with Python decimal arithmetic. Always treat gives 0.50 × 76 + 0.50 × 44 = 60. Never treat gives 0.25 × 84 + 0.75 × 52 = 60. The two within-state differences are 76 − 84 = −8 and 44 − 52 = −8. The difference in marginal means is 0.",
+  "unavailable": "None needed for this question."
+}

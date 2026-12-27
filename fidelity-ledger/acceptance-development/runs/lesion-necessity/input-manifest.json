@@ -1,0 +1,14 @@
+{
+  "prompt": "A lesion abolishes a learned response and a rate model reproduces it. Does this establish that the lesioned area alone implements the model algorithm?",
+  "task_hash": "sha256:adcd69ef264a41f93a21f8e5699f34d6de2243cb86d0c72af181a0941378c81a",
+  "source_hashes": {
+    "SKILL.md": "sha256:ce7db986bb777e5acb41221f317f0537a0b1ce7d9cd97df8c080ebc45b5655ef",
+    "references/reference-craver-explaining-brain.md": "sha256:e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+    "references/reference-hernan-robins-causal-inference.md": "sha256:2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb"
+  },
+  "available_references": [
+    "reference-craver-explaining-brain.md",
+    "reference-hernan-robins-causal-inference.md"
+  ],
+  "selection": "Task-specific files as in the previous experiment. The mechanism question has the full directory. The currency question uses the core alone."
+}

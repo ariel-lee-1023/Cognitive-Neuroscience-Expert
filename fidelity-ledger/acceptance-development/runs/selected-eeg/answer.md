@@ -1,0 +1,9 @@
+**No.** Randomization made the assigned groups comparable in expectation at enrollment. The analysis compares people who passed both screens under their assigned condition. Someone who would tolerate the comparison session and provide clean EEG might drop out under stimulation. We cannot tell from observed completers who would pass under **both** assignments.
+
+Suppose stimulation makes participants with high baseline sensory sensitivity more likely to stop or move during recording. If sensitivity also predicts the outcome, the retained stimulation group may contain fewer sensitive participants. The groups could then differ even if stimulation had no effect on anyone’s outcome. This is possible **collider bias** through the path `assignment → retention ← sensitivity → outcome`. Selection alone does not prove bias, and equal retention rates would not rule it out.
+
+For the **effect of assignment in everyone randomized**, specify an outcome at a fixed follow-up that remains meaningful even if the session stops. Collect it in both arms regardless of completion where possible. Report intolerance and EEG exclusions separately by arm. If outcomes are missing, weighting by the inverse probability of retention can help if measured history makes retention independent of the potential outcome within each arm, every relevant group has some chance of observation, and the intervention and outcome definitions are consistent. Examine sensitivity to unmeasured causes of loss.
+
+If the endpoint exists only during a completed session, weighting cannot create it for someone who stopped. An effect among people who would pass both screens under either assignment requires additional assumptions. Until those are justified, report the observed contrast as descriptive.
+
+*Reference: Hernán and Robins, Causal Inference: What If, chapters 2–3, 8 and 12.*

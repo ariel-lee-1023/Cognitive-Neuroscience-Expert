@@ -1,0 +1,11 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-craver-explaining-brain.md",
+    "references/reference-hernan-robins-causal-inference.md"
+  ],
+  "read_scope": "Read the prompt and skill. Used Craver on how-possibly accounts, part–whole relations, lesion controls and convergent tests, and the opening chapters of Hernán and Robins on intervention contrasts. The reward example is a proposed test.",
+  "calculations": "None.",
+  "unavailable": "No lesion protocol, model equations or data were supplied. The two local references address the conceptual inference."
+}

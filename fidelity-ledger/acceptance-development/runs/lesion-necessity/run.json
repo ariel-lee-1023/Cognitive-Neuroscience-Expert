@@ -1,0 +1,11 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-craver-explaining-brain.md",
+    "references/reference-hernan-robins-causal-inference.md"
+  ],
+  "read_scope": "Read the task and skill in full. Read the full Craver reference for lesion specificity, possible versus actual mechanisms, levels and convergent tests. Consulted the headings and intervention-related passages of Hernán and Robins to distinguish an intervention effect from a mechanistic conclusion. The blink example is hypothetical.",
+  "calculations": "None.",
+  "unavailable": "The skill's separate Dayan and Abbott and Stocco model references were absent. The prompt gave no model equations or lesion protocol."
+}

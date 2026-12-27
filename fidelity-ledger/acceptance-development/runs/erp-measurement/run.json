@@ -1,0 +1,11 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-luck-erp-technique.md",
+    "references/reference-kappenman-luck-erp-components.md"
+  ],
+  "read_scope": "Read the task and supplied skill in full. Followed the ERP guidance through both supplied references in full, using the methods chapters on design, acquisition, preprocessing, timing and measurement and the handbook chapters on superposition, trial variability, P3 subtypes and group comparisons.",
+  "calculations": "None. The checks are proposed analyses.",
+  "unavailable": "No EEG recordings, event logs, rejection records, filter settings or behavioral data were provided for empirical testing."
+}

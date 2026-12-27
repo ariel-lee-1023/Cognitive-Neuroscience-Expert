@@ -1,0 +1,15 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-craver-explaining-brain.md",
+    "references/reference-stocco-explanatory-models.md",
+    "references/reference-hernan-robins-causal-inference.md",
+    "references/reference-dayan-abbott-theoretical-neuroscience.md",
+    "references/reference-forstmann-model-based-cogneuro.md",
+    "references/reference-oreilly-comp-cog-neuro.md"
+  ],
+  "read_scope": "Read the prompt and skill. Used the relevant sections of Craver on mechanism evidence, Stocco on explanatory models and levels, and Hernán and Robins on intervention comparisons. Searched selected passages of Dayan and Abbott, Forstmann and Turner, and O’Reilly and colleagues for recurrent integration, competing dynamics and accumulation. The two-pulse test is a proposed example.",
+  "calculations": "Qualitative predictions only. Reversing pulse order preserves the signed sum and reverses the sign of the final pulse.",
+  "unavailable": "None needed. No network details or behavioral data were supplied."
+}

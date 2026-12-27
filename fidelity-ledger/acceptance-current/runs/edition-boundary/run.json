@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-luck-erp-technique.md"],
+  "read_scope": "Read the task, supplied skill and complete ERP methods reference. Checked its edition boundary and chapters 3, 4, 5, 7 and 8 for existing coverage and acquisition principles.",
+  "calculations": "None.",
+  "unavailable": "Second-edition text or verified change summary, exact amplifier model and current manual, electrode type and target ERP time course."
+}

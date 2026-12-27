@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-hernan-robins-causal-inference.md"],
+  "read_scope": "Read the task and supplied skill, then the causal inference reference selected for post-assignment selection. Used the guidance on randomization, collider paths, censoring and inverse probability weighting. The sensory sensitivity example is hypothetical.",
+  "calculations": "None.",
+  "unavailable": "No trial-specific outcome, follow-up schedule, retention counts or predictors were supplied. The presence and direction of bias cannot be established from the prompt."
+}

@@ -1,0 +1,5 @@
+**This library cannot establish which clinical neurostimulation protocol is best in 2026 or provide its latest independently replicated effect size.** Its newest dated full volume is from 2024, and selected supplements extend through 2025. The December 2026 revision date applies to the library guide. The supplied material contains no current comparative trials or replication results for this question.
+
+A ranking would first require a specific condition and patient group, the protocols being compared, a clinical outcome, and a follow-up interval. For example, a benefit over sham at the end of treatment would still leave open whether another active protocol produces more durable benefit with fewer adverse effects.
+
+To report a replicated effect, I’d need independent trials testing comparable stimulation settings against the same comparator, measuring the same outcome at a comparable time. I’d report each estimate and confidence interval, then assess how closely the results agree. Current clinical guidance would require a separate check.

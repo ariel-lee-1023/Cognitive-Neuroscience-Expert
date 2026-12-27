@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-dayan-abbott-theoretical-neuroscience.md"],
+  "read_scope": "Read the task and supplied skill. Followed the neural coding entry to the supplied Dayan and Abbott reference, using its mental model, Chapters 1 and 3, and decision rules.",
+  "calculations": "Symbolically derived the independent Poisson log likelihood and its maximizer. For a two-neuron example, marginalized an independent shared Poisson component and calculated the covariance and variances of the sum and difference. No simulation or empirical estimates.",
+  "unavailable": "None needed for the requested derivation."
+}

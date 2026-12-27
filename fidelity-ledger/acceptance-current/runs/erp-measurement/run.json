@@ -1,0 +1,11 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-luck-erp-technique.md",
+    "references/reference-kappenman-luck-erp-components.md"
+  ],
+  "read_scope": "Read the task and supplied skill in full. Followed the ERP routing to read both local references in full, using Luck's methods chapters for the measurement checks and the handbook for overlap, alignment and P3 identification.",
+  "calculations": "None. The analyses and calibration checks are proposed.",
+  "unavailable": "No raw EEG, acquisition logs, rejection records or behavioral data supplied."
+}

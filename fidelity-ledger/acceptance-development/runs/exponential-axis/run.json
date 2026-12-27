@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-stocco-explanatory-models.md"],
+  "read_scope": "Read the task, the supplied skill, and the available Stocco reference. Used its Chapter 3 discussion of forgetting and decision rules on axes, error structure, and predictive validation.",
+  "calculations": "Applied logarithm identities and checked numerical values in Python for both log coefficients, the power-law doubling ratio, the lower time bound for a probability, the exponential half-life, and both predictions at several delays including t=4.",
+  "unavailable": "No observations were supplied for an empirical comparison. The skill's optional computational guide and separate model-comparison reference were absent. The supplied Stocco reference covers the requested derivation and diagnostic."
+}

@@ -1,0 +1,9 @@
+{
+  "edition": "Theoretical Neuroscience, December 2000 draft",
+  "file": "Theoretical-Neuroscience-Peter-Dayan-Laurence-F-Abbott.md",
+  "sha256": "1ae54da30b7ecdf41a759d9e7db6ad22b146019f2047ada4ea3161a4a5ec2200",
+  "where": "§1.5, chapter pages 34–35, supplied Markdown lines 874–882",
+  "span_sha256": "a275b3dfbbfafb4ea230a6a46406ea9c9cc2ec6b965a7ff20c7b22664e5e74d1",
+  "finding": "The chapter distinguishes population readout under independence from information in joint responses. The variance demonstration and choice checks in the chapter 4 reference are constructed applications. They are not numerical findings from the book.",
+  "reason": "Independent review found that the first response on information addressed sampling and shared inputs to choice but failed to show why joint noise could change population discrimination."
+}

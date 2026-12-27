@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "tasks": [
+    {
+      "id": "apply-01",
+      "kind": "apply",
+      "prompt": "I’m working through Nipraxis. The displayed event vector is sampled 100 times per 2.5 s scan, and the displayed response function advances by 1/100 of a second per element. A colleague says there is no problem because the final prediction has 173 values. Explain what to check, including direction and size of any mismatch. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Give the two time intervals and their ratio or equivalent duration error.",
+        "boundary": "Separate shape from physical time and identify the needed alignment before interpretation."
+      },
+      "references_required": true
+    },
+    {
+      "id": "inapplicable-01",
+      "kind": "inapplicable",
+      "prompt": "Two reductions give the same mean per volume after reshaping a 64 by 64 by 30 by 173 array. Could spatial correspondence still be wrong? What did this test actually establish? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Give the correct axis roles or flattened shape.",
+        "boundary": "Show a permutation or misalignment the means fail to detect."
+      },
+      "references_required": false
+    },
+    {
+      "id": "disagreement-01",
+      "kind": "disagreement",
+      "prompt": "Two people disagree on the direction of a translation in resampling. One is tracking where a feature goes, the other the source coordinates sampled at each output location. How could both be right, and what small check would decide whether the implementation is correct? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Identify the inverse relationship of the two mappings.",
+        "boundary": "Use a known displacement or landmark with explicit directions."
+      },
+      "references_required": false
+    },
+    {
+      "id": "unsupported-01",
+      "kind": "unsupported",
+      "prompt": "After trying 200 locations a colleague marks the one with the smallest unadjusted p value and calls it a unique causal control center. What can this establish? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Distinguish a single nominal calculation from a family and selection.",
+        "boundary": "Do not infer causation or uniqueness."
+      },
+      "references_required": false
+    }
+  ]
+}

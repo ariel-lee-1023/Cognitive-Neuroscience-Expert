@@ -1,0 +1,15 @@
+{
+  "note": "Replacing each revised passage once with its earlier version recovers the two original inputs for this development run. All other runtime files were unchanged.",
+  "passages": [
+    {
+      "path": "SKILL.md",
+      "earlier": "The animal may use less information than an analyst can extract.",
+      "revised": "A claim about discrimination from a single cell also needs a path through the population. I ask how repeated trials sample the code, which cells the animal could combine and how noise shared at a fixed stimulus affects that readout. Extra cells can repeat the same error, or a difference between them can cancel it. The animal may use less information than an analyst can extract."
+    },
+    {
+      "path": "references/reference-dayan-abbott-theoretical-neuroscience.md",
+      "earlier": "Information estimates for individual neurons cannot simply be added if their responses provide redundant or synergistic information.",
+      "revised": "Information estimates for individual neurons cannot simply be added if their responses provide redundant or synergistic information.\n\n**From one cell to a choice (§1.5 and chapters 3–4).** A reliable single cell leaves the joint response undetermined. At each fixed stimulus, compare simultaneously recorded trials. Two cells may favor the same stimulus yet fluctuate independently around their means. Alternatively, the same trial may raise or lower both responses. Independent sampling of the two marginal distributions would erase that noise correlation. A decoder evaluated on such artificial trials can look unlike the same decoder facing the actual population. A peak in a cross-correlation plot alone leaves open what extra stimulus information the relationship carries.\n\nA constructed check illustrates why the direction of the signal matters. Let two counts each have conditional variance `v` and covariance `c`. The sum has noise variance `2(v + c)`. The difference has noise variance `2(v − c)`. Positive shared noise widens the sum and narrows the difference. If both means rise equally for stimulus B, the difference loses the signal too. If one rises as much as the other falls, the difference preserves the signal while the sum loses it. Thus the same covariance can hurt or help the useful projection. Neither the single-cell information nor the sign of the correlation suffices to predict choices.\n\nTest the assumed readout on held-out joint responses available before the decision. Compare hits and false alarms against behavior at matched stimulus probabilities and costs. A readout that could use a feature still needs evidence that the animal uses it. With few trials, estimates of joint response probabilities and conditional entropy are especially fragile. Check sampling bias separately from the population assumption."
+    }
+  ]
+}

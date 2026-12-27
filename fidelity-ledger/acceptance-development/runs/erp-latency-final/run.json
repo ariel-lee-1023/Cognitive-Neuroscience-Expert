@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md", "references/reference-luck-erp-technique.md", "references/reference-kappenman-luck-erp-components.md"],
+  "read_scope": "Read the task, skill and both ERP references in full. Used the methods chapters on timing, processing and measurement, and the component handbook on overlap, jitter and the interpretation of contrasts.",
+  "calculations": "None. Calibration, simulation and paired estimation are proposed analyses.",
+  "unavailable": "No recordings, filter specifications or participant measurements were supplied for empirical assessment."
+}

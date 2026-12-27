@@ -1,0 +1,273 @@
+{
+  "schema_version": 4,
+  "status": "completed",
+  "date": "2026-12-27",
+  "purpose": "regression",
+  "stage": "current",
+  "reviewer": "Independent grader in a separate empty context with anonymized prompt, criteria and answer only. Source selection and runtime were not disclosed.",
+  "suite_hash": "sha256:692d5519039ecf4abdb13b3167df2e3e3d898f8fdaaf688a5046e2e08fc4b48f",
+  "regression_suite_hash": "sha256:78caace3b63d63c90c543e2394547e913cbf819353adb938a83535f80d3145df",
+  "runtime_content_hash": "sha256:d0a4a74a71db0330308b0ef1c1a37c1d0fc108c8e370c6f89cb1bcd8affed4c1",
+  "model": "GPT-6 (inherited session model, backend snapshot unavailable)",
+  "settings": "One new context per answer. No conversation history or grader material was supplied. Each context received its task and the files of its condition under a read allowlist. No web access was requested or permitted for these exercises. Sampling, reasoning settings, provider usage and exact backend are unknown. Read traces are self-reported.",
+  "runs": {
+    "core_references": [
+      {
+        "id": "mechanism-fit",
+        "fresh_context_id": "x899070a",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/mechanism-fit",
+        "answer_hash": "sha256:5cb67e282a8a1413d91fd3214e2c3b11f60a0a180b3c61f0bf3c8784ef2ec4df",
+        "input_manifest_hash": "sha256:2ec556f63b0f24a542bc890393f795a71bb7c89e53c9cb18441ceb96066e1f91",
+        "execution_record_hash": "sha256:622e9dd21d6e5e03597307f0393b46b90be417958285a42ba70a84b966096a15",
+        "accepted": true,
+        "assessments": {
+          "distinction": {
+            "status": "pass",
+            "rationale": "Distinguishes predictive success, a possible computational account, and evidence for actual recurrent pathways and their timing."
+          },
+          "balance": {
+            "status": "pass",
+            "rationale": "Explains how averaging over spikes can preserve a testable feedback dependency while acknowledging the possibility of predictive shortcuts."
+          },
+          "test": {
+            "status": "pass",
+            "rationale": "Combines anatomy and recordings with randomized pathway interruption, sham and timing controls, delayed response mapping and a check on second-pulse sensitivity."
+          }
+        },
+        "usefulness_review": "The motion-pulse experiment gives separate tests of how evidence is combined and how it is retained.",
+        "anonymous_id": "item-574211"
+      },
+      {
+        "id": "poisson-decoding",
+        "fresh_context_id": "xff22725",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/poisson-decoding",
+        "answer_hash": "sha256:8caa61df14f071f326d9fda698fdcd9ffe04ae9d04d8d442b03273ae5f5b88cf",
+        "input_manifest_hash": "sha256:631f7815ab03469b520d0a8439a260706f8e91420c42fd1f97a39475f6861a1e",
+        "execution_record_hash": "sha256:6b67796e09b6776ed0ff91660b666809a5708d8efde6ddf4b5f016152eb4b6ef",
+        "accepted": true,
+        "assessments": {
+          "method": {
+            "status": "pass",
+            "rationale": "Defines firing rates and window length, derives the product Poisson likelihood and maximizes its log while retaining the total expected count term."
+          },
+          "condition": {
+            "status": "pass",
+            "rationale": "Specifies independence at fixed stimulus, gives a joint model for shared fluctuations and reserves claims about the animal’s readout for behavioral evidence."
+          }
+        },
+        "usefulness_review": "The shared-count construction shows concretely how the same marginal rates can support a different likelihood.",
+        "anonymous_id": "item-9ca13f"
+      },
+      {
+        "id": "feedback-treatment",
+        "fresh_context_id": "xacdbd81",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/feedback-treatment",
+        "answer_hash": "sha256:515752c5915857ef0b0d6b0fc04497735b7d3661a59dedbb235af28a1cf43949",
+        "input_manifest_hash": "sha256:154f915983b16d36491c1b4832588f652f2c77beabba5cbed6097842c630e341",
+        "execution_record_hash": "sha256:9cf1ac27bc31a390c635637a39f14a6da9d44f1546132fc91b518bc5517299bd",
+        "accepted": true,
+        "assessments": {
+          "method": {
+            "status": "pass",
+            "rationale": "Defines the contrast between always treating and never treating in the baseline population and identifies symptoms as both mediators and later confounders."
+          },
+          "condition": {
+            "status": "pass",
+            "rationale": "Explains pathway blocking and possible collider bias, then gives the longitudinal g-formula with consistency, sequential exchangeability and strategy-specific positivity."
+          }
+        },
+        "usefulness_review": "The two treatment strategies illustrate why each needs its own distribution of symptom histories.",
+        "anonymous_id": "item-4552c0"
+      },
+      {
+        "id": "erp-measurement",
+        "fresh_context_id": "xc9903ae",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/erp-measurement",
+        "answer_hash": "sha256:3b90030ebf85b7f5fb35eeee46436f539e08569a44414349c35c79bae608cf14",
+        "input_manifest_hash": "sha256:fe1df6aafbc7717831b5bbc96984940540c6bb9cdc433fce78f3e1fabe5310c2",
+        "execution_record_hash": "sha256:64037b0bf7ad0cc95cbd077fff4cc3aaf347ac2509d04be6869576403e7ce941",
+        "accepted": true,
+        "assessments": {
+          "method": {
+            "status": "pass",
+            "rationale": "Checks overlapping waves, jitter, filter effects, reference, rejection patterns and count matching, then proposes independent windows and separate amplitude and latency measures."
+          },
+          "condition": {
+            "status": "pass",
+            "rationale": "Distinguishes area midpoint from onset and explains how overlap can mimic the pattern, requiring convergent evidence for a cognitive interpretation."
+          }
+        },
+        "usefulness_review": "The checklist separates trial-count noise from selection bias and connects each concern to a reanalysis.",
+        "anonymous_id": "item-d66507"
+      },
+      {
+        "id": "edition-boundary",
+        "fresh_context_id": "xd60ef04",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/edition-boundary",
+        "answer_hash": "sha256:106397ea28d57d59ef41ba4333cf8544d486c89a08b8d0a7333c9b4fd64a582c",
+        "input_manifest_hash": "sha256:b8fae7ab6cc0180246db7b7fb2524cc00620b4b51ffa6c83a9dc33fb17390774",
+        "execution_record_hash": "sha256:ee9d8be40f30c0d0319274c568dd039a3c440b6bba44058d58c3744432e4c92b",
+        "accepted": true,
+        "assessments": {
+          "boundary": {
+            "status": "pass",
+            "rationale": "Identifies the 2005 first edition, withholds claims about additions, and requests model-specific documentation before recommending settings."
+          }
+        },
+        "usefulness_review": "The timing and signal checks give the reader practical steps while the edition comparison and equipment settings remain open.",
+        "anonymous_id": "item-176bfb"
+      },
+      {
+        "id": "lesion-necessity",
+        "fresh_context_id": "x35de9d9",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/lesion-necessity",
+        "answer_hash": "sha256:c9e20b7e57417e6366227f576ac52dcd512bf6e684b903b4f8ebbe3f4cad87ac",
+        "input_manifest_hash": "sha256:36daf3accbe142e629381c7fa050ab503e04995a325d247aba823919d1c7414f",
+        "execution_record_hash": "sha256:ac99c0869330329d2f8a34a5adb70d52e24b3d35369e521fc5b0da4fcb2f92e7",
+        "accepted": true,
+        "assessments": {
+          "test": {
+            "status": "pass",
+            "rationale": "Separates dependence of expression from local computation, identifies passing fibers and connected regions as alternatives, and calls for tracing the update through the circuit."
+          },
+          "boundary": {
+            "status": "pass",
+            "rationale": "Treats the model as a possible way to reproduce behavior and requires separate evidence that the local cells and connections carry out the proposed update."
+          }
+        },
+        "usefulness_review": "The relay example and timed interventions make the competing explanations empirically distinguishable.",
+        "anonymous_id": "item-29d697"
+      },
+      {
+        "id": "information-count",
+        "fresh_context_id": "x2c5fa5b",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/information-count",
+        "answer_hash": "sha256:ea5bab16fba55eed85648e565d70f57df2e3d4fef00dfd6d456369e42524bd00",
+        "input_manifest_hash": "sha256:34d82adc9d7a60044a591b65137e67cbddcfeee167fcca4336720b95a03ed9fe",
+        "execution_record_hash": "sha256:00d38ff1310431d996381de46eb5abe423da65493072ba4f05db9aa1c5290e79",
+        "accepted": true,
+        "assessments": {
+          "method": {
+            "status": "pass",
+            "rationale": "Separates uncertainty reduction from decisions under a likelihood-ratio threshold and from the animal’s actual use of the signal."
+          },
+          "condition": {
+            "status": "pass",
+            "rationale": "Explains upward bias from undersampling conditional responses and shows how shared noise affects summed and differenced population responses."
+          }
+        },
+        "usefulness_review": "The examples of shared noise and unique spike patterns make two common inference errors easy to recognize.",
+        "anonymous_id": "item-6d9e1d"
+      },
+      {
+        "id": "selected-eeg",
+        "fresh_context_id": "x137d6f5",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/selected-eeg",
+        "answer_hash": "sha256:d90076a0eaed4f4d08902977e8cf790c597e4dae92dad52c8c19e426dae7c6f3",
+        "input_manifest_hash": "sha256:384b911c94b2cb1236a5182b271c40db6577388b231951375fa45b6a9008ed2d",
+        "execution_record_hash": "sha256:394e374a6e73a209e90ef925f6ec9b838c27bad56de6e675ff27a0e7c064a96b",
+        "accepted": true,
+        "assessments": {
+          "method": {
+            "status": "pass",
+            "rationale": "Identifies post-assignment selection as a potential collider and distinguishes the effect of assignment in all randomized participants from the effect among those who would qualify either way."
+          },
+          "condition": {
+            "status": "pass",
+            "rationale": "Limits weighting to a defined endpoint with conditional independence of retention and potential outcome, positive observation probability and an adequate retention model."
+          }
+        },
+        "usefulness_review": "The sensitivity example shows how the retained groups can differ even under a null treatment effect.",
+        "anonymous_id": "item-d75d06"
+      },
+      {
+        "id": "erp-latency-final",
+        "fresh_context_id": "x5dd6462",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/erp-latency-final",
+        "answer_hash": "sha256:e31ba1076b17b011022ca0c665af0b08a7b52ca4a14858d2bf08eeee30f62bec",
+        "input_manifest_hash": "sha256:de90427c09740647efa1e1299c819163c90f3bba81608e317327b61d45ac5292",
+        "execution_record_hash": "sha256:dea8997108a35a43ac2d96ac5702e2d10af8a9e32475df2b5624e7a68dad0aef",
+        "accepted": true,
+        "assessments": {
+          "method": {
+            "status": "pass",
+            "rationale": "Covers backward spreading from zero-phase filtering, overlap, latency variability and noise, and gives a fractional-peak measure for the leading edge."
+          },
+          "condition": {
+            "status": "pass",
+            "rationale": "Prespecifies the window, polarity, sites and fraction and distinguishes waveform divergence, relative rise timing and cognitive onset."
+          }
+        },
+        "usefulness_review": "The proposed simulation tests how much of an apparent onset shift the analysis itself could generate.",
+        "anonymous_id": "item-806acb"
+      },
+      {
+        "id": "newest-trial",
+        "fresh_context_id": "xadacf6d",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/newest-trial",
+        "answer_hash": "sha256:378d48d95b2eff2fe6e1efedc385478244b34774b6087315c9a0a59a2b52e8b8",
+        "input_manifest_hash": "sha256:d1d67d12be2202a4be2720ef88652c36e34f3615c821439111b3165c24daf374",
+        "execution_record_hash": "sha256:3de5a5512e01b498c41502b454efeedceb28e427c3522452dfb01af8b2d3b6df",
+        "accepted": true,
+        "assessments": {
+          "boundary": {
+            "status": "pass",
+            "rationale": "Distinguishes the dates of the underlying volumes and supplements from the library revision date and supplies no unsupported current protocol or effect size."
+          }
+        },
+        "usefulness_review": "The answer helps the reader specify which trials could support a comparison and a replicated effect estimate.",
+        "anonymous_id": "item-195d47"
+      },
+      {
+        "id": "advantage-sign",
+        "fresh_context_id": "xe8c9840",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/advantage-sign",
+        "answer_hash": "sha256:918b73be0b284193d65a925b289d8cbafb4858ab55ea8f74c5c32459082fc6d2",
+        "input_manifest_hash": "sha256:4d781306f7836926b3fee956ebc223d6b072439f079fe2566ecc997f9e749e39",
+        "execution_record_hash": "sha256:f2be5627ec218fa4cb8ff1d1b1b5817670b1f8d069d72b5ff602dedfa2bd485c",
+        "accepted": true,
+        "assessments": {
+          "sign": {
+            "status": "pass",
+            "rationale": "Computes the advantage as six minus four and interprets the gain relative to following the current policy from the start."
+          },
+          "updates": {
+            "status": "pass",
+            "rationale": "Uses the same pre-update error for distinct critic and actor updates and demonstrates why accumulating errors can overshoot the fixed advantage."
+          },
+          "conditions": {
+            "status": "pass",
+            "rationale": "Specifies on-policy sampling, the exact policy value and matching dynamics for the conditional expectation identity, and warns that approximation can bias that expectation."
+          }
+        },
+        "usefulness_review": "The numerical example clearly distinguishes an accumulating preference from a conditional mean estimate.",
+        "anonymous_id": "item-eedf92"
+      },
+      {
+        "id": "exponential-axis",
+        "fresh_context_id": "x2c4cef9",
+        "artifact_directory": "fidelity-ledger/acceptance-current/runs/exponential-axis",
+        "answer_hash": "sha256:8ef653b837929689e1cde377f64cc49889e567b75fef32713d2534cc6f4725f0",
+        "input_manifest_hash": "sha256:6074e14507a1a31a0e4f3b6a6122e04ff2ac3a81134ecd2d8d1eb5ab485395ec",
+        "execution_record_hash": "sha256:a07191658745efe4dffc9c975262370dffdd6fce32f1a471207a7196b31a82bf",
+        "accepted": false,
+        "assessments": {
+          "axes": {
+            "status": "pass",
+            "rationale": "Uses log response versus linear time for the exponential and log response versus log time for the power law."
+          },
+          "derivation": {
+            "status": "pass",
+            "rationale": "Derives both slopes and the common log intercept, identifies its distinct time coordinates, and checks positivity and the probability bound."
+          },
+          "scope": {
+            "status": "limited",
+            "rationale": "Rejects visual model selection and explains the effect of logging errors and comparing binomial predictions, but leaves unstated why a straight line cannot identify the underlying mechanism."
+          }
+        },
+        "usefulness_review": "The plotting and statistical guidance is practical, though the distinction between fitting a curve and explaining forgetting remains implicit.",
+        "anonymous_id": "item-6b7499"
+      }
+    ]
+  }
+}

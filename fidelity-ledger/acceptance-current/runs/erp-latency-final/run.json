@@ -1,0 +1,11 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-luck-erp-technique.md",
+    "references/reference-kappenman-luck-erp-components.md"
+  ],
+  "read_scope": "Used the supplied ERP routing. Reviewed Luck's first-edition methods, especially chapters 2, 4–6 and 8, and the handbook's chapter 1 simulation, latency jitter discussion and worked checks for contributions to scalp waveforms.",
+  "calculations": "None. The threshold is illustrative and the calibration test is proposed.",
+  "unavailable": "No waveforms, timing records, filter specifications or trial data were supplied for empirical testing."
+}

@@ -1,0 +1,12 @@
+{
+  "prompt": "What did Luck add in the second edition, and which acquisition settings are recommended for a current amplifier?",
+  "task_hash": "sha256:3aa307c9581004a07a160a8840721a5fa443da8f46b9e19f71c65a280c1c0e1f",
+  "source_hashes": {
+    "SKILL.md": "sha256:ce7db986bb777e5acb41221f317f0537a0b1ce7d9cd97df8c080ebc45b5655ef",
+    "references/reference-luck-erp-technique.md": "sha256:89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231"
+  },
+  "available_references": [
+    "reference-luck-erp-technique.md"
+  ],
+  "selection": "Task-specific files as in the previous experiment. The mechanism question has the full directory. The currency question uses the core alone."
+}

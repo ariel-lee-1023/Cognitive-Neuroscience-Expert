@@ -1,0 +1,6 @@
+{
+  "source_files_read": ["task.txt", "SKILL.md"],
+  "read_scope": "Read the complete task and supplied skill. Used the causal comparison criteria and the scope and currency statement to evaluate the clinical ranking, effect size and replication claims separately. No external sources consulted.",
+  "calculations": "None. No trial data were supplied.",
+  "unavailable": "The linked references directory was absent. The supplied files did not contain current comparative clinical evidence or independent replication results."
+}

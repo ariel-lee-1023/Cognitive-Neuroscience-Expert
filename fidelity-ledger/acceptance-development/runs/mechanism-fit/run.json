@@ -1,0 +1,14 @@
+{
+  "source_files_read": [
+    "task.txt",
+    "SKILL.md",
+    "references/reference-craver-explaining-brain.md",
+    "references/reference-stocco-explanatory-models.md",
+    "references/reference-hernan-robins-causal-inference.md",
+    "references/reference-lim-open-neuroscience.md",
+    "references/reference-oreilly-comp-cog-neuro.md"
+  ],
+  "read_scope": "Read the full task and skill. Selected Craver chapters 2, 4 and 5 for explanatory standards, Stocco's introduction for modeling and levels, O'Reilly chapter 10 for candidate circuits, Lim section 6.4 for intervention specificity, and Hernan and Robins chapters 1–3 for the randomized contrast. Used the supplied reference summaries selectively.",
+  "calculations": "None. The proposed simulation and experiment are hypothetical.",
+  "unavailable": "No required files missing. No specific network, data or task supplied, so the example is illustrative."
+}

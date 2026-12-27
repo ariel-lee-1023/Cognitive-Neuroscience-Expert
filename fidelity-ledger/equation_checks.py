@@ -10,6 +10,19 @@ J=sum(prob(n)*(n*slope/rate-T*slope)**2 for n in range(60))
 expected=T*slope*slope/rate
 assert abs(J-expected)<1e-12
 results['poisson_fisher']={'summed_score_squared':J,'formula':expected,'absolute_error':abs(J-expected)}
+# Constructed joint count distribution at one fixed stimulus.
+# Marginals stay uniform over 0 and 2 as the chance of matching changes.
+for same in (0.2, 0.5, 0.8):
+    table = [(0, 0, same/2), (2, 2, same/2),
+             (0, 2, (1-same)/2), (2, 0, (1-same)/2)]
+    c = sum(p*(x-1)*(y-1) for x, y, p in table)
+    plus = sum(p*(x+y-2)**2 for x, y, p in table)
+    minus = sum(p*(x-y)**2 for x, y, p in table)
+    assert abs(plus - 2*(1+c)) < 1e-12
+    assert abs(minus - 2*(1-c)) < 1e-12
+    results[f'joint_counts_match_{same}'] = dict(covariance=c, sum_variance=plus,
+                                                 difference_variance=minus)
+
 # Synthetic binary confounding table: standardized/IPW identity, not empirical data.
 pl=[.3,.7];pa=[.2,.8];means=[[.1,.4],[.2,.6]]
 vals=[]

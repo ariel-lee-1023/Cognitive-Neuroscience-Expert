@@ -1,0 +1,10 @@
+{
+  "brett": {
+    "unique_lines": 3356,
+    "repeated_lines": 2,
+    "input_tokens": 88997,
+    "unresolved": [],
+    "coverage_fraction": 0.7584180790960452,
+    "budget_alert": true
+  }
+}

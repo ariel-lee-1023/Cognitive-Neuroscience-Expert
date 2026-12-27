@@ -1,0 +1,12 @@
+{
+  "prompt": "A cell has high information about two stimuli. Explain what is needed to infer discrimination behavior and how limited trials affect the information estimate.",
+  "task_hash": "sha256:061e6473f2fa6e400e3ca844f9778cf43f5b725638aaa6a08e9ea126d1d83fc5",
+  "source_hashes": {
+    "SKILL.md": "sha256:ce7db986bb777e5acb41221f317f0537a0b1ce7d9cd97df8c080ebc45b5655ef",
+    "references/reference-dayan-abbott-theoretical-neuroscience.md": "sha256:3c7b42001353b1779982b8107cd7ab54bfc50a4094c7632ca6ef1bd50138ef94"
+  },
+  "available_references": [
+    "reference-dayan-abbott-theoretical-neuroscience.md"
+  ],
+  "selection": "Task-specific files as in the previous experiment. The mechanism question has the full directory. The currency question uses the core alone."
+}

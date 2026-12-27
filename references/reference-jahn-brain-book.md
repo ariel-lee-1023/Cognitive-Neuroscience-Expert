@@ -1,5 +1,5 @@
 # Andy's Brain Book — Andrew Jahn (University of Michigan)
-**Format**: online tutorials and RST | **Sections**: multiple courses and appendices in the [live contents](https://andysbrainbook.readthedocs.io/en/latest/) | **Depth**: study | **Type**: technical
+**Format**: online tutorials and RST | **Sections**: 31 navigation groups across courses and appendices in the [reviewed contents](https://andysbrainbook.readthedocs.io/en/latest/) | **Depth**: study | **Type**: technical
 
 ## Mental Model (read first)
 Start with the claim attached to the map. Does it concern detection, the size of a response, the information in a pattern, or the necessity of a region? The same image can be persuasive for one and inconclusive for another. Trace the contrast through preprocessing, selection of voxels and the statistical comparison.

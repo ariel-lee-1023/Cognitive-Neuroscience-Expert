@@ -1,4 +1,6 @@
-# Current-version acceptance, 2026-09-12
+# Archived answer review, 2026-09-12
+
+This report concerns [the September source tree](https://github.com/ariel-lee-1023/Cognitive-Neuroscience-Expert/tree/4e22155391bf0c5ca3a1106d0bb557322b4e4654) only. The [archive manifest](acceptance-archive.json) records the checked file hashes. The old answers, fixtures, criteria and results are unchanged. For December see the [first run](acceptance-development/README.md) and [current run](acceptance-current/README.md).
 
 All 10 prepared cases and both added mathematical regression cases passed criterion-level review of actual fresh-context answers. This is bounded acceptance evidence for the corrected runtime based on commit `1867409`, not a measured improvement over a baseline or a general reliability estimate.
 
@@ -38,7 +40,7 @@ For a repeat, start a fresh context per prompt, supply the current core and decl
 To verify the retained evidence and algebra locally:
 
 ```bash
-python fidelity-ledger/check_acceptance.py
+python fidelity-ledger/check_acceptance.py --historical
 python fidelity-ledger/equation_checks.py
 python -m unittest discover -s tests -v
 python scripts/check_references.py

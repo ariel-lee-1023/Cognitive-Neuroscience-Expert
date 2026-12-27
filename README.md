@@ -171,7 +171,7 @@ flowchart LR
     classDef group1 fill:#dcfce7,stroke:#15803d,color:#14532d
     class g1,s1_0,s1_1 group1
     core --> g2["Methods and inference"]
-    g2 --> s2_0["Jahn · Andy’s Brain Book<br/>Brett et al. · Nipraxis<br/>Fornito et al. · Brain Network Analysis"]
+    g2 --> s2_0["Jahn · Andy’s Brain Book<br/>Nipraxis team · Brain imaging<br/>Fornito et al. · Brain Network Analysis"]
     g2 --> s2_1["Luck &amp; Kappenman, eds. · ERP Components<br/>Hernán &amp; Robins · Causal Inference<br/>Luck · ERP Technique"]
     classDef group2 fill:#fef3c7,stroke:#b45309,color:#78350f
     class g2,s2_0,s2_1 group2
@@ -216,7 +216,7 @@ The library contains **23 source references**, grouped below by topic. Each sour
 | Source | Distillation |
 |---|---|
 | **Andy's Brain Book** — Andrew Jahn ([readthedocs](https://andysbrainbook.readthedocs.io/)) | [`reference-jahn-brain-book.md`](references/reference-jahn-brain-book.md) |
-| **Nipraxis** — Matthew Brett et al. ([Practice and theory of brain imaging](https://textbook.nipraxis.org/intro.html)) | [`reference-brett-nipraxis.md`](references/reference-brett-nipraxis.md) |
+| **[Practice and theory of brain imaging](https://textbook.nipraxis.org/intro.html)** — The Nipraxis team | [`reference-brett-nipraxis.md`](references/reference-brett-nipraxis.md) |
 | **Fundamentals of Brain Network Analysis** — Fornito, Zalesky & Bullmore, Academic Press 2016 | [`reference-fornito-brain-network-analysis.md`](references/reference-fornito-brain-network-analysis.md) |
 | **The Oxford Handbook of Event-Related Potential Components** — Steven J. Luck & Emily S. Kappenman (eds.), OUP 2012 | [`reference-kappenman-luck-erp-components.md`](references/reference-kappenman-luck-erp-components.md) |
 | **Causal Inference: What If** — Miguel A. Hernán & James M. Robins, February 21, 2020 version | [`reference-hernan-robins-causal-inference.md`](references/reference-hernan-robins-causal-inference.md) |
@@ -248,11 +248,17 @@ The library contains **23 source references**, grouped below by topic. Each sour
 
 ## Coverage and validation
 
-### Second source review (2026-12-27)
+### An imaging decision and three answer records
+
+If a regressor predicts two nearby events equally well, the data may not distinguish the events at all. The [Nipraxis reference](references/reference-brett-nipraxis.md) follows the measurements through image orientation, sampling, nuisance effects, model fit and the particular contrast that would answer the question. The [review of all 68 pages](fidelity-ledger/chapter-2026-12-27/README.md) gives the original locations, the checks and the decisions about detail.
+
+The [September archive](fidelity-ledger/acceptance-report.md), the [first December run](fidelity-ledger/acceptance-development/README.md) and the [current answers](fidelity-ledger/acceptance-current/README.md) have separate inputs and judgments. The first December review found a missing step between a cell's spike count and a population decision. The revised explanation shows how a shared fluctuation can obscure a sum yet cancel in a difference.
+
+### Second source review (2026-12-27, earlier revision)
 
 A visual search experiment shows a larger negative voltage on the side opposite the target. Did the target receive more attention? A distractor on the other side can enlarge that same difference. Moving one object onto the midline helps, but a bright shape off to the side can produce its own early sensory response. The [ERP handbook reference](references/reference-kappenman-luck-erp-components.md) follows a line matched to the background in luminance as it changes from target to distractor.
 
-The [second review of all 23 works](fidelity-ledger/depth-review-2026-12-27.md) identifies what was missing, which chapters matter and where the evidence ends. The [updated allocation comparison](fidelity-ledger/depth-allocation-2026-12-27.md) reports the sizes of the revised references and the optional guide. The [latest local checks](fidelity-ledger/depth-2026-12-27/validation.md) cover numerical examples, links and the status of earlier evaluations. No new behavioral comparison was run.
+The [second review of all 23 works](fidelity-ledger/depth-review-2026-12-27.md) identifies what was missing, which chapters matter and where the evidence ends. The [updated allocation comparison](fidelity-ledger/depth-allocation-2026-12-27.md) reports the sizes of the revised references and the optional guide. The [local checks at that stage](fidelity-ledger/depth-2026-12-27/validation.md) cover numerical examples, links and the status of earlier evaluations. No new behavioral comparison was run at that stage.
 
 ### First source review (2026-12-27, earlier revision)
 
@@ -260,7 +266,7 @@ A learner who remembers where the car is parked today may still have a poor stra
 
 The [source review](fidelity-ledger/source-review-2026-12-27.md) traces the revisions to passages in 18 supplied texts and five original online works. The [allocation review](fidelity-ledger/allocation-2026-12-27.md) compares each reference with its proposed range and the chapter-based estimate where applicable. The 23 works support one expert and an optional demonstration guide.
 
-The [December verification record](fidelity-ledger/review-2026-12-27/validation.md) distinguishes local checks from the historical answer evaluations. The September inputs already differed from the starting version. Their saved results remain specific to the earlier candidate. No new behavioral comparison was run.
+The [December verification record](fidelity-ledger/review-2026-12-27/validation.md) distinguishes local checks from the historical answer evaluations. The September inputs already differed from the starting version. Their saved results remain specific to the earlier candidate. No new behavioral comparison was run at that stage.
 
 ### Earlier extensions
 
@@ -300,7 +306,7 @@ The extension strengthens four linked capabilities: distinguishing a mechanism s
 
 The source files determine the edition labels. In particular, the provided Luck book is the **2005 first edition**, although the requested capability table names the second edition. No second-edition additions are claimed. Dayan–Abbott is a December 2000 draft rather than a verified final-edition transcription. Equations were reconstructed from imperfect Markdown and checked selectively; chapter/section locators and limitations accompany the methods.
 
-The repository keeps its existing root `SKILL.md` and one canonical reference per source. `.agents/skills/cognitive-neuroscience` points to the root. Existing local demonstrations and maintenance records remain in place; new provenance, coverage, reading, and validation records are in [fidelity-ledger](fidelity-ledger/README.md). The historical [2026-09-12 acceptance report](fidelity-ledger/acceptance-report.md) records fresh-context answers for all 10 prepared cases and two mathematical regressions, with model settings and criterion-level review. All 12 selected answers passed that review. Baseline/core-only comparative arms remain **unrun**, so those results concern the September 12 candidate, not the present extension or measured reasoning improvement.
+The repository keeps its existing root `SKILL.md` and one canonical reference per source. `.agents/skills/cognitive-neuroscience` points to the root. Existing local demonstrations and maintenance records remain in place; new provenance, coverage, reading, and validation records are in [fidelity-ledger](fidelity-ledger/README.md). The historical [2026-09-12 acceptance report](fidelity-ledger/acceptance-report.md) records fresh-context answers for all 10 prepared cases and two mathematical regressions, with model settings and criterion-level review. All 12 selected answers passed that review. The September run covered the core with its assigned sources only. The twelve results apply to that edition.
 
 ### What kind of distillation this is
 
@@ -312,6 +318,8 @@ Coverage notes and versioned fidelity-ledger records identify what was compresse
 
 ```bash
 python -m unittest discover -s tests -v
+python fidelity-ledger/check_acceptance.py
+python fidelity-ledger/equation_checks.py
 python scripts/check_references.py --report outputs/reference-check.json
 # Optional HTTP reachability check, requiring network access:
 python scripts/check_references.py --external --report outputs/reference-check-external.json

@@ -4,6 +4,21 @@
     "formula": 0.2175755940841,
     "absolute_error": 0.0
   },
+  "joint_counts_match_0.2": {
+    "covariance": -0.6000000000000001,
+    "sum_variance": 0.8,
+    "difference_variance": 3.2
+  },
+  "joint_counts_match_0.5": {
+    "covariance": 0.0,
+    "sum_variance": 2.0,
+    "difference_variance": 2.0
+  },
+  "joint_counts_match_0.8": {
+    "covariance": 0.6000000000000001,
+    "sum_variance": 3.2,
+    "difference_variance": 0.7999999999999998
+  },
   "standardization_ipw": {
     "means_under_0_1": [
       0.30999999999999994,

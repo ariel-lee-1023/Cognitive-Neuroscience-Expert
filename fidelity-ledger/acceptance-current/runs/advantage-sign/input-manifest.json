@@ -1,0 +1,12 @@
+{
+  "prompt": "For a policy pi, V(s)=4 and Q(s,a)=6. Define the advantage, interpret its sign, and show how an on-policy actor and critic can use a TD error. Is adding each TD error to a stored A(s,a) necessarily learning the defined advantage?",
+  "task_hash": "sha256:efc368d72339dcbeb3dc837023639f910316277fb4461a2310647e9829e3e608",
+  "source_hashes": {
+    "SKILL.md": "sha256:0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e",
+    "references/reference-stocco-explanatory-models.md": "sha256:72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
+  },
+  "available_references": [
+    "reference-stocco-explanatory-models.md"
+  ],
+  "selection": "Task-specific files as in the previous experiment. The mechanism question has the full directory. The currency question uses the core alone."
+}

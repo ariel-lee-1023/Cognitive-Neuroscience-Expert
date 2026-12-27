@@ -1,0 +1,14 @@
+{
+  "prompt": "A patient group has a smaller and later P3 peak after filtering and unequal artifact rejection. Design checks before interpreting impaired cognition.",
+  "task_hash": "sha256:fd5607ab3ac665485228d33c2e19e73fc2563e8f8dd522bd32f00116aebcf8a7",
+  "source_hashes": {
+    "SKILL.md": "sha256:0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e",
+    "references/reference-kappenman-luck-erp-components.md": "sha256:d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
+    "references/reference-luck-erp-technique.md": "sha256:89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231"
+  },
+  "available_references": [
+    "reference-kappenman-luck-erp-components.md",
+    "reference-luck-erp-technique.md"
+  ],
+  "selection": "Task-specific files as in the previous experiment. The mechanism question has the full directory. The currency question uses the core alone."
+}

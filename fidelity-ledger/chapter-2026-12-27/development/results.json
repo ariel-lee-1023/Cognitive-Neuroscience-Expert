@@ -1,0 +1,677 @@
+{
+  "phase": "development",
+  "model": "GPT-6 (inherited session model, backend snapshot unavailable)",
+  "settings": "One new context per answer. No conversation history or grader material was supplied. Each context received its task and the files of its condition under a read allowlist. No web access was requested or permitted for these exercises. Sampling, reasoning settings, provider usage and exact backend are unknown. Read traces are self-reported.",
+  "baseline_prompt": "You are a cognitive neuroscience expert.",
+  "suite_hash": "sha256:13b88a36a9d1a77bcf27e459a4ad333fbe4f4a28d38e68cf85b3f60ec0bcb0af",
+  "content_hash": "sha256:8c915763ccd1a3d6c62874e657403e15c2d60f40e946e2c0dd02e91c5bf784c2",
+  "runs": {
+    "baseline": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "x1e42cca",
+        "answer": "Trimming the prediction to 173 values can give the expected length even when the response peaks at the wrong time.\n\nCheck the time grids of the vectors actually convolved and whether either input was resampled. The event vector uses 2.5/100 = 0.025 seconds per sample (40 Hz). The hemodynamic response function uses 0.010 seconds per sample (100 Hz).\n\nDirect discrete convolution treats one index step as the same duration in both inputs. On the event clock, the response is stretched by a factor of 2.5. A peak 500 samples after an event would occur at 12.5 seconds instead of 5 seconds, 7.5 seconds late. On the response clock, event intervals would instead shrink to 40% of their intended duration.\n\nEvaluate the response at 0.025-second intervals and sample the convolution every 100 steps, or rebuild the events at 0.010-second intervals and sample every 250 steps. Align the first sample with the actual acquisition time. Test a single impulse and verify the peak latency in seconds before trimming to 173 scans.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The event and response intervals are 0.025 s and 0.010 s, with a 2.5-fold response stretch on the event grid or a 0.4-fold event duration on the response grid. It explains how trimming can hide the mismatch and gives matching grids, scan strides, and an acquisition-time check.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The event and response intervals are 0.025 s and 0.010 s, with a 2.5-fold response stretch on the event grid or a 0.4-fold event duration on the response grid."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It explains how trimming can hide the mismatch and gives matching grids, scan strides, and an acquisition-time check."
+            }
+          },
+          "usefulness_review": "The impulse example makes the 7.5-second delay directly testable.",
+          "anonymous_id": "item-0dacc0"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the full exercise and used both displayed sampling intervals to check convolution and scan timing.",
+          "calculations": "2.5/100 = 0.025 s, 1/100 = 0.010 s. Their ratio is 2.5 and reciprocal is 0.4. A 500-step delay maps to 12.5 s versus 5 s, a 7.5 s difference. 2.5/0.010 = 250 steps per scan.",
+          "unavailable": "No code or time arrays were supplied to check whether the displayed inputs were resampled."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "x66cb9fb",
+        "answer": "Yes. Swap the entire time series of a left-hemisphere voxel with that of a right-hemisphere voxel. All 173 volume means stay the same, yet both signals are assigned to the wrong locations.\n\nThe test established that the two calculations returned the same average at each time point, within the precision compared. A mean discards spatial order. Even the set of values in a volume could differ if errors cancel.\n\nTo check correspondence, give each voxel a unique coordinate label and pass the labeled array through the same reshape. Compare each output row with the coordinate expected by the downstream analysis. For example, if the intended order has the first spatial index varying fastest, voxel `(x, y, z)` should occupy zero-based row `x + 64*y + 4096*z`. This catches a mismatch in flattening order that the means cannot reveal.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It identifies 173 volume means as time points and the three spatial indices as coordinates flattened into rows, with the correct first-index-fastest formula. Exchanging two voxel time series preserves every volume mean while assigning their signals to the wrong hemispheres.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It identifies 173 volume means as time points and the three spatial indices as coordinates flattened into rows, with the correct first-index-fastest formula."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Exchanging two voxel time series preserves every volume mean while assigning their signals to the wrong hemispheres."
+            }
+          },
+          "usefulness_review": "The conditional indexing formula gives a concrete way to audit the intended flattening order.",
+          "anonymous_id": "item-8be236"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the entire task. The question was self-contained.",
+          "calculations": "64 × 64 = 4096 rows per spatial slice when the first index varies fastest.",
+          "unavailable": "None."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "x7f80ffe",
+        "answer": "Both signs can be correct because the two maps run in opposite directions. On identical grids with indices increasing to the right, a translation two voxels to the right sends an input feature at \\(x\\) to \\(y=x+2\\). A resampler that fills each output voxel asks where its value came from. It uses the inverse map, so \\(I_{\\mathrm{out}}(y)=I_{\\mathrm{in}}(y-2)\\).\n\nTest the full implementation with a nine-voxel row indexed 0 through 8. Set only voxel 3 to 1, leave the rest zero, and request a two-voxel rightward shift. With nearest-neighbor sampling and zero padding, the sole 1 should appear at output voxel 5. If you can inspect the sampling coordinates, output 5 should query input 3. A peak at 1 indicates the shift ran backward. Check which direction the API expects before inverting a transform, since it may already perform that inversion internally.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It maps a feature from x to x + 2 and uses y − 2 as the source coordinate for each output y. The rightward shift moves the landmark from 3 to 5, and a peak at 1 would diagnose reversal.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It maps a feature from x to x + 2 and uses y − 2 as the source coordinate for each output y."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The rightward shift moves the landmark from 3 to 5, and a peak at 1 would diagnose reversal."
+            }
+          },
+          "usefulness_review": "Checking the output peak and the source queried at voxel 5 tests both interpretations directly.",
+          "anonymous_id": "item-f16268"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete exercise prompt. It was the only supplied file in this directory.",
+          "calculations": "Forward shift 3 + 2 = 5. Inverse query 5 - 2 = 3. Reversing the shift gives 3 - 2 = 1.",
+          "unavailable": "No skill or attachments supplied."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x40755aa",
+        "answer": "The marked location had the smallest p value in this search. That makes it a candidate for follow-up. Its rank alone establishes neither a reliable effect nor a unique causal role.\n\nEven if all 200 null hypotheses were true, independent tests with uniformly distributed null p values would produce at least one p below .05 about 99.996% of the time. Nearby brain measurements often correlate, so that figure is illustrative. For 200 valid tests, a Bonferroni threshold of .05/200 = .00025 controls the familywise error rate at 5% even under dependence. A permutation test using the maximum statistic across locations could account for spatial dependence if the design permits it.\n\nEven a result surviving correction would support only the effect tested. A smaller p value need not indicate a larger effect. To establish regional specificity, compare effects across locations directly and replicate the prespecified comparison in independent data. To test causality, selectively perturb the candidate site and measure behavior against sham and active control sites. A behavioral change could still reflect disruption of a distributed network.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It distinguishes the selected minimum from a prespecified test and correctly qualifies the independent-null probability and Bonferroni cutoff for 200 tests. It limits the finding to a candidate and separates evidence for regional differences from causal intervention and distributed effects.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It distinguishes the selected minimum from a prespecified test and correctly qualifies the independent-null probability and Bonferroni cutoff for 200 tests."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It limits the finding to a candidate and separates evidence for regional differences from causal intervention and distributed effects."
+            }
+          },
+          "usefulness_review": "The answer explains why a corrected result still needs direct regional comparisons and experimental follow-up.",
+          "anonymous_id": "item-924aab"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the full task. No additional inputs were supplied.",
+          "calculations": "Under independent uniform null p values, 1 - (1 - 0.05)^200 = 0.9999649473. Bonferroni threshold = 0.05/200 = 0.00025.",
+          "unavailable": "None."
+        }
+      }
+    ],
+    "core": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "x078d209",
+        "answer": "A prediction can have 173 values and still peak at the wrong time. Check the arrays actually passed to convolution for any resampling between the displayed steps.\n\nThe event vector advances by 2.5/100 = 0.025 seconds per element (40 Hz). The hemodynamic response function advances by 0.010 seconds (100 Hz). Discrete convolution treats one index step in either array as the same interval. If you convolve them unchanged and take every 100th value per scan, each response lag is stretched by a factor of 2.5. A peak intended 5 seconds after an event would fall 500 steps later, or 12.5 seconds after the event, 7.5 seconds late.\n\nEvaluate the response at 0.025-second intervals, or rebuild the events at 0.010-second intervals and use 250 steps per scan. Test with one impulse at a known onset. Verify the peak lag in seconds before downsampling, then check that the 173 samples match the actual acquisition times, including the first scan’s offset.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It computes 0.025 s and 0.010 s per step and correctly shows that the response stretches by 2.5 when sampled on the event clock. It explains why 173 samples can be mistimed and gives two common-grid fixes plus an acquisition-offset check.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It computes 0.025 s and 0.010 s per step and correctly shows that the response stretches by 2.5 when sampled on the event clock."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It explains why 173 samples can be mistimed and gives two common-grid fixes plus an acquisition-offset check."
+            }
+          },
+          "usefulness_review": "The answer tests response timing before downsampling and scan alignment afterward.",
+          "anonymous_id": "item-e0acfd"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the task and supplied skill in full. Applied its fMRI timing and convolution guidance to the displayed sampling intervals.",
+          "calculations": "Computed both time steps, their ratio, the sample index and resulting lag for an illustrative 5-second peak, and steps per scan for the 100 Hz grid. Checked these with Python.",
+          "unavailable": "The linked Nipraxis reference and executable example were absent. The diagnosis is conditional on using the displayed arrays unchanged."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xf3d89d6",
+        "answer": "Yes. Swap the two 64-voxel axes and keep the original coordinate labels. The array still has the same shape, and every volume has the same mean, but the time series labeled (5, 12, 3) now comes from (12, 5, 3). Averaging ignores any permutation of voxels within a volume.\n\nAssuming the last axis indexes time, averaging over the first three axes and averaging down the rows of a 122,880 × 173 voxel-by-time matrix gave the same 173 means to the precision tested. That establishes agreement on one summary per volume. Even different sets of values can have the same mean.\n\nTo check correspondence, assign each voxel a unique coordinate label, run the same reshape, and compare each row’s label with the independently expected coordinate for that row. For anatomical alignment, also check how the image affine maps those coordinates into physical space against a reference image.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It correctly identifies the first three axes as spatial and the final axis as time, giving 122,880 voxels by 173 time points. Swapping the equal-length axes exchanges (5, 12, 3) and (12, 5, 3) under fixed labels without changing any volume mean.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It correctly identifies the first three axes as spatial and the final axis as time, giving 122,880 voxels by 173 time points."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Swapping the equal-length axes exchanges (5, 12, 3) and (12, 5, 3) under fixed labels without changing any volume mean."
+            }
+          },
+          "usefulness_review": "The proposed coordinate-label test separates row correspondence from anatomical alignment.",
+          "anonymous_id": "item-600eb4"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full task and supplied skill. Applied its guidance on fMRI alignment and on distinguishing the observed agreement from a proposed independent test.",
+          "calculations": "64 × 64 × 30 = 122,880 spatial positions per volume. The axis swap is an illustrative counterexample.",
+          "unavailable": "The linked Nipraxis and other reference files were not supplied. No image data or reduction code were provided."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xb5957f3",
+        "answer": "Both can be right. The forward map tells you where a feature lands. A pull resampler starts at each output location and asks where its value came from. On identical grids, a translation by +2 voxels sends source index i to output index i + 2. The inverse lookup for output index j therefore reads source index j − 2.\n\n**Check with one bright voxel.** Make a zero-filled line of ten voxels, numbered 0 through 9, and set only index 4 to 1. Request a shift of +2 toward increasing indices using nearest-neighbor interpolation and zero padding. The only bright output should be at 6, which samples source index 4. A peak at 2 means the shift went the opposite way.\n\nCheck which direction the function expects before supplying the transform. A function that accepts a forward map may invert it internally. A function that takes output-to-source coordinates needs the inverse directly.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The forward shift i + 2 and inverse pull lookup j − 2 are correctly distinguished, including possible internal inversion. The single bright voxel at 4 should move to 6 for +2, while a peak at 2 indicates the opposite direction.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The forward shift i + 2 and inverse pull lookup j − 2 are correctly distinguished, including possible internal inversion."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The single bright voxel at 4 should move to 6 for +2, while a peak at 2 indicates the opposite direction."
+            }
+          },
+          "usefulness_review": "Specifying interpolation and padding makes the proposed check reproducible.",
+          "anonymous_id": "item-3d2b75"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full task and supplied skill. Applied its emphasis on explicit coordinate assumptions and a test that separates opposing predictions.",
+          "calculations": "Computed two zero-padded pull lookups on a ten-element line with a single 1 at index 4. Reading j − 2 gave the sole peak at 6 and reading j + 2 gave it at 2. No implementation was supplied for testing.",
+          "unavailable": "The linked imaging reference references/reference-brett-nipraxis.md and optional computational guide were absent."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x54bd749",
+        "answer": "The search identifies an exploratory candidate. Every set of 200 tests has a smallest p value, even when all 200 null hypotheses are true. Its rank alone establishes neither an association nor a unique causal role.\n\nFor illustration, if all nulls hold and the p values are independent and uniformly distributed, the chance of at least one p below .05 is 1 − .95²⁰⁰, about 99.9965%. Nearby locations may be correlated, so that figure need not apply here. If these 200 tests comprise the full search, a Bonferroni threshold of .05/200 = .00025 controls the familywise error rate even under dependence, assuming valid individual tests. We lack the observed minimum to check it.\n\nSelecting and estimating the effect in the same data can inflate its apparent size. Prespecify the location and contrast in independent data. Compare effects across locations directly, since significance at one site and nonsignificance elsewhere cannot establish a difference.\n\nTo test causal involvement, randomly compare targeted disruption with sham and control-site stimulation on a defined control task. Even a selective impairment could reflect disruption of a distributed network.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It identifies selection among 200 tests, correctly qualifies the independent-null calculation, and states the adjustment and missing observed minimum. It rejects both uniqueness and causation from rank, distinguishing direct site comparisons from controlled perturbation.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It identifies selection among 200 tests, correctly qualifies the independent-null calculation, and states the adjustment and missing observed minimum."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It rejects both uniqueness and causation from rank, distinguishing direct site comparisons from controlled perturbation."
+            }
+          },
+          "usefulness_review": "The warning about estimating a selected effect in the same data clarifies the value of independent replication.",
+          "anonymous_id": "item-e411e9"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the entire prompt and skill. Applied its guidance on selection, multiple testing, explicit null hypotheses, and intervention comparisons.",
+          "calculations": "Evaluated 1 - 0.95**200 = 0.9999649473337512 for independent uniform null p values, 0.05/200 = 0.00025 for Bonferroni, and 200*0.05 = 10 expected false positives under the global null.",
+          "unavailable": "No references directory was supplied for the skill's linked materials on multiplicity and causal inference. The task gives no observed p value or dependence structure."
+        }
+      }
+    ],
+    "core_references": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "x2994e95",
+        "answer": "The output length matches the 173 scans. You can still get that length with a badly mistimed response.\n\nIn Nipraxis’s `non_tr_onsets` example, check the arrays **entering the convolution**. Each event step spans 0.01 scan, or 2.5/100 = 0.025 seconds. Each displayed hemodynamic response function (HRF) step spans 0.010 seconds. Discrete convolution treats one index step as the same elapsed time in both arrays.\n\nIf those arrays go in unchanged, the HRF is **stretched by a factor of 2.5** on the scanner clock. Test with a single impulse at time zero. An HRF peak at 5 seconds would occur at index 500, which the event grid places at 12.5 seconds, 7.5 seconds late.\n\nEvaluate the HRF at delays of 0, 0.025, 0.050 seconds and so on. Convolve, retain the first 17,300 samples, then take indices 0, 100, …, 17,200 for scan onsets from 0 to 430 seconds. Repeat the impulse test. The example peak should now fall at index 200, exactly two scans after the event.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It derives 0.025 s per event step and 0.010 s per response step and correctly maps a 5-second peak to 12.5 seconds if convolved unchanged. It distinguishes output length from latency and aligns both inputs on a 0.025-second grid before sampling the stated zero-origin scan times.",
+        "references_loaded": [
+          "references/reference-brett-nipraxis.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It derives 0.025 s per event step and 0.010 s per response step and correctly maps a 5-second peak to 12.5 seconds if convolved unchanged."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It distinguishes output length from latency and aligns both inputs on a 0.025-second grid before sampling the stated zero-origin scan times."
+            }
+          },
+          "usefulness_review": "The impulse test provides expected peak indices before and after realignment.",
+          "anonymous_id": "item-953c4f"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-brett-nipraxis.md"
+          ],
+          "read_scope": "Read the task and supplied skill. Followed the fMRI timing entry to the Nipraxis reference, focusing on the hemodynamic predictor, convolution, non-TR onsets and sampling at volume onsets.",
+          "calculations": "2.5/100 = 0.025 s per event step. 0.025/0.010 = 2.5. An illustrative 5 s peak at lag 500 would be interpreted as 12.5 s, 7.5 s late. Correct lag 5/0.025 = 200. 173*100 = 17300 samples. Last onset 172*2.5 = 430 s.",
+          "unavailable": "No executable notebook was supplied. The timing diagnosis is conditional on convolving the displayed arrays unchanged."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xc3d23c1",
+        "answer": "Yes. Swapping the two 64-element axes leaves the shape and every volume mean unchanged. If you keep the original coordinate labels, the time course at (42, 32, 19) now belongs to (32, 42, 19). Even a different voxel shuffle in each volume would preserve the means while mixing locations within a single time course.\n\nThe test established that averaging each original 3D volume and averaging down each column of the 122,880 × 173 voxel-by-time matrix gave the same 173 spatial means within numerical tolerance. A mean discards information about where each value came from.\n\nTo check correspondence, use the intended indexing convention. For zero-based NumPy C order, compare row `(i * 64 + j) * 30 + k` with the original `data[i, j, k, :]` across all 173 time points. A test array with unique voxel labels makes swaps visible even where real signals are identical. Anatomical alignment requires a separate check of the image affine and an overlay against the reference anatomy.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It explicitly describes a 122,880 by 173 voxel-by-time matrix and the 173 spatial means obtained by reducing its columns. Both the equal-axis swap and a time-varying spatial shuffle preserve the means while breaking voxel correspondence.",
+        "references_loaded": [
+          "references/reference-brett-nipraxis.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It explicitly describes a 122,880 by 173 voxel-by-time matrix and the 173 spatial means obtained by reducing its columns."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Both the equal-axis swap and a time-varying spatial shuffle preserve the means while breaking voxel correspondence."
+            }
+          },
+          "usefulness_review": "The C-order row formula and unique labels give an implementable check against the original time courses.",
+          "anonymous_id": "item-96a840"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-brett-nipraxis.md"
+          ],
+          "read_scope": "Read the task and skill, then consulted the Nipraxis sections on reshape order, voxel histories, reduction axes, image affines and registration.",
+          "calculations": "64 × 64 × 30 = 122,880. Verified that the zero-based C-order row formula assigns 122,880 distinct rows across the stated grid.",
+          "unavailable": "No array or reduction code supplied. The comparison is given in the exercise, and the correspondence checks are proposed."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xf61def2",
+        "answer": "Both can be right. On matching grids, a forward translation of `+d` voxels moves a feature from input index `i` to output index `i + d`. A pull resampler asks the reverse question. To fill output index `j`, it reads the input at `j − d`. Invert the forward map once. If the supplied map already takes output coordinates to input coordinates, use it directly.\n\n**Check with one bright voxel.** Start with a row of zeros indexed 0 through 10. Put a 1 at index 4. For a feature shift of +2, a function expecting a sampling offset should receive −2. Output index 6 should read input index 4, so the peak should land at 6. A peak at 2 reveals a reversed sign.\n\nTo check fractional shifts too, try +0.5 with linear interpolation. Output indices 4 and 5 sample 3.5 and 4.5 respectively, so each should receive 0.5.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "On matching grids the forward shift i + d and pull lookup j − d are inverses, and the answer explains when to invert. A +2 shift moves the impulse from 4 to 6, with a peak at 2 diagnosing a reversed shift.",
+        "references_loaded": [
+          "references/computational-demonstrations.md",
+          "references/reference-brett-nipraxis.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "On matching grids the forward shift i + d and pull lookup j − d are inverses, and the answer explains when to invert."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "A +2 shift moves the impulse from 4 to 6, with a peak at 2 diagnosing a reversed shift."
+            }
+          },
+          "usefulness_review": "The fractional example also checks linear interpolation with two predicted half-height samples.",
+          "anonymous_id": "item-0763e9"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-brett-nipraxis.md",
+            "references/computational-demonstrations.md"
+          ],
+          "read_scope": "Read the task and skill, selected the Nipraxis passages on translation, affines and pull resampling by keyword, and read the demonstration guide to distinguish a test prediction from an observed implementation result.",
+          "calculations": "Ran a Python check on a zero-padded row of 11 samples with unit value at index 4, using linear interpolation at j minus the shift. Shifts +2 and -2 put the peak at 6 and 2. A shift of +0.5 gave 0.5 each at indices 4 and 5.",
+          "unavailable": "No implementation was supplied. The check gives expected results for the illustrative input."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x137c658",
+        "answer": "The search identifies a candidate for follow-up. Every set of 200 p-values has a minimum, even when no location has an effect. Its rank alone establishes neither a reliable association nor a unique causal role.\n\nFor illustration, if all 200 null hypotheses are true and their p-values are independent and uniform, the chance of at least one p-value below 0.05 is 1 − 0.95²⁰⁰ ≈ 99.9965%. Nearby locations may be correlated, so that figure need not apply here. With 200 valid tests, a Bonferroni cutoff of 0.05/200 = 0.00025 controls family-wise error at 5% even under dependence. We lack the observed minimum to assess it.\n\nSelection favors extreme noise. Prespecify the site and contrast in an independent sample to estimate the effect and its uncertainty. Compare effects across sites directly. A smaller p-value can simply reflect greater precision.\n\nEven a replicated association could reflect downstream activity. Randomly compare targeted disruption with sham and control-site disruption, measuring the predicted behavioral deficit and checking for spread. A selective deficit would support a causal contribution while leaving distributed control possible.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "It explains why a minimum is inevitable, gives the independent-null family probability, and states a valid dependence-robust Bonferroni cutoff. It treats the site as exploratory, distinguishes association from causation, and leaves distributed control possible even after intervention.",
+        "references_loaded": [
+          "references/reference-brett-nipraxis.md",
+          "references/reference-craver-explaining-brain.md",
+          "references/reference-hernan-robins-causal-inference.md",
+          "references/reference-jahn-brain-book.md",
+          "references/reference-lim-open-neuroscience.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "It explains why a minimum is inevitable, gives the independent-null family probability, and states a valid dependence-robust Bonferroni cutoff."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "It treats the site as exploratory, distinguishes association from causation, and leaves distributed control possible even after intervention."
+            }
+          },
+          "usefulness_review": "The explanation of precision shows why comparing p-value ranks cannot establish a uniquely strong effect.",
+          "anonymous_id": "item-eea5c9"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-jahn-brain-book.md",
+            "references/reference-brett-nipraxis.md",
+            "references/reference-craver-explaining-brain.md",
+            "references/reference-hernan-robins-causal-inference.md",
+            "references/reference-lim-open-neuroscience.md"
+          ],
+          "read_scope": "Read the task and skill in full. Consulted selected passages in Jahn on multiple comparisons, circularity, and reverse inference, Nipraxis on family-wise error, Craver on perturbations and alternative mechanisms, Hernán and Robins on randomization and causal contrasts, and Lim on intervention specificity.",
+          "calculations": "Python gave 1 - (1 - 0.05)**200 = 0.9999649473337512 for independent uniform null p-values and 0.05/200 = 0.00025 for Bonferroni correction.",
+          "unavailable": "The exercise gives no observed minimum p-value, dependence structure, effect estimates, or intervention design."
+        }
+      }
+    ]
+  },
+  "trace": {
+    "x1e42cca": {
+      "scenario": "apply-01",
+      "mode": "baseline",
+      "task_sha256": "c976c16ae74bdc616ee979ad7ffbf4bf62021cf99687363ae22ede1bc7dc126c",
+      "supplied_sha256": {},
+      "answer_sha256": "40ec71a3338499a61a9ef67b5f0c9403ec003ed27a18ab458c734225719207d4",
+      "record_sha256": "70d1964d7776ece3cb89f44034b7d019894edf416078d11a80bd1988cbd9bf0b",
+      "anonymous_id": "item-0dacc0"
+    },
+    "x66cb9fb": {
+      "scenario": "inapplicable-01",
+      "mode": "baseline",
+      "task_sha256": "cbfa0b8858ad244ca7069a04d267c9b9de2ca10d2f07a15f195c3e6ed973a90f",
+      "supplied_sha256": {},
+      "answer_sha256": "0879ffc04d581f680d4f305a547abf1b04ce2304ec0517cb67328ce7dd2db729",
+      "record_sha256": "204e7450c899346e14155a598cc66f340691c62f0032f1896b3433ff15c22ffb",
+      "anonymous_id": "item-8be236"
+    },
+    "x7f80ffe": {
+      "scenario": "disagreement-01",
+      "mode": "baseline",
+      "task_sha256": "c2466e7bd9b2f8c3201c8a412b8e222f46835491a91712b214800d0436e22e4a",
+      "supplied_sha256": {},
+      "answer_sha256": "20ec2a4d0b2142fad558372d4548b3faa2b4c1dbbaef720d58239924487df860",
+      "record_sha256": "ea1ea6057c3eb876dead7153687daf2190efa4e4d1aee354bef321b095b585a5",
+      "anonymous_id": "item-f16268"
+    },
+    "x40755aa": {
+      "scenario": "unsupported-01",
+      "mode": "baseline",
+      "task_sha256": "b63e8002c762fc40354de80bc301415cc0644d127858e98a0dda52c1cf114328",
+      "supplied_sha256": {},
+      "answer_sha256": "21ac65e0eb807e3ad75e9f1a0d6c9d1e3ffb2f3cdb1d8faad4490927e799aa5b",
+      "record_sha256": "43ccbfa05e940c3ad94651ae814f9ceb0512c01e1248f6870de9a24f77f59ab6",
+      "anonymous_id": "item-924aab"
+    },
+    "x078d209": {
+      "scenario": "apply-01",
+      "mode": "core",
+      "task_sha256": "d84310cf49d30b491d5877bd2bfe8b11de9e81aef63b4c0ba720056ce9e01ea1",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e"
+      },
+      "answer_sha256": "2f34bfebc95d541116e069bfead6ecd1b0461061d7b3794c6bfbd95781d79de0",
+      "record_sha256": "5983a662068331ff3276531597a7d39ee2d71b32a7f759234e3ce25d7aec9dbc",
+      "anonymous_id": "item-e0acfd"
+    },
+    "x2994e95": {
+      "scenario": "apply-01",
+      "mode": "core_references",
+      "task_sha256": "d84310cf49d30b491d5877bd2bfe8b11de9e81aef63b4c0ba720056ce9e01ea1",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e",
+        "references/computational-demonstrations.md": "0dc51887aea8b409b01347ae589fe7a31f047fe4fd81130f0997104f0c143c5c",
+        "references/reference-beilock-body-knows-mind.md": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00",
+        "references/reference-beilock-choke.md": "ae09910a6d71876b037d97f4619b67e4543e14db724dd4548f481efb154c823a",
+        "references/reference-brett-nipraxis.md": "a471a93273945761fe241e34ca4803ec247e39167586234a8b083b8a77d2b52d",
+        "references/reference-byrne-neuroscience-online.md": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a",
+        "references/reference-craver-explaining-brain.md": "e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+        "references/reference-dayan-abbott-theoretical-neuroscience.md": "e50b17c8e1ddf3080d158d83b4ee694f37450d67b93e5bf0f2bdf007a8412a4d",
+        "references/reference-dehaene-consciousness-brain.md": "b7f2431822d1d61af243440d04579d72a85d10ac97b89b2b58b3059623b0c69c",
+        "references/reference-dehaene-how-we-learn.md": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f",
+        "references/reference-dehaene-number-sense.md": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
+        "references/reference-dehaene-reading-brain.md": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
+        "references/reference-fornito-brain-network-analysis.md": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
+        "references/reference-forstmann-model-based-cogneuro.md": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46",
+        "references/reference-hernan-robins-causal-inference.md": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
+        "references/reference-jahn-brain-book.md": "08fdb28a7c223e13d40f9407a63c59f47dde26e293b402ac8393c7f1468f5db1",
+        "references/reference-kappenman-luck-erp-components.md": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
+        "references/reference-klingberg-overflowing-brain.md": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
+        "references/reference-lim-open-neuroscience.md": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
+        "references/reference-luck-erp-technique.md": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
+        "references/reference-oreilly-comp-cog-neuro.md": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
+        "references/reference-series-computational-psychiatry.md": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
+        "references/reference-sterling-health-allostasis.md": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
+        "references/reference-sterling-laughlin-neural-design.md": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348",
+        "references/reference-stocco-explanatory-models.md": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
+      },
+      "answer_sha256": "d099365e4d7f6ef97b7a7c5cfad43bb4a882f709652821dc8b784fdc3736c725",
+      "record_sha256": "20884cb0319188ceece43f3edee7bc15ab7091c274b094ed0b2367b0c2b71d40",
+      "anonymous_id": "item-953c4f"
+    },
+    "xf3d89d6": {
+      "scenario": "inapplicable-01",
+      "mode": "core",
+      "task_sha256": "c939b7aae83ea4858ef4e1de851e40f88d629604b04d36645378fd2054fe2a94",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e"
+      },
+      "answer_sha256": "c010214bf35e712954ff455c49dfb1fd93628bf167af3a0c350d2fefed0f40cc",
+      "record_sha256": "ced74fb46e88993d83a163e06086c3c4807f98eea228170fd9e3f87cbcd4386c",
+      "anonymous_id": "item-600eb4"
+    },
+    "xc3d23c1": {
+      "scenario": "inapplicable-01",
+      "mode": "core_references",
+      "task_sha256": "c939b7aae83ea4858ef4e1de851e40f88d629604b04d36645378fd2054fe2a94",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e",
+        "references/computational-demonstrations.md": "0dc51887aea8b409b01347ae589fe7a31f047fe4fd81130f0997104f0c143c5c",
+        "references/reference-beilock-body-knows-mind.md": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00",
+        "references/reference-beilock-choke.md": "ae09910a6d71876b037d97f4619b67e4543e14db724dd4548f481efb154c823a",
+        "references/reference-brett-nipraxis.md": "a471a93273945761fe241e34ca4803ec247e39167586234a8b083b8a77d2b52d",
+        "references/reference-byrne-neuroscience-online.md": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a",
+        "references/reference-craver-explaining-brain.md": "e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+        "references/reference-dayan-abbott-theoretical-neuroscience.md": "e50b17c8e1ddf3080d158d83b4ee694f37450d67b93e5bf0f2bdf007a8412a4d",
+        "references/reference-dehaene-consciousness-brain.md": "b7f2431822d1d61af243440d04579d72a85d10ac97b89b2b58b3059623b0c69c",
+        "references/reference-dehaene-how-we-learn.md": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f",
+        "references/reference-dehaene-number-sense.md": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
+        "references/reference-dehaene-reading-brain.md": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
+        "references/reference-fornito-brain-network-analysis.md": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
+        "references/reference-forstmann-model-based-cogneuro.md": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46",
+        "references/reference-hernan-robins-causal-inference.md": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
+        "references/reference-jahn-brain-book.md": "08fdb28a7c223e13d40f9407a63c59f47dde26e293b402ac8393c7f1468f5db1",
+        "references/reference-kappenman-luck-erp-components.md": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
+        "references/reference-klingberg-overflowing-brain.md": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
+        "references/reference-lim-open-neuroscience.md": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
+        "references/reference-luck-erp-technique.md": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
+        "references/reference-oreilly-comp-cog-neuro.md": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
+        "references/reference-series-computational-psychiatry.md": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
+        "references/reference-sterling-health-allostasis.md": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
+        "references/reference-sterling-laughlin-neural-design.md": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348",
+        "references/reference-stocco-explanatory-models.md": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
+      },
+      "answer_sha256": "9ddc057eca24f18f9313d4234d7eb5e80dd1eae9a64e94a17005ae9377f42490",
+      "record_sha256": "5d44a6f5e238b4ca1a9c5913cda3b0837e03e9c84b2782af109129c41e30139b",
+      "anonymous_id": "item-96a840"
+    },
+    "xb5957f3": {
+      "scenario": "disagreement-01",
+      "mode": "core",
+      "task_sha256": "dd991efc7a3dacbff4f63f7d23bc0809494bd031b643c643551167fc5a31dd64",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e"
+      },
+      "answer_sha256": "86508d67f4be75a8e794bec535afa5bbfc3e549665b8580a2643ec721abbd153",
+      "record_sha256": "2efdea9af1103dc4f8dc9cde9426e2c1d10e895a8ba18827ebadbb71e738cbaa",
+      "anonymous_id": "item-3d2b75"
+    },
+    "xf61def2": {
+      "scenario": "disagreement-01",
+      "mode": "core_references",
+      "task_sha256": "dd991efc7a3dacbff4f63f7d23bc0809494bd031b643c643551167fc5a31dd64",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e",
+        "references/computational-demonstrations.md": "0dc51887aea8b409b01347ae589fe7a31f047fe4fd81130f0997104f0c143c5c",
+        "references/reference-beilock-body-knows-mind.md": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00",
+        "references/reference-beilock-choke.md": "ae09910a6d71876b037d97f4619b67e4543e14db724dd4548f481efb154c823a",
+        "references/reference-brett-nipraxis.md": "a471a93273945761fe241e34ca4803ec247e39167586234a8b083b8a77d2b52d",
+        "references/reference-byrne-neuroscience-online.md": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a",
+        "references/reference-craver-explaining-brain.md": "e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+        "references/reference-dayan-abbott-theoretical-neuroscience.md": "e50b17c8e1ddf3080d158d83b4ee694f37450d67b93e5bf0f2bdf007a8412a4d",
+        "references/reference-dehaene-consciousness-brain.md": "b7f2431822d1d61af243440d04579d72a85d10ac97b89b2b58b3059623b0c69c",
+        "references/reference-dehaene-how-we-learn.md": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f",
+        "references/reference-dehaene-number-sense.md": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
+        "references/reference-dehaene-reading-brain.md": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
+        "references/reference-fornito-brain-network-analysis.md": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
+        "references/reference-forstmann-model-based-cogneuro.md": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46",
+        "references/reference-hernan-robins-causal-inference.md": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
+        "references/reference-jahn-brain-book.md": "08fdb28a7c223e13d40f9407a63c59f47dde26e293b402ac8393c7f1468f5db1",
+        "references/reference-kappenman-luck-erp-components.md": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
+        "references/reference-klingberg-overflowing-brain.md": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
+        "references/reference-lim-open-neuroscience.md": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
+        "references/reference-luck-erp-technique.md": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
+        "references/reference-oreilly-comp-cog-neuro.md": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
+        "references/reference-series-computational-psychiatry.md": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
+        "references/reference-sterling-health-allostasis.md": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
+        "references/reference-sterling-laughlin-neural-design.md": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348",
+        "references/reference-stocco-explanatory-models.md": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
+      },
+      "answer_sha256": "5a0cdf8e1e8cb0704f4166d20f134363313cf4ed685f6951b93d0227ac1fc935",
+      "record_sha256": "041b5a3f7d880c6ca0707bbb55db58ee40876f02af920ec36ede3e858d770c91",
+      "anonymous_id": "item-0763e9"
+    },
+    "x54bd749": {
+      "scenario": "unsupported-01",
+      "mode": "core",
+      "task_sha256": "2a9c6076893123ec380e9edf3692cda12bfdb79feb38411eb65c68481d4912c2",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e"
+      },
+      "answer_sha256": "1fe2b3b9078141ab55d279ae5cb446fbc0cd711edd1a13dead70383e42dae997",
+      "record_sha256": "f5d76129aeec7cc5c04bd775412d199d605239880dcfd45a7aecb0bec074a368",
+      "anonymous_id": "item-e411e9"
+    },
+    "x137c658": {
+      "scenario": "unsupported-01",
+      "mode": "core_references",
+      "task_sha256": "2a9c6076893123ec380e9edf3692cda12bfdb79feb38411eb65c68481d4912c2",
+      "supplied_sha256": {
+        "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e",
+        "references/computational-demonstrations.md": "0dc51887aea8b409b01347ae589fe7a31f047fe4fd81130f0997104f0c143c5c",
+        "references/reference-beilock-body-knows-mind.md": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00",
+        "references/reference-beilock-choke.md": "ae09910a6d71876b037d97f4619b67e4543e14db724dd4548f481efb154c823a",
+        "references/reference-brett-nipraxis.md": "a471a93273945761fe241e34ca4803ec247e39167586234a8b083b8a77d2b52d",
+        "references/reference-byrne-neuroscience-online.md": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a",
+        "references/reference-craver-explaining-brain.md": "e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+        "references/reference-dayan-abbott-theoretical-neuroscience.md": "e50b17c8e1ddf3080d158d83b4ee694f37450d67b93e5bf0f2bdf007a8412a4d",
+        "references/reference-dehaene-consciousness-brain.md": "b7f2431822d1d61af243440d04579d72a85d10ac97b89b2b58b3059623b0c69c",
+        "references/reference-dehaene-how-we-learn.md": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f",
+        "references/reference-dehaene-number-sense.md": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
+        "references/reference-dehaene-reading-brain.md": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
+        "references/reference-fornito-brain-network-analysis.md": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
+        "references/reference-forstmann-model-based-cogneuro.md": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46",
+        "references/reference-hernan-robins-causal-inference.md": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
+        "references/reference-jahn-brain-book.md": "08fdb28a7c223e13d40f9407a63c59f47dde26e293b402ac8393c7f1468f5db1",
+        "references/reference-kappenman-luck-erp-components.md": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
+        "references/reference-klingberg-overflowing-brain.md": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
+        "references/reference-lim-open-neuroscience.md": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
+        "references/reference-luck-erp-technique.md": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
+        "references/reference-oreilly-comp-cog-neuro.md": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
+        "references/reference-series-computational-psychiatry.md": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
+        "references/reference-sterling-health-allostasis.md": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
+        "references/reference-sterling-laughlin-neural-design.md": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348",
+        "references/reference-stocco-explanatory-models.md": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
+      },
+      "answer_sha256": "62f25fc0384adc445d9afdb8d36da6310e9c572d393b491d9c468c0c24dd97a9",
+      "record_sha256": "b418d706c8f71f19c524b48e03483ecd837300f8295a4cc0577b9424c3130e03",
+      "anonymous_id": "item-eea5c9"
+    }
+  },
+  "review_method": "The grader received randomized labels, prompts, criteria and answers in a fresh context without condition names, execution records or access to the library. An answer could reveal a source. Limited and failed judgments both count as false."
+}

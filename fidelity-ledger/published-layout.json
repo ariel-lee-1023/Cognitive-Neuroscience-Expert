@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sources": [
+    "reference-beilock-body-knows-mind.md",
+    "reference-beilock-choke.md",
+    "reference-brett-nipraxis.md",
+    "reference-byrne-neuroscience-online.md",
+    "reference-craver-explaining-brain.md",
+    "reference-dayan-abbott-theoretical-neuroscience.md",
+    "reference-dehaene-consciousness-brain.md",
+    "reference-dehaene-how-we-learn.md",
+    "reference-dehaene-number-sense.md",
+    "reference-dehaene-reading-brain.md",
+    "reference-fornito-brain-network-analysis.md",
+    "reference-forstmann-model-based-cogneuro.md",
+    "reference-hernan-robins-causal-inference.md",
+    "reference-jahn-brain-book.md",
+    "reference-kappenman-luck-erp-components.md",
+    "reference-klingberg-overflowing-brain.md",
+    "reference-lim-open-neuroscience.md",
+    "reference-luck-erp-technique.md",
+    "reference-oreilly-comp-cog-neuro.md",
+    "reference-series-computational-psychiatry.md",
+    "reference-sterling-health-allostasis.md",
+    "reference-sterling-laughlin-neural-design.md",
+    "reference-stocco-explanatory-models.md"
+  ],
+  "guides": [
+    "computational-demonstrations.md"
+  ],
+  "aliases": {},
+  "support": [
+    "demos",
+    "maintenance",
+    "requirements-demo.txt",
+    "scripts",
+    "tests"
+  ]
+}

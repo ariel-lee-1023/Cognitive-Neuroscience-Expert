@@ -1,0 +1,318 @@
+{
+  "profile": "published-repo",
+  "date": "2026-12-27",
+  "scope": "Discovery, reference structure, links from the core and advisory sizes. The separate scans cover the core and references. These checks do not assess expert performance.",
+  "checks": {
+    "errors": [],
+    "warnings": [
+      "reference-oreilly-comp-cog-neuro.md is ~13,167 tokens against a planning estimate of 10,650 for 10 sections (technical/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence."
+    ],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/cognitive-neuroscience",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "guides": {
+        "computational-demonstrations.md": 2190
+      },
+      "tables": {},
+      "aliases": {},
+      "support": [
+        "demos",
+        "maintenance",
+        "requirements-demo.txt",
+        "scripts",
+        "tests"
+      ],
+      "master_body_tokens": 4372,
+      "master_budget": 5375,
+      "master_capabilities": 7,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
+      "references": {
+        "reference-beilock-body-knows-mind.md": {
+          "tokens": 5445,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 11,
+          "budget": 8275
+        },
+        "reference-beilock-choke.md": {
+          "tokens": 4954,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 9,
+          "budget": 7800
+        },
+        "reference-brett-nipraxis.md": {
+          "tokens": 17454,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 67,
+          "budget": 21576
+        },
+        "reference-byrne-neuroscience-online.md": {
+          "tokens": 14130,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 50,
+          "budget": 19152
+        },
+        "reference-craver-explaining-brain.md": {
+          "tokens": 6105,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 7,
+          "budget": 7269
+        },
+        "reference-dayan-abbott-theoretical-neuroscience.md": {
+          "tokens": 8947,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 10,
+          "budget": 10650
+        },
+        "reference-dehaene-consciousness-brain.md": {
+          "tokens": 6330,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 7,
+          "budget": 7269
+        },
+        "reference-dehaene-how-we-learn.md": {
+          "tokens": 6829,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 10,
+          "budget": 8043
+        },
+        "reference-dehaene-number-sense.md": {
+          "tokens": 6769,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 9,
+          "budget": 7800
+        },
+        "reference-dehaene-reading-brain.md": {
+          "tokens": 6840,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 8,
+          "budget": 7543
+        },
+        "reference-fornito-brain-network-analysis.md": {
+          "tokens": 8949,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 11,
+          "budget": 10986
+        },
+        "reference-forstmann-model-based-cogneuro.md": {
+          "tokens": 11797,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 14,
+          "budget": 11911
+        },
+        "reference-hernan-robins-causal-inference.md": {
+          "tokens": 9781,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 22,
+          "budget": 13974
+        },
+        "reference-jahn-brain-book.md": {
+          "tokens": 12542,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 31,
+          "budget": 15882
+        },
+        "reference-kappenman-luck-erp-components.md": {
+          "tokens": 8454,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 22,
+          "budget": 13974
+        },
+        "reference-klingberg-overflowing-brain.md": {
+          "tokens": 5340,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 15,
+          "budget": 9109
+        },
+        "reference-lim-open-neuroscience.md": {
+          "tokens": 9401,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 16,
+          "budget": 12472
+        },
+        "reference-luck-erp-technique.md": {
+          "tokens": 8031,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 8,
+          "budget": 9924
+        },
+        "reference-oreilly-comp-cog-neuro.md": {
+          "tokens": 13167,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 10,
+          "budget": 10650
+        },
+        "reference-series-computational-psychiatry.md": {
+          "tokens": 9350,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 11,
+          "budget": 10986
+        },
+        "reference-sterling-health-allostasis.md": {
+          "tokens": 7576,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 7,
+          "budget": 7269
+        },
+        "reference-sterling-laughlin-neural-design.md": {
+          "tokens": 9306,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 15,
+          "budget": 12196
+        },
+        "reference-stocco-explanatory-models.md": {
+          "tokens": 9133,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 6,
+          "budget": 9100
+        }
+      },
+      "books": 23
+    }
+  },
+  "instruction_scans": {
+    "core": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    },
+    "references": {
+      "low": 97,
+      "medium": 0,
+      "high": 0
+    }
+  },
+  "tools_sha256": {
+    "validate_library.py": "645264caa673de3cf5886009fc4644642feede423c27753ecbd9ada84fec56a6",
+    "published_layout.py": "f48c0f4116c4e8a2b6988b21c3bf96c556f40983335437981f8d903f24dad02c",
+    "reference_budget.py": "11623c9270c5a8c6f9be618c360c2c75d65580e54cedf16b2460b5f8b0aae096",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f"
+  },
+  "runtime_sha256": {
+    "SKILL.md": "0205a164c06d2cf46da36fad01334bbc31d8f4c4c013617c1d694914a5b9e91e",
+    "references/computational-demonstrations.md": "0dc51887aea8b409b01347ae589fe7a31f047fe4fd81130f0997104f0c143c5c",
+    "references/reference-beilock-body-knows-mind.md": "c394f187455b2d700ac479dd0e9a7797474eb7e6932d0bb6fc0ad67f9ad88f00",
+    "references/reference-beilock-choke.md": "ae09910a6d71876b037d97f4619b67e4543e14db724dd4548f481efb154c823a",
+    "references/reference-brett-nipraxis.md": "a471a93273945761fe241e34ca4803ec247e39167586234a8b083b8a77d2b52d",
+    "references/reference-byrne-neuroscience-online.md": "952615bb5462f041d76aa358fab1ebc5fa49315fa86f6c34634e1676b401877a",
+    "references/reference-craver-explaining-brain.md": "e9287c5704587109d2218885534a2ecafb4d40237bc14b386c8a58deb03b67da",
+    "references/reference-dayan-abbott-theoretical-neuroscience.md": "e50b17c8e1ddf3080d158d83b4ee694f37450d67b93e5bf0f2bdf007a8412a4d",
+    "references/reference-dehaene-consciousness-brain.md": "b7f2431822d1d61af243440d04579d72a85d10ac97b89b2b58b3059623b0c69c",
+    "references/reference-dehaene-how-we-learn.md": "d53c340b5f14142f28b21496c3e369469a89462e889da86cf1470114d8a3150f",
+    "references/reference-dehaene-number-sense.md": "bade38bd60ca1975112f23cab94c1947e713ae398795e179dcc958f8ab38e429",
+    "references/reference-dehaene-reading-brain.md": "38c421771c4b77f748b0af68f3850d4901e419c3217a94ac16846fc4b5f6bb60",
+    "references/reference-fornito-brain-network-analysis.md": "6c892e876c5bc7b2aa728616edc56c0c82177dd2fc9586078373b2e9e5127ab2",
+    "references/reference-forstmann-model-based-cogneuro.md": "3cc392049aad63073d14d935d70031d141fd6b30ea6f7223a7a061ea9df27c46",
+    "references/reference-hernan-robins-causal-inference.md": "2fbc6603c2f801a782bb42deba066dd12c62b4e6bfd7f5f66bb565e8055b60bb",
+    "references/reference-jahn-brain-book.md": "08fdb28a7c223e13d40f9407a63c59f47dde26e293b402ac8393c7f1468f5db1",
+    "references/reference-kappenman-luck-erp-components.md": "d47b3100ebb492c045da50de1b428102f5182dd9cbd6a5ccb972ae1ee18fe7d7",
+    "references/reference-klingberg-overflowing-brain.md": "c98651cc5f9374b7d120dc24e7bb3c28ed9c4669b2ae941f9d359df4d13f3dd3",
+    "references/reference-lim-open-neuroscience.md": "ca1b883d0220684404b290137c58f38fed4a1de4cef05f6d5b027f8139deccc3",
+    "references/reference-luck-erp-technique.md": "89feb8f500cf8b313263454f45099f0370194e9e58e9a0acf17a47c4e4a0d231",
+    "references/reference-oreilly-comp-cog-neuro.md": "b6c463978f01d04655927025ad2f79429e2207f3897dec3a2df89c628b0f2e13",
+    "references/reference-series-computational-psychiatry.md": "6fcecd4e97a67f277cec3ebec30fb1ee12c29f2ee538f7fb5840fa072725e746",
+    "references/reference-sterling-health-allostasis.md": "3b7c1a42588a666a670362e42f09be82f17b56a7b24be6d2517f55b8189fa677",
+    "references/reference-sterling-laughlin-neural-design.md": "e05a252d25ca80cfd516adcd30ae3228b13d41c3d31f774dfa3115eb9eb35348",
+    "references/reference-stocco-explanatory-models.md": "72693155fa50567986c9ff1d908bd7e08ef6b876a73584260a88b2666ce2d818"
+  }
+}
